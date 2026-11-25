@@ -1,17 +1,21 @@
-# LOINC Mapping & Submission Copilot
+# AI-Assisted LOINC Mapping System
 
-An Evidence-Grounded AI System for LOINC Candidate Discovery, Semantic Review,
+Evidence-Grounded Candidate Discovery, Semantic Review,
 and New-Term Request Preparation
 
 DADS 5250 Generative AI in Practice capstone. Deadline: December 18, 2026.
 
-## Current scope: Phase 1A local ingestion
+## Current scope: Phase 1B deterministic candidate retrieval
 
-The app displays environment/source checks and the local database's import status,
-release comparison, row counts, hashes, schema version and validation results.
-The importer reads the original CSVs in place, preserving all columns and values,
-then builds SQLite tables and a full-text index for future use. Candidate retrieval,
-scoring, AI integration, and workbook generation are not implemented.
+The app supports exact-code lookup and bounded terminology text search. It shows
+retrieved candidates with official names, six axes, status, ORDER_OBS, release,
+copyright notices, retrieval strategy, query, count and runtime. ACTIVE terms appear
+first, with other statuses presented separately. Order and result contexts remain
+independent. Results are **retrieved candidates, not mapping recommendations**;
+lexical relevance does not establish clinical or semantic equivalence.
+
+The validated ingestion/database and setup diagnostics remain available. Six-axis
+semantic scoring, AI integration and workbook generation are not implemented yet.
 
 This tool provides decision support only. Final LOINC assignment requires qualified human review.
 This is a classroom prototype, not a production clinical system.
@@ -164,3 +168,58 @@ Institute, Inc.
 This application is not endorsed by Regenstrief Institute or the LOINC Committee.
 See [LICENSE_NOTICES.md](LICENSE_NOTICES.md). Original source data and template are
 not distributed by this repository.
+
+## Using terminology search
+
+Open the **Terminology search** tab. Select Order, Result, or Both and choose text
+search or exact-code lookup. Both gives separate query fields and results for each
+track. Submit with **Search terminology**; **Reset search** clears results. Changing
+context, mode, configuration or the database invalidates older displayed results.
+No candidate is assigned automatically. A no-result search says only that the
+current search found no candidates.
+
+Query normalization affects only user search text: Unicode NFKC normalization,
+case folding, punctuation/underscore separation and duplicate-token removal. It
+keeps at most 256 characters and 12 distinct tokens. Lexical aliases are shown:
+hgb/hb/haemoglobin → hemoglobin, glu → glucose, na → sodium. These are retrieval
+hints, not verified semantic synonym rules. There is no specimen/property inference.
+Exact lookup trims whitespace, normalizes fullwidth text and selected typographic
+dashes, then requires the complete digits-checkdigit form without inventing digits.
+
+Text search requires every token group; alias alternatives within a group use OR.
+FTS syntax from user input is never executed. SQL values are parameterized. Results
+prefer exact component-name wording (full query, then a token/alias), then use
+SQLite BM25 text relevance and code ties. This is lexical ordering, not six-axis
+semantic scoring or confidence. Without FTS5, LIKE_FALLBACK performs parameterized
+substring matching with ASCII-only case folding and deterministic name-length/code
+ordering after the same lexical tier. It can yield a different pool.
+
+Configure bounds in .env or environment variables:
+
+```dotenv
+RETRIEVAL_LIMIT=50
+INACTIVE_RETRIEVAL_LIMIT=10
+RETRIEVAL_TIMEOUT_MS=3000
+```
+
+The total cap includes reserved other-status slots, and at least one ACTIVE slot
+is retained if available. Empty input performs no database query. The SQL time
+budget interrupts expensive work and requests a more specific query; runtime
+also includes setup validation outside that SQL budget. There is no global match
+count query. A limit indicator means additional matching terms may be omitted.
+
+Local absolute paths are hidden by default. **Setup diagnostics → Show local setup
+paths** is an explicit troubleshooting option. Existing source/import status and
+license displays remain intact.
+
+## Development search smoke checks
+
+```sh
+LOINC_VERSION=2.83 .venv/bin/python scripts/retrieval_smoke.py
+```
+
+This emits a JSON report. An optional `--output output/new-smoke-report.json` writes
+a new file and refuses to overwrite existing reports. These development checks
+are separate from final independent evaluation. Recorded results and known misses
+are in [retrieval_validation.md](docs/retrieval_validation.md) and
+[retrieval_smoke_results.json](docs/retrieval_smoke_results.json).

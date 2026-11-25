@@ -2,8 +2,8 @@
 
 ## Scope and authority
 - Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
-- Follow the user's latest explicit scope. The latest request authorizes Phase 1A local ingestion only, using the existing `.venv`. Stop after ingestion for review. Do not implement candidate retrieval, scoring, live LLM integration, or workbook generation. No additional dependency installation is authorized.
-- Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the product title may be LOINC Mapping & Submission Copilot.
+- Follow the user's latest explicit scope. The latest request authorizes Phase 1B deterministic candidate retrieval and the application naming update only, using the existing `.venv`. Stop after retrieval for review. Do not implement six-axis semantic scoring, live LLM integration, or workbook generation. No additional dependency installation is authorized.
+- Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the approved product title is AI-Assisted LOINC Mapping System, with subtitle Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation.
 - Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
 - Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
 
@@ -44,3 +44,10 @@
 ## Ingestion maintenance
 - Preserve raw CSV values as text and all official columns. Generated SQLite is read-only to the app; rebuild using the build script rather than editing rows. Keep publication atomic and test failed rebuild preservation.
 - Release references are reviewed data in `docs/release_reference.json`, separate from configured release. Unknown references must be labeled unverified; known-count discrepancies must prevent publication. Local source hashes do not prove publisher authenticity.
+
+## Retrieval maintenance
+- Query normalization/aliases affect user text only. Do not alter official terms, infer axes, or treat lexical relevance as semantic equivalence.
+- Keep SQL parameterized, pools bounded, ordering reproducible and inactive terms separately visible. ORDER_OBS alone never excludes a term in either mapping context.
+- Candidate fields preserve raw source strings. Show the strategy, submitted/normalized query, elapsed time, release and limit indicator. No retrieved candidate is an automatic recommendation.
+- Keep development smoke targets/results separate from final independent evaluation. Record misses and verify target codes/axes against the official database before claiming them as expected targets.
+- Do not expose personal absolute paths in normal search UI/errors; setup path display requires explicit opt-in.

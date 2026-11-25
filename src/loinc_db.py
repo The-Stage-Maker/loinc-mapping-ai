@@ -342,11 +342,14 @@ def inspect_database(settings: Settings, *, verify_hashes: bool = False) -> dict
                     raise ValueError(f'{source.filename}: source size/mtime changed; rebuild to validate.')
                 if verify_hashes and sha256_file(path) != source.sha256:
                     raise ValueError(f'{source.filename}: source hash changed; rebuild to validate.')
-            if manifest.fts5_available:
+            fts_runtime_available = bool(connection.execute(
+                "SELECT 1 FROM pragma_module_list WHERE name='fts5'").fetchone())
+            if manifest.fts5_available and fts_runtime_available:
                 connection.execute('SELECT * FROM loinc_fts LIMIT 0')
         return {'ok': True, 'status': 'COMPLETE', 'detail': 'Validated import available.',
                 'size_bytes': settings.db_path.stat().st_size,
                 'source_check': 'SHA-256' if verify_hashes else 'size/mtime only',
+                'fts_runtime_available': manifest.fts5_available and fts_runtime_available,
                 'manifest': manifest.model_dump()}
     except (sqlite3.Error, OSError, ValueError, ValidationError, KeyError, TypeError) as exc:
         return {'ok': False, 'status': 'INVALID_OR_STALE', 'detail': str(exc)}

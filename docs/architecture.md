@@ -118,3 +118,88 @@ The CLI's `--verify-hashes` additionally recomputes SHA-256. Corrupt, incomplete
 missing or stale databases cannot appear ready. These checks do not rerun every
 semantic validation or authenticate the source publisher. The build does perform
 full relational/FTS checks. No database-writing controls are exposed in the UI.
+
+## Phase 1B — deterministic lexical retrieval and naming
+
+The application and browser title are now **AI-Assisted LOINC Mapping System**,
+with subtitle **Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term
+Request Preparation**. Constants in config supply the UI titles. PROJECT_SPEC,
+README, project metadata, instructions, and tests were updated without changing
+planned features or the existing loinc-mapping-ai repository name.
+
+### Search boundary and query normalization
+
+`normalization.py` transforms only user queries, never source terms. NFKC and
+casefold unify common pasted forms; Unicode letter/number tokenization separates
+punctuation/underscores; tokens are deduplicated in input order. Character/token
+bounds are explicit and excess input is rejected rather than silently truncated.
+NUL is rejected. A small displayed alias map expands hgb, hb, haemoglobin, glu and
+na. It is a lexical convenience only, not a validated semantic synonym relation.
+FTS expressions quote every generated token and combine OR alternatives within
+AND groups. User quotes, operators, column names, prefix marks and SQL text are
+never forwarded as query language. There is no semantic normalization in this phase.
+
+Exact-code lookup uses a separate normalizer and a primary-key equality query.
+It accepts surrounding whitespace/fullwidth text and selected dash variants, but
+does not repair missing digits or claim check-digit validation.
+
+### Retrieval and stable ordering
+
+`search.py` uses the existing schema without modifying the database. It validates
+the current DB/source state, then opens a read-only connection and transaction and
+rechecks the captured manifest/release. All user values and limits are bound SQL
+parameters; dynamically assembled SQL contains only trusted field names and clause
+shapes. A progress handler enforces a configurable SQL execution budget.
+
+FTS5_LEXICAL searches only COMPONENT, LONG_COMMON_NAME, DisplayName, SHORTNAME and
+RELATEDNAMES2. The sort tiers are: component text exactly equals normalized query;
+component text equals a query token/alias; remaining textual matches. Within each
+tier BM25 ranks word relevance and BINARY LOINC_NUM breaks ties. This is a lexical
+field preference, not a comparison of semantic axes, clinical eligibility or a
+recommendation. It prevents some common analytes being crowded out by specialized
+names, but cannot guarantee retrieval of every defensible code.
+
+ACTIVE and non-ACTIVE pools are queried separately, using at most total-limit+1
+and inactive-cap+1 rows to detect truncation. Other statuses receive up to their
+configured allowance, with at least one ACTIVE slot retained when available. The
+combined default cap is 50 and inactive cap 10. Each partition retains its lexical
+ordering. Unique primary keys plus one FTS entry per source row prevent duplicates;
+no ORDER_OBS filter or semantic hard-conflict rule is applied.
+
+LIKE_FALLBACK runs if the imported DB lacks an FTS index, the runtime lacks FTS5,
+or a development caller explicitly requests fallback. It performs parameterized
+escaped substring comparisons across the same five fields, using the same query
+AND/OR groups. Ordering uses the same lexical component tier, then official long
+name length and BINARY code. ASCII-only case folding and substring matching mean
+its results can differ from FTS5. Index corruption and unexpected SQL failures
+are surfaced safely rather than disguised as a fallback or empty result.
+
+Database inspection now distinguishes FTS runtime availability from import
+validity, permitting a non-FTS Python build to use otherwise valid imported tables.
+Actual tests use a built non-FTS manifest/index and a simulated missing capability;
+no second physical non-FTS interpreter was installed.
+
+### Raw candidate values and independent contexts
+
+Candidate fields now retain raw source strings (including empty Method, spacing,
+and notices). User-input models keep their earlier trimming/validation behavior.
+An explicit mapping connects internal field names to official columns; the release
+comes from the captured manifest. Lexical/semantic scores remain null; no new
+semantic score or assignment field is computed.
+
+Each result records its order/result context, original/normalized query, aliases,
+strategy, caps, limit flag and runtime. Both-context UI requests issue separate
+searches. Identical queries intentionally retrieve identical pools across contexts;
+ORDER_OBS is informational. Inputs/mode/config/DB changes invalidate saved UI results.
+Search errors never expose filesystem paths. Detailed setup paths require an
+explicit opt-in checkbox; normal diagnostics are redacted.
+
+### Development evidence and limits
+
+`scripts/retrieval_smoke.py` first verifies expected target identifiers and all six
+axes against the official DB, then records pool membership/rank, top official
+records and elapsed time. The separate development report records misses honestly
+and is not used as final independent evaluation data. SQLite documentation for
+[FTS5](https://sqlite.org/fts5.html) informed quoted-token syntax and BM25 use.
+See [retrieval_validation.md](retrieval_validation.md) for actual measurements and
+failure cases, including broad-query truncation and an unlisted synonym.

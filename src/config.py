@@ -5,6 +5,9 @@ from pathlib import Path
 from dotenv import dotenv_values
 from pydantic import BaseModel, ConfigDict, Field
 
+APP_TITLE = 'AI-Assisted LOINC Mapping System'
+APP_SUBTITLE = 'Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation'
+
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DISCLAIMER = ('This tool provides decision support only. Final LOINC assignment '
               'requires qualified human review.')
@@ -26,6 +29,10 @@ class Settings(BaseModel):
     db_path: Path
     output_dir: Path
     release_reference_path: Path
+
+    retrieval_limit: int = Field(default=50, ge=1, le=200)
+    inactive_retrieval_limit: int = Field(default=10, ge=0, le=200)
+    retrieval_timeout_ms: int = Field(default=3000, ge=1, le=10000)
 
     def required_files(self) -> dict[str, Path]:
         return {
@@ -54,6 +61,9 @@ def load_settings(
     source = configured_path('LOINC_SOURCE_DIR', '../loinc-source-files')
     return Settings(
         project_root=root,
+        retrieval_limit=values.get('RETRIEVAL_LIMIT', '50'),
+        inactive_retrieval_limit=values.get('INACTIVE_RETRIEVAL_LIMIT', '10'),
+        retrieval_timeout_ms=values.get('RETRIEVAL_TIMEOUT_MS', '3000'),
         loinc_version=values.get('LOINC_VERSION') or None,
         source_dir=source,
         license_path=configured_path('LOINC_LICENSE_PATH', str(source / 'LoincLicense_5.8.txt')),

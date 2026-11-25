@@ -84,30 +84,30 @@ class AxisComparison(ProjectModel):
 
 
 class Candidate(ProjectModel):
-    """Internal names; the future importer must retain official source columns.
+    """Internal names; the importer retains official source columns.
 
-    Shape validation is not proof of official membership. Phase 1 must resolve
+    Shape validation is not proof of official membership. Retrieval must resolve
     every candidate against the imported, versioned official dataset.
     """
-    loinc_num: Text
-    long_common_name: Text
-    display_name: Text | None = None
-    component: Text
-    property: Text
-    time_aspect: Text
-    system: Text
-    scale: Text
-    method: Text | None = None
-    status: Text
-    order_obs: Text | None = None
-    class_name: Text | None = None
-    short_name: Text | None = None
-    related_names: Text | None = None
-    example_units: Text | None = None
-    version_first_released: Text | None = None
-    version_last_changed: Text | None = None
-    external_copyright_notice: Text | None = None
-    loinc_version: Text
+    loinc_num: str
+    long_common_name: str
+    display_name: str | None = None
+    component: str
+    property: str
+    time_aspect: str
+    system: str
+    scale: str
+    method: str | None = None
+    status: str
+    order_obs: str | None = None
+    class_name: str | None = None
+    short_name: str | None = None
+    related_names: str | None = None
+    example_units: str | None = None
+    version_first_released: str | None = None
+    version_last_changed: str | None = None
+    external_copyright_notice: str | None = None
+    loinc_version: str
     lexical_score: float | None = Field(default=None, ge=0, le=100, allow_inf_nan=False)
     semantic_score: float | None = Field(default=None, ge=0, le=100, allow_inf_nan=False)
     axis_results: list[AxisComparison] = Field(default_factory=list)

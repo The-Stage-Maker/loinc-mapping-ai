@@ -1,8 +1,8 @@
 You are my lead software engineer and AI application architect.
 Help me build a complete, working capstone project named:
-LOINC Mapping & Submission Copilot
+AI-Assisted LOINC Mapping System
 Subtitle:
-An Evidence-Grounded AI System for LOINC Candidate Discovery, Semantic Review, and New-Term Request Preparation
+Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation
 ============================================================
 1. PROJECT CONTEXT
 ============================================================
