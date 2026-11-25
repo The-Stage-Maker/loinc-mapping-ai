@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project secrets, official artifacts, and generated files
+.env.*
+!.env.example
+data_internal/
+Loinc.csv
+MapTo.csv
+SourceOrganization.csv
+LoincLicense*.txt
+LoincLabSubmissionTemplate.xlsx
+Loinc_*.zip
+data/loinc/*
+!data/loinc/README.md
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+output/*
+!output/.gitkeep
+.DS_Store

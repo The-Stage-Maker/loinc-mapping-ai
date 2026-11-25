@@ -1,0 +1,42 @@
+# Persistent project instructions
+
+## Scope and authority
+- Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
+- Follow the user's latest explicit scope. The latest November 24, 2026 request authorizes Phase 0 foundation and dependency installation into `.venv` only. Stop after foundation until Phase 1 is authorized. Do not implement retrieval, scoring, live LLM integration, or workbook generation in Phase 0.
+- Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the product title may be LOINC Mapping & Submission Copilot.
+- Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
+- Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
+
+## Purpose and boundaries
+- Deliver a classroom prototype by December 18, 2026: functional app, 8–10 minute demo, 4–6 page report, reproducible repository and README.
+- Use official public LOINC files/documentation and purpose-built synthetic examples only. No PHI, patient reports, employer identifiers, proprietary test codes, internal mappings, documents, credentials, or production data.
+- Human reviewers make final assignments. Always show the decision-support disclaimer. Do not claim clinical validation or endorsement by Regenstrief or the LOINC Committee.
+- Defer production deployment, integrations, authentication, ontology work, autonomous agent frameworks, and automatic submissions until after the deadline.
+
+## Architecture and correctness
+- Use approved Python 3.12.5 in a local `.venv`, Streamlit, Pydantic, SQLite/FTS5, RapidFuzz, pandas, openpyxl, pytest, python-dotenv, and the OpenAI SDK. Approve installation separately. Keep services small, typed, and understandable.
+- Use code for retrieval and scoring, generative AI for evidence-backed interpretation/explanation, and humans for approval. Do not send the full terminology database to the LLM.
+- Preserve official CSV field names/content in storage. If Python models use descriptive names, use explicit mappings/aliases; never silently rewrite source semantics.
+- Every displayed code must resolve to the pinned local release and include its official display name, status, release, six axes, and ORDER_OBS context. Retain external copyright notices.
+- Validate AI-recommended codes against the exact per-case shortlist. Reject invalid codes and unsafe model outputs; an LLM cannot clear a deterministic hard conflict.
+- Treat ORDER_OBS as supporting context, never a sole exclusion rule. Unknown evidence is not a mismatch. Blank Method is not automatically a conflict. Normalization and units clues are documented inferences, not proof.
+- Analyze order and result tracks independently. Keep candidate eligibility, review outcome, and submission-draft state distinct. A no-match outcome describes this search and evidence, not proof that no LOINC term exists.
+- Support deterministic operation without API access. Mock behavior must be clearly labeled and must not be reported as measured live-model performance.
+- Record dataset version and hashes, prompt/model configuration, evidence, scoring rules, shortlist and rejection reasons for reproducibility. Avoid raw prompt logging by default.
+
+## Files, privacy, and licensing
+- Never fabricate missing official files or release identifiers. `VersionLastChanged` and license filename `5.8` do not establish the release version.
+- Keep official datasets, derived databases, secrets, and user-generated outputs out of Git. Preserve `.env.example` with placeholders when implementation is authorized.
+- Review the supplied license and applicable official terms before redistributing source artifacts, templates, or derived data. Include the specification's attribution in README, About, and LICENSE_NOTICES.md during implementation.
+- Export dated draft workbooks to `output/`, preserving official sheets, formatting, examples, and formulas where supported. Never invent submitter details or other missing facts. Verify original-template hashes and exported workbook structure.
+
+## Delivery discipline
+- Implement one approved increment at a time; update the milestone tracker and decision log with evidence.
+- Run meaningful checks for retrieval, hard conflicts, candidate allowlists, offline behavior, MapTo, and workbook integrity as the relevant modules are introduced.
+- Never hardcode an expected correct code before verifying it and its six axes against the pinned official CSV. Do not tune evaluation solely to curated demo cases.
+- Report what changed, validation results, limitations, and next steps in beginner-friendly language. Do not imply tests or live API checks ran when they did not.
+
+## Confirmed release and deferred decisions
+- The owner confirmed LOINC 2.83, released August 19, 2026, package Loinc_2.83.zip; reference counts are 112,405 total concepts and 69,651 laboratory concepts. Sources: https://loinc.org/downloads and https://loinc.org/kb/loinc-release-notes. Phase 1 must verify imported counts and investigate differences.
+- Keep release configurable; .env.example sets LOINC_VERSION=2.83. Future evaluation outputs must include the configured release. No automated release updater is in scope.
+- Live model selection and API spending decisions are deferred to the AI integration phase.
