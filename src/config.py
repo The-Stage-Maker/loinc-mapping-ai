@@ -25,6 +25,7 @@ class Settings(BaseModel):
     template_path: Path
     db_path: Path
     output_dir: Path
+    release_reference_path: Path
 
     def required_files(self) -> dict[str, Path]:
         return {
@@ -59,4 +60,5 @@ def load_settings(
         template_path=configured_path('LOINC_TEMPLATE_PATH', str(source / 'LoincLabSubmissionTemplate.xlsx')),
         db_path=configured_path('LOINC_DB_PATH', 'data/loinc/loinc.sqlite3'),
         output_dir=configured_path('OUTPUT_DIR', 'output'),
+        release_reference_path=configured_path('LOINC_RELEASE_REFERENCE_PATH', 'docs/release_reference.json'),
     )

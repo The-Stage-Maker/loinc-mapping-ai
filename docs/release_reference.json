@@ -1,0 +1,13 @@
+{
+  "2.83": {
+    "release_date": "2026-08-19",
+    "package": "Loinc_2.83.zip",
+    "source_url": "https://loinc.org/downloads",
+    "counts_url": "https://loinc.org/kb/loinc-release-notes",
+    "checked_on": "2026-11-24",
+    "total": 112405,
+    "by_class_type": {"1": 69651, "2": 28786, "3": 1161, "4": 12807},
+    "by_status": {"ACTIVE": 99737, "DEPRECATED": 5008, "DISCOURAGED": 2224, "TRIAL": 5436},
+    "evidence_note": "Official downloads and release notes reviewed independently on 2026-11-24. Counts include all statuses; laboratory means CLASSTYPE=1. This is a transcribed reference, not a publisher-signed manifest. No original package checksum has been verified."
+  }
+}

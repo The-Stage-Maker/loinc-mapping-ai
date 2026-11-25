@@ -2,7 +2,7 @@
 
 ## Scope and authority
 - Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
-- Follow the user's latest explicit scope. The latest November 24, 2026 request authorizes Phase 0 foundation and dependency installation into `.venv` only. Stop after foundation until Phase 1 is authorized. Do not implement retrieval, scoring, live LLM integration, or workbook generation in Phase 0.
+- Follow the user's latest explicit scope. The latest request authorizes Phase 1A local ingestion only, using the existing `.venv`. Stop after ingestion for review. Do not implement candidate retrieval, scoring, live LLM integration, or workbook generation. No additional dependency installation is authorized.
 - Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the product title may be LOINC Mapping & Submission Copilot.
 - Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
 - Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
@@ -40,3 +40,7 @@
 - The owner confirmed LOINC 2.83, released August 19, 2026, package Loinc_2.83.zip; reference counts are 112,405 total concepts and 69,651 laboratory concepts. Sources: https://loinc.org/downloads and https://loinc.org/kb/loinc-release-notes. Phase 1 must verify imported counts and investigate differences.
 - Keep release configurable; .env.example sets LOINC_VERSION=2.83. Future evaluation outputs must include the configured release. No automated release updater is in scope.
 - Live model selection and API spending decisions are deferred to the AI integration phase.
+
+## Ingestion maintenance
+- Preserve raw CSV values as text and all official columns. Generated SQLite is read-only to the app; rebuild using the build script rather than editing rows. Keep publication atomic and test failed rebuild preservation.
+- Release references are reviewed data in `docs/release_reference.json`, separate from configured release. Unknown references must be labeled unverified; known-count discrepancies must prevent publication. Local source hashes do not prove publisher authenticity.

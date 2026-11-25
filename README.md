@@ -5,11 +5,13 @@ and New-Term Request Preparation
 
 DADS 5250 Generative AI in Practice capstone. Deadline: December 18, 2026.
 
-## Current scope: Phase 0 foundation
+## Current scope: Phase 1A local ingestion
 
-The app displays environment diagnostics, the configured release, required file
-status, and CSV header validation. It does not import terminology rows, search
-candidates, score mappings, call an LLM, or generate workbooks yet.
+The app displays environment/source checks and the local database's import status,
+release comparison, row counts, hashes, schema version and validation results.
+The importer reads the original CSVs in place, preserving all columns and values,
+then builds SQLite tables and a full-text index for future use. Candidate retrieval,
+scoring, AI integration, and workbook generation are not implemented.
 
 This tool provides decision support only. Final LOINC assignment requires qualified human review.
 This is a classroom prototype, not a production clinical system.
@@ -75,16 +77,40 @@ remain blank. Do not put keys in documentation, source code, or screenshots.
 From the repository root:
 
 ```sh
-LOINC_VERSION=2.83 .venv/bin/python scripts/verify_setup.py
+LOINC_VERSION=2.83 .venv/bin/python scripts/build_loinc_db.py
+LOINC_VERSION=2.83 .venv/bin/python scripts/verify_setup.py --verify-hashes
 .venv/bin/python -m pytest -q
 LOINC_VERSION=2.83 .venv/bin/python -m streamlit run app.py --browser.gatherUsageStats false --server.address 127.0.0.1
 ```
 
 Open `http://localhost:8501`. Stop the server with Control-C. If `.env` is configured,
 the `LOINC_VERSION=2.83` prefix is unnecessary. No API key is needed.
-The verifier exits with status 1 when required configuration/files are missing
-or headers are invalid. It reads headers without importing rows or changing files.
-A passing check confirms basic setup, not semantic accuracy or full release integrity.
+The build is repeatable: it creates a temporary database beside the destination,
+checks it, closes it, then atomically replaces the old database. “Atomically” means
+readers see the old or the completed new file, rather than a half-built file. A
+failed build preserves the previous database. Close database-writing tools before
+rebuilding; the app opens the database read-only. The verifier exits with status 1
+for missing, invalid, stale, or release-mismatched databases/configuration.
+`--verify-hashes` rehashes all three CSVs. The screen uses faster size/mtime source
+checks and database counts/quick_check; it labels this limitation. Neither mode
+claims clinical correctness or publisher authentication.
+
+Set `LOINC_DB_PATH` to change the generated database location and
+`LOINC_RELEASE_REFERENCE_PATH` to select a reviewed release-count reference JSON.
+Both resolve relative to the repository root. All original paths remain configurable;
+no personal absolute paths are embedded in application code.
+
+The build uses 1,000-row batches, requires exact required-column spelling, rejects
+blank required values and malformed rows/identifiers, and rejects duplicate primary
+keys. It preserves optional blanks, including Method and ORDER_OBS. MapTo sources
+and targets must exist locally; self-links and duplicate source-target pairs fail.
+Multi-target relationships and non-ACTIVE targets are retained and counted.
+SourceOrganization remains a separate table; no unverified join is invented.
+
+A build lock prevents overlapping builds from this tool. If interrupted by a hard
+process kill, temporary files and a lock may remain. Confirm no build is running
+before manually removing a stale `*-build.lock` or orphan `*-build-*.sqlite3` file.
+Do not remove an active database's SQLite recovery sidecars to bypass a build error.
 
 ## Release provenance
 
@@ -93,17 +119,25 @@ release 2.83, dated **August 19, 2026**, from
 [LOINC downloads](https://loinc.org/downloads), with
 [release notes](https://loinc.org/kb/loinc-release-notes).
 User-confirmed reference counts: **112,405 total concepts** and **69,651 laboratory concepts**.
-These details are recorded as owner-confirmed provenance; the downloaded CSV has
-not yet been imported or reconciled against those counts.
+The [official release notes](https://loinc.org/kb/loinc-release-notes) and download
+metadata were independently checked on November 24, 2026. Reviewed counts/date
+are recorded in `docs/release_reference.json`, separately from runtime configuration.
+The real build matches total, class-type (laboratory is `CLASSTYPE=1`) and status
+counts. The package checksum is **not** verified: the original ZIP is not available
+locally. Local SHA-256 hashes identify the ingested files, without proving publisher
+authenticity. MapTo and organization CSV/database counts reconcile, but no independent
+published counts were found for those accessory files.
 
-Phase 1 must compare actual row counts, define the laboratory subset from reliable
-release documentation, and investigate discrepancies rather than silently
-accepting them. `VersionLastChanged` and the license filename do not establish a
-release. Future import manifests and evaluation results must carry the configured
-release version. Import logic will be data-driven so later releases do not require
-core-code edits. The owner reports monthly releases beginning in 2027; automatic
-release updates remain out of scope. Do not infer the downloaded release solely
-from whatever release is current online.
+The importer refuses to publish known-release count discrepancies. An unlisted
+release can still import, explicitly marked `NOT_INDEPENDENTLY_VERIFIED`; add a
+reviewed reference JSON entry to compare its documented counts without editing
+core application logic. `VersionLastChanged` and the license filename never
+establish the dataset release. Future evaluation results must carry the configured
+release. Monthly/automatic release updates remain out of scope.
+
+See [actual schema](docs/database_schema.sql) and
+[Phase 1A measured validation](docs/ingestion_validation.md) for build measurements,
+source hashes, exact-value checks, MapTo status statistics, and limitations.
 
 ## Architecture and progress
 
@@ -114,8 +148,8 @@ catching invalid values before later workflow steps. Order and result profiles
 remain separate. `ORDER_OBS` is supporting metadata only.
 
 See [the implementation plan](docs/implementation_plan.md) and
-[architecture decisions](docs/architecture.md). Tests use clearly labeled synthetic
-inputs and header-only CSV fixtures, not invented official rows or expected codes.
+[architecture decisions](docs/architecture.md). Tests use clearly labeled synthetic inputs, CSV rows and header-only fixtures.
+Synthetic test identifiers are not claimed to be official codes or correct mappings.
 `.gitignore` excludes official files, local secrets, databases, and generated output.
 
 ## LOINC attribution

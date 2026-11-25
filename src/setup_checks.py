@@ -2,11 +2,13 @@
 import platform
 import sqlite3
 import sys
+from typing import Any
 from importlib.metadata import PackageNotFoundError, version
 
 from pydantic import BaseModel
 
 from src.config import Settings
+from src.loinc_db import inspect_database
 from src.loinc_loader import CSVValidationError, REQUIRED_HEADERS, validate_csv_header
 
 DEPENDENCIES = ('streamlit', 'pydantic', 'pandas', 'openpyxl', 'RapidFuzz',
@@ -19,7 +21,9 @@ class CheckResult(BaseModel):
     detail: str
 
 
-def check_setup(settings: Settings) -> list[CheckResult]:
+def check_setup(
+    settings: Settings, *, database_status: dict[str, Any] | None = None,
+) -> list[CheckResult]:
     results = [
         CheckResult(name='Python', ok=sys.version_info[:2] == (3, 12),
                     detail=f'{platform.python_version()} — {sys.executable}'),
@@ -59,4 +63,14 @@ def check_setup(settings: Settings) -> list[CheckResult]:
             results.append(CheckResult(name=name, ok=True, detail=detail))
         except (CSVValidationError, OSError, ValueError) as exc:
             results.append(CheckResult(name=name, ok=False, detail=str(exc)))
+    database = database_status if database_status is not None else inspect_database(settings)
+    detail = database['detail']
+    if database['ok']:
+        manifest = database['manifest']
+        detail = (f"Release {manifest['configured_release']}; schema {manifest['schema_version']}; "
+                  f"imported {manifest['imported_at_utc']}; "
+                  f"counts {[source['rows'] for source in manifest['sources']]}; "
+                  f"release check {manifest['release_comparison']['status']}; "
+                  f"source check {database['source_check']}.")
+    results.append(CheckResult(name='Local database', ok=database['ok'], detail=detail))
     return results

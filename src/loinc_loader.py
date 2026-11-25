@@ -1,10 +1,10 @@
-"""Read-only header validation. CSV row import belongs to Phase 1."""
+"""Read-only header validation shared by diagnostics and the streaming importer."""
 import csv
 from pathlib import Path
 
 REQUIRED_LOINC_COLUMNS = (
     'LOINC_NUM', 'COMPONENT', 'PROPERTY', 'TIME_ASPCT', 'SYSTEM', 'SCALE_TYP',
-    'METHOD_TYP', 'CLASS', 'VersionLastChanged', 'STATUS', 'RELATEDNAMES2',
+    'METHOD_TYP', 'CLASS', 'CLASSTYPE', 'VersionLastChanged', 'STATUS', 'RELATEDNAMES2',
     'SHORTNAME', 'ORDER_OBS', 'EXAMPLE_UNITS', 'LONG_COMMON_NAME',
     'EXAMPLE_UCUM_UNITS', 'STATUS_REASON', 'STATUS_TEXT', 'COMMON_TEST_RANK',
     'COMMON_ORDER_RANK', 'VersionFirstReleased', 'DisplayName',
