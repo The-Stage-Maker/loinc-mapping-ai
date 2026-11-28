@@ -2,7 +2,7 @@
 
 ## Scope and authority
 - Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
-- Follow the user's latest explicit scope. The latest request authorizes Phase 1B deterministic candidate retrieval and the application naming update only, using the existing `.venv`. Stop after retrieval for review. Do not implement six-axis semantic scoring, live LLM integration, or workbook generation. No additional dependency installation is authorized.
+- Follow the user's latest explicit scope. The latest request authorizes Phase 1C deterministic six-axis comparison/scoring and manual semantic-profile UI, using the existing `.venv`. Stop after Phase 1C for human review. Do not implement live LLM integration or workbook generation. No additional dependency installation is authorized. Preserve approved Phase 1B retrieval behavior.
 - Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the approved product title is AI-Assisted LOINC Mapping System, with subtitle Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation.
 - Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
 - Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
@@ -51,3 +51,11 @@
 - Candidate fields preserve raw source strings. Show the strategy, submitted/normalized query, elapsed time, release and limit indicator. No retrieved candidate is an automatic recommendation.
 - Keep development smoke targets/results separate from final independent evaluation. Record misses and verify target codes/axes against the official database before claiming them as expected targets.
 - Do not expose personal absolute paths in normal search UI/errors; setup path display requires explicit opt-in.
+
+## Semantic comparison and scoring maintenance
+- Read docs/scoring_rules.md and docs/scoring_validation.md. Rules are bounded project policies, not official LOINC mapping decisions. Keep comparisons, hard-conflict guards and numeric ranking separate.
+- Record raw local/official values, state, rule ID, evidence provenance/source and explanation. Unrecognized relationships stay UNKNOWN; do not reuse lexical retrieval aliases as semantic equivalence.
+- Confirmed hard conflicts require explicit evidence and block shortlist eligibility regardless of points. Inferred values cannot establish hard conflicts or satisfy explicit core evidence.
+- Preserve fixed maximum points and separate compared-axis coverage from correctness. All scores require human review, with no automatic approval threshold or emitted recommendation.
+- Missing local Method is different from an official methodless term. Optional missing-name eligibility requires explicit supported non-distinguishing applicability; unknown named methods do not get that exemption.
+- Panels/membership limits and non-ACTIVE terms require expert review. Do not infer global LOINC absence from the bounded pool. Live model choice and API spending remain deferred.

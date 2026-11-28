@@ -1,4 +1,4 @@
-"""Phase 1B deterministic retrieval and setup screen. No mapping or external API calls."""
+"""Phase 1C manual semantic comparison, retrieval and setup screen. No mapping or external API calls."""
 import streamlit as st
 from pydantic import ValidationError
 
@@ -13,7 +13,7 @@ st.caption(APP_SUBTITLE)
 st.warning('Classroom prototype — not a production clinical system. ' + DISCLAIMER)
 st.info('Use public terminology and synthetic examples only. Do not enter patient '
         'information, PHI, or proprietary organizational data.')
-st.write('Phase 1B: Deterministic Candidate Retrieval')
+st.write('Phase 1C: Deterministic Six-Axis Comparison and Scoring')
 try:
     settings = load_settings()
 except (ValidationError, OSError):
@@ -65,6 +65,6 @@ with setup_tab:
         st.warning(f"Database status: {database['status']}. {safe_detail(database['detail'])}")
 with st.expander('About and license', expanded=True):
     st.write('Educational decision support for LOINC mapping. '
-             'Mapping, AI review, and workbook export are planned for later phases.')
+             'AI review and workbook export are planned for later phases.')
     st.text(ATTRIBUTION)
     st.write('This application is not endorsed by Regenstrief Institute or the LOINC Committee.')

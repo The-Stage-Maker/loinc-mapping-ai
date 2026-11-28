@@ -1,0 +1,6 @@
+{
+  "version": "experimental-v1",
+  "weights": {"component": 30, "property": 20, "time_aspect": 10, "system": 20, "scale": 12, "method": 8},
+  "multipliers": {"MATCH": 1.0, "COMPATIBLE": 0.75, "CONFLICT": 0, "UNKNOWN": 0},
+  "shortlist_limit": 5
+}

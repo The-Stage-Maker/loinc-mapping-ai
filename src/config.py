@@ -28,6 +28,7 @@ class Settings(BaseModel):
     template_path: Path
     db_path: Path
     output_dir: Path
+    scoring_config_path: Path
     release_reference_path: Path
 
     retrieval_limit: int = Field(default=50, ge=1, le=200)
@@ -61,6 +62,7 @@ def load_settings(
     source = configured_path('LOINC_SOURCE_DIR', '../loinc-source-files')
     return Settings(
         project_root=root,
+        scoring_config_path=configured_path('SCORING_CONFIG_PATH', 'config/scoring.json'),
         retrieval_limit=values.get('RETRIEVAL_LIMIT', '50'),
         inactive_retrieval_limit=values.get('INACTIVE_RETRIEVAL_LIMIT', '10'),
         retrieval_timeout_ms=values.get('RETRIEVAL_TIMEOUT_MS', '3000'),

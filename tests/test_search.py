@@ -291,3 +291,31 @@ def test_ui_exact_lookup_empty_and_no_result_wording(search_settings, monkeypatc
     assert not app.exception and not app.dataframe
     app.button[0].click().run()
     assert any('no search was run' in item.value for item in app.info)
+
+
+def test_manual_semantic_profile_scoring_ui_and_conflict_gate(search_settings, monkeypatch):
+    from streamlit.testing.v1 import AppTest
+    monkeypatch.setenv('LOINC_VERSION','9.99')
+    monkeypatch.setenv('LOINC_SOURCE_DIR',str(search_settings.source_dir))
+    monkeypatch.setenv('LOINC_DB_PATH',str(search_settings.db_path))
+    app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=15)
+    app.text_input(key='result_query').input('glucose')
+    app.button[0].click().run()
+    for axis,value in dict(component='Glucose',property='Synthetic property',time_aspect='Synthetic time',
+                           system='Synthetic system',scale='Synthetic scale').items():
+        app.text_input(key=f'semantic_result_{axis}').input(value)
+    app.selectbox(key='method_context_result').select('no')
+    app.text_input(key='method_context_support_result').input('Synthetic evidence: no distinguishing method')
+    next(button for button in app.button if button.label=='Compare and score result candidates').click().run()
+    assert not app.exception
+    report=app.session_state['scoring_report_result'][1]
+    assert report.shortlist and report.requires_human_review and report.recommended_loinc is None
+    assert report.shortlist[0].weighted_score==92
+    app.text_input(key='semantic_result_component').input('Sodium')
+    next(button for button in app.button if button.label=='Compare and score result candidates').click().run()
+    assert not app.exception
+    report=app.session_state['scoring_report_result'][1]
+    assert not report.shortlist and all(item.hard_conflicts for item in report.ranked_active)
+    app.selectbox(key='provenance_result_component').select('inferred')
+    next(button for button in app.button if button.label=='Compare and score result candidates').click().run()
+    assert any('inferences need a rationale' in item.value for item in app.error)

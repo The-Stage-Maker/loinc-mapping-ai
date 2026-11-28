@@ -203,3 +203,59 @@ and is not used as final independent evaluation data. SQLite documentation for
 [FTS5](https://sqlite.org/fts5.html) informed quoted-token syntax and BM25 use.
 See [retrieval_validation.md](retrieval_validation.md) for actual measurements and
 failure cases, including broad-query truncation and an unlisted synonym.
+
+## Phase 1C — manual semantic comparison and deterministic ranking
+
+Owner approved the reviewed Phase 1B at commit c67ee4e. This increment keeps the
+retrieval engine unchanged and adds explicit stages:
+
+- `scoring_models.py`: evidence-rich manual profiles, comparison/config/report contracts.
+- `semantic_rules.json` and `semantic_comparison.py`: versioned whole-field aliases
+  and bounded relationships; four uppercase comparison states with raw values and sources.
+- `hard_conflicts.py`: a separate explicit-evidence gate independent of points.
+- `scoring.py`: weighted points, coverage, evidence eligibility and stable ranking.
+- `scoring_ui.py`: per-track profile forms and auditable review displays.
+
+The new uppercase semantic comparison model is separate from the earlier legacy
+Candidate/LLM review schema; retrieval's raw Candidate objects are copied rather
+than mutated. CandidateReview is not used to recommend codes in this phase.
+Scoring reports always require human review and have a null recommended_loinc.
+
+This separation prevents a high lexical score or numeric semantic score from
+clearing an established conflict. Inference-based potential conflicts remain
+UNKNOWN. Eligibility is structural evidence policy (explicit comparable core
+axes, compatible/applicable method, ACTIVE status, no panel limitation), never a
+numeric cutoff. Missing optional Method remains UNKNOWN and unscored; a supported
+explicit non-distinguishing assertion can make its absent name nonessential.
+Unknown named methods do not use that exemption.
+
+Default points use the approved 30/20/10/20/12/8 weights and experimental 1/.75/0/0
+multipliers, loaded from config/scoring.json through SCORING_CONFIG_PATH. Maximum
+points retain all six weights. Compared-axis coverage counts established conflicts
+as well as matches, so it must not be read as correctness. Evidence counts keep
+explicit and inferred comparisons distinct. Tie-breaking uses points, coverage,
+original retrieval rank and code. Other statuses stay separate and rejected terms
+remain accessible. Eligible candidates beyond the configured cap remain eligible,
+but are not mislabeled as shortlisted or rejected.
+
+Profiles require sources/support for known values. Method significance is an
+explicit reviewer applicability assertion with supporting text, not an automatic
+inference from method names or units. Component modifiers are preserved, generic
+blood remains unresolved, XXX is not a wildcard, and absent Time is never Pt by
+default. Whole-field equality operates on already structured semantic assertions;
+lexical retrieval similarity is not passed into semantic equivalence.
+
+The UI retains query/pool and original fields above independent evidence forms.
+State signatures include the submitted profile, source text, pool/query/release and
+scoring config. Updates invalidate stale scoring displays. Detailed setup remains
+in its own tab, with paths hidden until explicit troubleshooting opt-in. Setup
+verification now also validates the scoring policy file.
+
+The official reference basis, bounded/provisional decisions and complete formula
+are documented in [scoring_rules.md](scoring_rules.md). Actual synthetic-profile /
+official-record evidence and limitations are in
+[scoring_validation.md](scoring_validation.md). Development targets are not promoted
+to independent evaluation data. No model provider, live call or workbook generation
+is introduced. Future Phase 2A must adapt structured extraction to these evidence
+contracts and preserve the deterministic hard gate, rather than allowing model
+interpretations to override it.

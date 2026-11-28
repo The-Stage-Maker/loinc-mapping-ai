@@ -8,6 +8,7 @@ from importlib.metadata import PackageNotFoundError, version
 from pydantic import BaseModel
 
 from src.config import Settings
+from src.scoring import load_scoring_config
 from src.loinc_db import inspect_database
 from src.loinc_loader import CSVValidationError, REQUIRED_HEADERS, validate_csv_header
 
@@ -73,4 +74,11 @@ def check_setup(
                   f"release check {manifest['release_comparison']['status']}; "
                   f"source check {database['source_check']}.")
     results.append(CheckResult(name='Local database', ok=database['ok'], detail=detail))
+    try:
+        policy = load_scoring_config(settings.scoring_config_path)
+        results.append(CheckResult(name='Scoring policy', ok=True,
+            detail=f'{policy.version}; six-axis weight total {sum(policy.weights.values()):g}; no approval threshold.'))
+    except (OSError, ValueError):
+        results.append(CheckResult(name='Scoring policy', ok=False,
+            detail='Scoring policy missing or invalid. Check SCORING_CONFIG_PATH; see .env.example.'))
     return results

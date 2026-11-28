@@ -5,17 +5,17 @@ and New-Term Request Preparation
 
 DADS 5250 Generative AI in Practice capstone. Deadline: December 18, 2026.
 
-## Current scope: Phase 1B deterministic candidate retrieval
+## Current scope: Phase 1C deterministic semantic comparison and scoring
 
-The app supports exact-code lookup and bounded terminology text search. It shows
-retrieved candidates with official names, six axes, status, ORDER_OBS, release,
-copyright notices, retrieval strategy, query, count and runtime. ACTIVE terms appear
-first, with other statuses presented separately. Order and result contexts remain
-independent. Results are **retrieved candidates, not mapping recommendations**;
-lexical relevance does not establish clinical or semantic equivalence.
+The app retains exact/text retrieval and adds a manually editable six-axis semantic
+profile for each order/result track. It compares explicit/inferred evidence against
+unchanged official candidate axes and shows rules, points, coverage, conflicts,
+missing information and a ranked shortlist for qualified human review.
 
-The validated ingestion/database and setup diagnostics remain available. Six-axis
-semantic scoring, AI integration and workbook generation are not implemented yet.
+A score is not a probability or clinical confidence. No code is recommended,
+assigned or automatically approved. Unknown meanings require clarification;
+confirmed hard conflicts exclude a candidate regardless of score. AI extraction,
+live LLM review and workbook generation remain planned for later phases.
 
 This tool provides decision support only. Final LOINC assignment requires qualified human review.
 This is a classroom prototype, not a production clinical system.
@@ -223,3 +223,45 @@ a new file and refuses to overwrite existing reports. These development checks
 are separate from final independent evaluation. Recorded results and known misses
 are in [retrieval_validation.md](docs/retrieval_validation.md) and
 [retrieval_smoke_results.json](docs/retrieval_smoke_results.json).
+
+## Manual semantic comparison and scoring
+
+After searching, use the per-track **semantic profile and comparison** form:
+
+1. Enter/correct Component, Property, Time, System, Scale and Method.
+2. Set provenance per axis. An explicit entry asserts its meaning; inferred entries
+   require a source and supporting rationale. Blank entries remain UNKNOWN.
+3. Separately state whether the method is clinically distinguishing, with supporting
+   evidence for yes/no. Generic “blood” does not establish serum/plasma or whole blood.
+4. Flag complex panels/membership limitations where applicable.
+5. Submit **Compare and score result/order candidates**. Displayed scores reflect
+   the submitted profile; submit again after changes.
+
+All official fields and original retrieval results remain visible. Comparison
+expanders show the four states, local/official values, rule IDs, evidence sources,
+raw notices and hard-conflict/review reasons. Inactive terms never enter the active
+shortlist. Fewer than three eligible terms produces a shorter list, not forced matches.
+
+Defaults are Component 30, Property 20, Time 10, System 20, Scale 12, Method 8.
+Weighted points = sum(weight × state multiplier), with MATCH 1, COMPATIBLE 0.75,
+CONFLICT/UNKNOWN 0. Coverage is independently reported as compared axes out of six,
+including established conflicts. Unknown axes never shrink the point maximum.
+Weights/multipliers are experimental project choices, not official LOINC rules.
+There is no automatic approval threshold.
+
+Edit `config/scoring.json` (or configure SCORING_CONFIG_PATH) to change validated
+weights and the 3–5 item shortlist limit. The rule catalog is version-controlled
+in `src/semantic_rules.json`; restart the app after catalog edits. Source terms
+remain untouched; no fuzzy semantic matching, unit-to-property inference or default
+missing Time is applied. Query aliases from retrieval are not semantic rules.
+
+```sh
+LOINC_VERSION=2.83 .venv/bin/python scripts/scoring_smoke.py
+```
+
+This development-only script verifies target axes and original DB hash and emits
+an auditable JSON report. `--output output/new-scoring-report.json` writes a new
+report and refuses to overwrite an existing file. It does not touch final evaluation.
+See [scoring rules](docs/scoring_rules.md),
+[scoring validation](docs/scoring_validation.md), and
+[recorded smoke results](docs/scoring_smoke_results.json).

@@ -1,0 +1,24 @@
+{
+  "version": "conservative-v1",
+  "sources": {
+    "parts": "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term",
+    "structure": "https://loinc.org/kb/faq/structure",
+    "mapping": "https://loinc.org/kb/faq/mapping",
+    "property": "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching",
+    "time": "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+  },
+  "aliases": {
+    "component": {"glucose": "Glucose", "sodium": "Sodium", "potassium": "Potassium", "creatinine": "Creatinine", "hemoglobin": "Hemoglobin", "haemoglobin": "Hemoglobin"},
+    "property": {"mcnc": "MCnc", "mass concentration": "MCnc", "scnc": "SCnc", "substance concentration": "SCnc", "mrat": "MRat", "prthr": "PrThr"},
+    "time_aspect": {"pt": "Pt", "point in time": "Pt", "24h": "24H", "24 h": "24H", "24-hour": "24H", "24 hours": "24H"},
+    "system": {"ser": "Ser", "serum": "Ser", "plas": "Plas", "plasma": "Plas", "ser/plas": "Ser/Plas", "serum or plasma": "Ser/Plas", "bld": "Bld", "whole blood": "Bld", "urine": "Urine", "csf": "CSF", "cerebrospinal fluid": "CSF"},
+    "scale": {"qn": "Qn", "quantitative": "Qn", "ord": "Ord", "ordinal": "Ord", "nom": "Nom", "nominal": "Nom", "nar": "Nar", "narrative": "Nar"},
+    "method": {"pcr": "PCR", "polymerase chain reaction": "PCR", "culture": "Culture", "hexokinase": "Hexokinase", "ia": "IA", "immunoassay": "IA", "methodless": "__METHODLESS__", "method independent": "__METHODLESS__"}
+  },
+  "component_alias_evidence": "Haemoglobin is an orthographic alias in the official 2.83 RELATEDNAMES2 field for the verified Hemoglobin blood term. Other aliases are full-name case variants; no retrieval abbreviation map is reused.",
+  "property_conflicts": [["MCnc", "SCnc"]],
+  "scale_conflicts": [["Qn", "Ord"], ["Qn", "Nom"], ["Ord", "Nom"]],
+  "system_conflicts": [["Bld", "Ser"], ["Bld", "Plas"], ["Bld", "Ser/Plas"], ["Urine", "Bld"], ["Urine", "Ser"], ["Urine", "Plas"], ["Urine", "Ser/Plas"], ["CSF", "Bld"], ["CSF", "Ser"], ["CSF", "Plas"], ["CSF", "Ser/Plas"], ["CSF", "Urine"]],
+  "method_conflicts": [["PCR", "Culture"]],
+  "policy_note": "Vocabulary definitions have official sources; these bounded decision tables and all score weights/multipliers are provisional project policies, not official LOINC mapping rules. No universal distinct-string conflict rule is used."
+}

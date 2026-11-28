@@ -2,6 +2,7 @@
 import streamlit as st
 
 from src.config import Settings
+from src.scoring_ui import render_scoring
 from src.search import SearchError, SearchResult, search_candidates
 
 
@@ -9,6 +10,7 @@ def _reset_search() -> None:
     st.session_state.pop('retrieval_results', None)
     for track in ('order', 'result'):
         st.session_state[f'{track}_query'] = ''
+        st.session_state.pop(f'scoring_report_{track}', None)
 
 
 def _render_result(result: SearchResult) -> None:
@@ -57,7 +59,7 @@ def render_search(settings: Settings, *, database_ready: bool) -> None:
     st.warning('Retrieved candidates are not validated mapping recommendations. '
                'Lexical relevance is not clinical or semantic equivalence. No code is assigned.')
     st.caption('Order and result contexts are searched separately. ORDER_OBS is supporting '
-               'metadata and never excludes a term. No semantic scoring is performed.')
+               'metadata and never excludes a term. Semantic comparison is a separate manual step below.')
     if not database_ready:
         st.info('Search requires a validated local database. Open Setup diagnostics for status and instructions.')
         return
@@ -89,6 +91,7 @@ def render_search(settings: Settings, *, database_ready: bool) -> None:
     if saved and saved[0] == signature:
         for result in saved[1]:
             _render_result(result)
+            render_scoring(settings, result)
     elif saved:
         st.session_state.pop('retrieval_results', None)
         st.caption('Search inputs or database changed. Run a new search.')
