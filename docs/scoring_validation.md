@@ -218,3 +218,20 @@ validation, final evaluation result, release approval, or authorization to imple
 Phase 2A is implied. Only this document and the implementation plan were edited;
 application logic, rules, retrieval, dependencies, official files and database were
 not changed. Automated tests were not rerun for this documentation-only update.
+
+## Phase 2A-1 follow-up status
+
+The later offline extraction increment adds a bounded evidence-consistency guard
+for the reported SCnc/mass-concentration inconsistency and shares the relevant
+checks with manual fallback. A visible mock-populated editable six-axis summary
+and independent evidence review are implemented; manual values also appear outside
+expanders. New tests address these cases, but this does not revise the original
+owner observations or claim comprehensive consistency/clinical validation.
+
+Broader classification, complete no-match/submission policy, weighted coverage and
+warning refinement remain future work. A minimal display guard distinguishes
+insufficient/unresolved evidence for safe integration; no submission workflow is
+added. See [extraction_design.md](extraction_design.md) and
+[extraction_validation.md](extraction_validation.md) for measured results and limits.
+New increment browser review remains pending; the Phase 1C manual record above
+remains historical development evidence, not final evaluation.

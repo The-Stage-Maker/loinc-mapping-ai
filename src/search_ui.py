@@ -65,15 +65,15 @@ def render_search(settings: Settings, *, database_ready: bool) -> None:
         return
     st.caption(f'Text-search pool limit: {settings.retrieval_limit}; inactive/other-status cap: '
                f'{settings.inactive_retrieval_limit}. Exact lookup returns at most one term.')
-    context = st.selectbox('Mapping context', ['Result', 'Order', 'Both'])
-    mode_label = st.selectbox('Search mode', ['Text search', 'Exact code lookup'])
+    context = st.selectbox('Mapping context', ['Result', 'Order', 'Both'],key='manual_mapping_context')
+    mode_label = st.selectbox('Search mode', ['Text search', 'Exact code lookup'],key='manual_search_mode')
     mode = 'text' if mode_label == 'Text search' else 'code'
     tracks = ['order', 'result'] if context == 'Both' else [context.lower()]
     with st.form('terminology_search'):
         queries = {track: st.text_input(f'{track.title()} query', key=f'{track}_query',
                                        max_chars=256) for track in tracks}
-        submitted = st.form_submit_button('Search terminology')
-    st.button('Reset search', on_click=_reset_search)
+        submitted = st.form_submit_button('Search terminology',key='manual_search_submit')
+    st.button('Reset search', on_click=_reset_search,key='manual_search_reset')
     signature = (context, mode, tuple(queries.items()), settings.loinc_version,
                  str(settings.db_path), settings.db_path.stat().st_mtime_ns,
                  settings.retrieval_limit, settings.inactive_retrieval_limit,

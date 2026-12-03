@@ -15,27 +15,35 @@ class ProjectModel(BaseModel):
 
 
 class AssayInput(ProjectModel):
-    local_name: Text
+    local_name: str
     mapping_type: Literal['order', 'result', 'both']
-    description: Text
-    component_hint: Text | None = None
-    specimen: Text | None = None
-    units: Text | None = None
-    result_format: Text | None = None
-    collection_timing: Text | None = None
-    method: Text | None = None
-    instrument: Text | None = None
-    reagent_kit: Text | None = None
-    typical_answers: list[Text] = Field(default_factory=list)
-    supporting_notes: Text | None = None
+    description: str
+    component_hint: str | None = None
+    specimen: str | None = None
+    units: str | None = None
+    result_format: str | None = None
+    collection_timing: str | None = None
+    method: str | None = None
+    instrument: str | None = None
+    reagent_kit: str | None = None
+    typical_answers: list[str] = Field(default_factory=list)
+    supporting_notes: str | None = None
+
+    @model_validator(mode='after')
+    def required_input(self) -> Self:
+        if not self.local_name.strip() or not self.description.strip():
+            raise ValueError('Test name and description must not be blank.')
+        return self
 
 
 class EvidenceItem(ProjectModel):
     field_name: Axis
-    extracted_value: Text | None = None
-    source_field: Text | None = None
-    supporting_text: Text | None = None
+    extracted_value: str | None = None
+    source_field: str | None = None
+    supporting_text: str | None = None
     inference_type: Literal['explicit', 'inferred', 'unknown']
+
+    inference_rationale: str | None = None
 
     @model_validator(mode='after')
     def validate_evidence(self) -> Self:
@@ -47,18 +55,30 @@ class EvidenceItem(ProjectModel):
         return self
 
 
+class MethodApplicability(ProjectModel):
+    distinguishing: Literal['yes', 'no', 'unknown'] = 'unknown'
+    inference_type: Literal['explicit', 'inferred', 'unknown'] = 'unknown'
+    source_field: str | None = None
+    supporting_text: str | None = None
+    inference_rationale: str | None = None
+
+
 class AssaySemanticProfile(ProjectModel):
     mapping_type: Track
-    component: Text | None = None
-    property: Text | None = None
-    time_aspect: Text | None = None
-    system: Text | None = None
-    scale: Text | None = None
-    method: Text | None = None
+    component: str | None = None
+    property: str | None = None
+    time_aspect: str | None = None
+    system: str | None = None
+    scale: str | None = None
+    method: str | None = None
     evidence: list[EvidenceItem] = Field(default_factory=list)
     missing_information: list[Text] = Field(default_factory=list)
     ambiguities: list[Text] = Field(default_factory=list)
     extraction_warnings: list[Text] = Field(default_factory=list)
+
+    contradictory_evidence: list[str] = Field(default_factory=list)
+    clarification_questions: list[str] = Field(default_factory=list)
+    method_applicability: MethodApplicability = Field(default_factory=MethodApplicability)
 
 
 class SemanticProfiles(ProjectModel):

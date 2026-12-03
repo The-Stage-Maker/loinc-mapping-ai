@@ -213,16 +213,16 @@ def test_ui_search_both_contexts_and_safe_path_display(search_settings, monkeypa
     monkeypatch.setenv('LOINC_DB_PATH', str(search_settings.db_path))
     app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / 'app.py')).run(timeout=15)
     assert app.title[0].value == 'AI-Assisted LOINC Mapping System'
-    app.selectbox[0].select('Both').run()
+    app.selectbox(key='manual_mapping_context').select('Both').run()
     app.text_input(key='order_query').input('sodium')
     app.text_input(key='result_query').input('glucose')
-    app.button[0].click().run()
+    app.button(key='manual_search_submit').click().run()
     assert not app.exception
     assert any('Order context' in item.value for item in app.subheader)
     assert any('Result context' in item.value for item in app.subheader)
     assert any('Strategy: FTS5_LEXICAL' in item.value for item in app.markdown)
     assert str(search_settings.source_dir) not in repr(app.table[0].value)
-    app.selectbox[0].select('Result').run()
+    app.selectbox(key='manual_mapping_context').select('Result').run()
     assert not any('Order context' in item.value for item in app.subheader)
 
 
@@ -278,18 +278,18 @@ def test_ui_exact_lookup_empty_and_no_result_wording(search_settings, monkeypatc
     app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / 'app.py')).run(timeout=15)
     assert any(c.value == 'Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation'
                for c in app.caption)
-    app.selectbox[1].select('Exact code lookup').run()
-    app.text_input[0].input('900000003-0')
-    app.button[0].click().run()
+    app.selectbox(key='manual_search_mode').select('Exact code lookup').run()
+    app.text_input(key='result_query').input('900000003-0')
+    app.button(key='manual_search_submit').click().run()
     assert not app.exception
     assert any('Strategy: EXACT_CODE' in item.value for item in app.markdown)
     assert app.dataframe[0].value.iloc[0]['STATUS'] == 'DEPRECATED'
-    app.text_input[0].input('900000099-0')
-    app.button[0].click().run()
+    app.text_input(key='result_query').input('900000099-0')
+    app.button(key='manual_search_submit').click().run()
     assert any('No candidates were found by the current search.' in item.value for item in app.info)
-    app.button[1].click().run()
+    app.button(key='manual_search_reset').click().run()
     assert not app.exception and not app.dataframe
-    app.button[0].click().run()
+    app.button(key='manual_search_submit').click().run()
     assert any('no search was run' in item.value for item in app.info)
 
 
@@ -300,7 +300,7 @@ def test_manual_semantic_profile_scoring_ui_and_conflict_gate(search_settings, m
     monkeypatch.setenv('LOINC_DB_PATH',str(search_settings.db_path))
     app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=15)
     app.text_input(key='result_query').input('glucose')
-    app.button[0].click().run()
+    app.button(key='manual_search_submit').click().run()
     for axis,value in dict(component='Glucose',property='Synthetic property',time_aspect='Synthetic time',
                            system='Synthetic system',scale='Synthetic scale').items():
         app.text_input(key=f'semantic_result_{axis}').input(value)
@@ -319,3 +319,196 @@ def test_manual_semantic_profile_scoring_ui_and_conflict_gate(search_settings, m
     app.selectbox(key='provenance_result_component').select('inferred')
     next(button for button in app.button if button.label=='Compare and score result candidates').click().run()
     assert any('inferences need a rationale' in item.value for item in app.error)
+
+
+def _mock_app(search_settings,monkeypatch,case_id='glucose_mass'):
+    from streamlit.testing.v1 import AppTest
+    # Modify temporary SYNTHETIC fixtures only, to exercise end-to-end adapter use.
+    path=search_settings.source_dir/'Loinc.csv'
+    with path.open(encoding='utf-8-sig',newline='') as stream:
+        rows=list(csv.DictReader(stream))
+    for row in rows:
+        if row['COMPONENT'].strip()=='Glucose':
+            row.update(PROPERTY='MCnc',TIME_ASPCT='Pt',SYSTEM='Ser/Plas',SCALE_TYP='Qn')
+    _write(path,rows);build_database(search_settings)
+    monkeypatch.setenv('LOINC_VERSION','9.99')
+    monkeypatch.setenv('LOINC_SOURCE_DIR',str(search_settings.source_dir))
+    monkeypatch.setenv('LOINC_DB_PATH',str(search_settings.db_path))
+    app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=15)
+    app.selectbox(key='mock_case').select(case_id).run()
+    app.button(key='load_mock_demo').click().run()
+    app.button(key='extract_profile').click().run()
+    return app
+
+
+def _review_mock_profile(app,track='result',acknowledge=False):
+    from src.extraction import fingerprint
+    snapshot=app.session_state['extraction_snapshot']
+    prefix=f"ex_{app.session_state['extraction_generation']}_{fingerprint(snapshot.assay)[:12]}_{track}"
+    for axis in ['component','property','time_aspect','system','scale']:
+        app.checkbox(key=f'{prefix}_{axis}_confirmed').check().run()
+    app.checkbox(key=prefix+'_method_applicability_confirmed').check().run()
+    if acknowledge:
+        app.checkbox(key=prefix+'_notices').check().run()
+    app.button(key=prefix+'_confirm').click().run()
+    return prefix
+
+
+def test_mock_ui_visible_summary_confirmation_search_and_stale_state(search_settings,monkeypatch):
+    app=_mock_app(search_settings,monkeypatch)
+    assert not app.exception
+    assert any('MOCK MODE' in item.value for item in app.warning)
+    assert len([w for w in app.text_input if w.key and w.key.endswith('_value')])==6
+    prefix=_review_mock_profile(app)
+    assert not app.exception
+    app.button(key=prefix+'_search').click().run()
+    assert not app.exception
+    report=app.session_state[prefix+'_results'][2]
+    assert report.shortlist and report.recommended_loinc is None
+    assert report.shortlist[0].weighted_score==92
+    app.text_input(key=prefix+'_query').input('glucose').run()
+    assert prefix+'_results' not in app.session_state
+    assert prefix+'_review' in app.session_state
+    app.button(key=prefix+'_search').click().run()
+    app.text_input(key=prefix+'_component_value').input('Sodium').run()
+    assert prefix+'_review' not in app.session_state and prefix+'_results' not in app.session_state
+    assert app.text_area(key=prefix+'_component_quote').value==''
+    assert app.selectbox(key=prefix+'_component_source').value==''
+    assert not app.checkbox(key=prefix+'_component_confirmed').value
+    assert app.session_state['extraction_snapshot'].response.profiles[0].component=='Glucose'
+    app.text_input(key='lab_specimen').input('whole blood').run()
+    assert 'extraction_snapshot' not in app.session_state
+    assert any('Source input changed' in item.value for item in app.info)
+
+
+def test_mock_ui_contradiction_is_withheld_not_official_hard_conflict(search_settings,monkeypatch):
+    app=_mock_app(search_settings,monkeypatch,'property_contradiction')
+    prefix=_review_mock_profile(app,acknowledge=True)
+    app.checkbox(key=prefix+'_method_confirmed').check().run()
+    app.button(key=prefix+'_confirm').click().run()
+    assert len(app.session_state[prefix+'_review'].confirmations) == 7
+    app.button(key=prefix+'_search').click().run()
+    assert not app.exception
+    report=app.session_state[prefix+'_results'][2]
+    assert report.profile.property.value is None and not report.shortlist
+    assert all(item.comparisons[1].state=='UNKNOWN' for item in report.ranked_active)
+    assert not any(c.axis=='property' for item in report.ranked_active for c in item.hard_conflicts)
+    assert any('Insufficient information' in item.value for item in app.info)
+    assert not any('No defensible match' in item.value for item in app.caption)
+
+
+def test_mock_ui_both_tracks_independent(search_settings,monkeypatch):
+    app=_mock_app(search_settings,monkeypatch,'both_tracks')
+    assert not app.exception
+    assert len([w for w in app.text_input if w.key and w.key.endswith('_component_value')])==2
+    prefix=_review_mock_profile(app,'result')
+    assert prefix+'_review' in app.session_state
+    order_prefix=prefix.removesuffix('_result')+'_order'
+    assert order_prefix+'_review' not in app.session_state
+    snapshot=app.session_state['extraction_snapshot']
+    assert snapshot.response.profiles[0].property is None
+    assert snapshot.response.profiles[1].property=='MCnc'
+
+
+@pytest.mark.parametrize('case_id,expected_error',[('malformed','structured extraction contract'),('unsupported','exact synthetic fixtures')])
+def test_mock_ui_fault_cases_not_presented_as_valid(search_settings,monkeypatch,case_id,expected_error):
+    app=_mock_app(search_settings,monkeypatch,case_id)
+    assert not app.exception and 'extraction_snapshot' not in app.session_state
+    assert any(expected_error in item.value for item in app.error)
+
+
+def test_manual_ui_phase1c_inconsistent_evidence_is_now_blocked(search_settings,monkeypatch):
+    app=_mock_app(search_settings,monkeypatch)
+    app.text_input(key='result_query').input('glucose')
+    app.button(key='manual_search_submit').click().run()
+    app.text_input(key='semantic_result_property').input('SCnc')
+    app.text_input(key='support_result_property').input('Mass concentration in mg/dL')
+    next(b for b in app.button if b.label=='Compare and score result candidates').click().run()
+    assert not app.exception and 'scoring_report_result' not in app.session_state
+    assert any('Clarification required' in i.value for i in app.info)
+
+
+def test_mock_ui_missing_specimen_stays_unknown_after_all_confirmations(search_settings, monkeypatch):
+    """Complete the partially manual blood-fraction scenario with synthetic UI data."""
+    app = _mock_app(search_settings, monkeypatch, 'blood_unspecified')
+    snapshot = app.session_state['extraction_snapshot']
+    original = snapshot.response.profiles[0]
+    assert original.system is None
+    evidence = next(e for e in original.evidence if e.field_name == 'system')
+    assert evidence.inference_type == 'unknown'
+    assert evidence.supporting_text is None and evidence.inference_rationale is None
+    assert any('whole blood, serum, or plasma?' in item.value for item in app.text)
+    prefix = _review_mock_profile(app, acknowledge=True)
+    # Checking even the two unknown axes must never manufacture evidence.
+    app.checkbox(key=prefix+'_system_confirmed').check().run()
+    app.checkbox(key=prefix+'_method_confirmed').check().run()
+    app.button(key=prefix+'_confirm').click().run()
+    # Use a query present in the synthetic catalog; query text is not axis evidence.
+    app.text_input(key=prefix+'_query').input('glucose').run()
+    app.button(key=prefix+'_search').click().run()
+    assert not app.exception
+    report = app.session_state[prefix+'_results'][2]
+    assert report.profile.system.value is None and report.profile.system.provenance == 'unknown'
+    assert report.profile.method.value is None and report.profile.method.provenance == 'unknown'
+    assert report.ranked_active and not report.shortlist and report.recommended_loinc is None
+    for item in report.ranked_active:
+        system = next(c for c in item.comparisons if c.axis == 'system')
+        assert system.state == 'UNKNOWN' and system.rule_id == 'EV.LOCAL_MISSING'
+        assert not any(c.axis == 'system' for c in item.hard_conflicts)
+    assert any('Insufficient information' in item.value for item in app.info)
+
+
+@pytest.mark.parametrize('source_key', ['lab_specimen', 'lab_description'])
+def test_mock_ui_source_edit_hides_existing_results_and_requires_fresh_review(search_settings, monkeypatch, source_key):
+    app = _mock_app(search_settings, monkeypatch)
+    prefix = _review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run()
+    assert app.session_state[prefix+'_results'][2].shortlist
+    widget = app.text_area if source_key == 'lab_description' else app.text_input
+    old = widget(key=source_key).value
+    widget(key=source_key).input(old+' synthetic edit').run()
+    assert not app.exception and 'extraction_snapshot' not in app.session_state
+    assert not any(b.key == prefix+'_search' for b in app.button)
+    assert not app.dataframe  # Neither old retrieval nor scoring is rendered.
+    # Returning to the original input cannot resurrect the old snapshot or results.
+    widget = app.text_area if source_key == 'lab_description' else app.text_input
+    widget(key=source_key).input(old).run()
+    assert 'extraction_snapshot' not in app.session_state and not app.dataframe
+    app.button(key='extract_profile').click().run()
+    from src.extraction import fingerprint
+    snapshot = app.session_state['extraction_snapshot']
+    fresh = f"ex_{app.session_state['extraction_generation']}_{fingerprint(snapshot.assay)[:12]}_result"
+    assert fresh != prefix and fresh+'_review' not in app.session_state
+    assert not app.checkbox(key=fresh+'_component_confirmed').value
+    assert not any(b.key == fresh+'_search' for b in app.button)
+
+
+def test_mock_ui_fabricated_evidence_correction_restores_workflow(search_settings, monkeypatch):
+    app = _mock_app(search_settings, monkeypatch, 'fabricated_evidence')
+    original = app.session_state['extraction_snapshot'].response_json
+    prefix = _review_mock_profile(app, acknowledge=True)
+    app.checkbox(key=prefix+'_method_confirmed').check().run()
+    app.button(key=prefix+'_confirm').click().run()
+    app.button(key=prefix+'_search').click().run()
+    report = app.session_state[prefix+'_results'][2]
+    assert report.profile.component.value is None and not report.shortlist
+    assert any('EVIDENCE.QUOTE' in item.value for item in app.text)
+    app.text_input(key=prefix+'_component_value').input('Glucose').run()
+    assert prefix+'_results' not in app.session_state and prefix+'_review' not in app.session_state
+    assert app.text_area(key=prefix+'_component_quote').value == ''
+    assert not app.checkbox(key=prefix+'_component_confirmed').value
+    app.selectbox(key=prefix+'_component_provenance').select('explicit').run()
+    app.selectbox(key=prefix+'_component_source').select('component_hint').run()
+    app.text_area(key=prefix+'_component_quote').input('Glucose').run()
+    app.checkbox(key=prefix+'_component_confirmed').check().run()
+    app.button(key=prefix+'_confirm').click().run()
+    app.button(key=prefix+'_search').click().run()
+    assert not app.exception
+    report = app.session_state[prefix+'_results'][2]
+    assert report.profile.component.value == 'Glucose' and report.shortlist
+    assert report.recommended_loinc is None
+    assert app.session_state['extraction_snapshot'].response_json == original
+    # Editing just the quote also invalidates confirmation/review/results.
+    app.text_area(key=prefix+'_component_quote').input('fabricated again').run()
+    assert not app.checkbox(key=prefix+'_component_confirmed').value
+    assert prefix+'_review' not in app.session_state and prefix+'_results' not in app.session_state

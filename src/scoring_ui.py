@@ -3,6 +3,7 @@ import streamlit as st
 from pydantic import ValidationError
 
 from src.config import Settings
+from src.consistency import manual_consistency_issues
 from src.scoring import load_scoring_config, score_pool
 from src.scoring_models import AXES, ComparisonProfile, SemanticValue
 from src.search import SearchResult
@@ -23,8 +24,8 @@ def render_scoring(settings: Settings, result: SearchResult) -> None:
     with st.form(f'semantic_{track}'):
         entries = {}
         for axis in AXES:
-            with st.expander(f'{axis.replace("_", " ").title()} evidence', expanded=True):
-                value = st.text_input(f'{axis} value', key=f'semantic_{track}_{axis}')
+            value = st.text_input(f'{axis} value', key=f'semantic_{track}_{axis}')
+            with st.expander(f'{axis.replace("_", " ").title()} detailed evidence', expanded=False):
                 provenance = st.selectbox(f'{axis} provenance', ['explicit', 'inferred', 'unknown'],
                                          key=f'provenance_{track}_{axis}')
                 source = st.text_input(f'{axis} source', value='Manual reviewer entry',
@@ -55,6 +56,15 @@ def render_scoring(settings: Settings, result: SearchResult) -> None:
             profile = ComparisonProfile(mapping_type=track, **evidence,
                 method_distinguishing=distinguishing, method_context_evidence=context_support,
                 complex_panel=complex_panel)
+            issues=manual_consistency_issues(profile)
+            if issues:
+                st.session_state.pop(key,None)
+                for issue in issues:
+                    st.error(issue.message)
+                    for observed in issue.evidence:
+                        st.text(f'{observed.source_field}: {observed.text}')
+                st.info('Clarification required: contradictory assertions are not passed to scoring as confirmed facts.')
+                return
             st.session_state[key] = (values_signature, score_pool(profile, result, config))
         except (ValueError, ValidationError):
             st.session_state.pop(key, None)
@@ -67,7 +77,10 @@ def render_scoring(settings: Settings, result: SearchResult) -> None:
         st.session_state.pop(key, None)
         st.info('Profile, query, pool, or scoring configuration changed; compare again.')
         return
-    report = saved[1]
+    render_scoring_report(saved[1])
+
+
+def render_scoring_report(report, *, clarification_required: bool = False) -> None:
     st.warning('Human review is required. Points are experimental—not a probability, clinical confidence, '
                'or an approval threshold. No LOINC code is recommended or assigned.')
     st.markdown('**User-entered semantic profile**')
@@ -77,7 +90,13 @@ def render_scoring(settings: Settings, result: SearchResult) -> None:
                f'Weights: {report.config.weights}; multipliers: {report.config.multipliers}')
     if report.missing_information:
         st.info('Missing information / clarification: ' + '; '.join(report.missing_information))
+    incomplete=clarification_required or bool(report.missing_information) or any(
+        c.state=='UNKNOWN' and c.axis!='method' for item in report.ranked_active for c in item.comparisons)
+    if incomplete and not report.shortlist:
+        st.info('Insufficient information or unresolved evidence: clarification/expert review is required. Missing information alone does not justify a new-term request.')
     for limitation in report.limitations:
+        if incomplete and 'No defensible match' in limitation:
+            continue
         st.caption(limitation)
     st.markdown('**Ranked shortlist for human review**')
     if not report.shortlist:

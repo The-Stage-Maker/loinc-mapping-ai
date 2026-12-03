@@ -1,0 +1,313 @@
+{
+  "$defs": {
+    "AssaySemanticProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "mapping_type": {
+          "enum": [
+            "order",
+            "result"
+          ],
+          "title": "Mapping Type",
+          "type": "string"
+        },
+        "component": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Component"
+        },
+        "property": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Property"
+        },
+        "time_aspect": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Time Aspect"
+        },
+        "system": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "System"
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Scale"
+        },
+        "method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Method"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceItem"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "missing_information": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Missing Information",
+          "type": "array"
+        },
+        "ambiguities": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Ambiguities",
+          "type": "array"
+        },
+        "extraction_warnings": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Extraction Warnings",
+          "type": "array"
+        },
+        "contradictory_evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Contradictory Evidence",
+          "type": "array"
+        },
+        "clarification_questions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Clarification Questions",
+          "type": "array"
+        },
+        "method_applicability": {
+          "$ref": "#/$defs/MethodApplicability"
+        }
+      },
+      "required": [
+        "mapping_type"
+      ],
+      "title": "AssaySemanticProfile",
+      "type": "object"
+    },
+    "EvidenceItem": {
+      "additionalProperties": false,
+      "properties": {
+        "field_name": {
+          "enum": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method"
+          ],
+          "title": "Field Name",
+          "type": "string"
+        },
+        "extracted_value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Extracted Value"
+        },
+        "source_field": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Field"
+        },
+        "supporting_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supporting Text"
+        },
+        "inference_type": {
+          "enum": [
+            "explicit",
+            "inferred",
+            "unknown"
+          ],
+          "title": "Inference Type",
+          "type": "string"
+        },
+        "inference_rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inference Rationale"
+        }
+      },
+      "required": [
+        "field_name",
+        "inference_type"
+      ],
+      "title": "EvidenceItem",
+      "type": "object"
+    },
+    "MethodApplicability": {
+      "additionalProperties": false,
+      "properties": {
+        "distinguishing": {
+          "default": "unknown",
+          "enum": [
+            "yes",
+            "no",
+            "unknown"
+          ],
+          "title": "Distinguishing",
+          "type": "string"
+        },
+        "inference_type": {
+          "default": "unknown",
+          "enum": [
+            "explicit",
+            "inferred",
+            "unknown"
+          ],
+          "title": "Inference Type",
+          "type": "string"
+        },
+        "source_field": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Field"
+        },
+        "supporting_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supporting Text"
+        },
+        "inference_rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inference Rationale"
+        }
+      },
+      "title": "MethodApplicability",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Provider content only; trust/provenance metadata comes from the controller.",
+  "properties": {
+    "mapping_type": {
+      "enum": [
+        "order",
+        "result",
+        "both"
+      ],
+      "title": "Mapping Type",
+      "type": "string"
+    },
+    "profiles": {
+      "items": {
+        "$ref": "#/$defs/AssaySemanticProfile"
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "title": "Profiles",
+      "type": "array"
+    }
+  },
+  "required": [
+    "mapping_type",
+    "profiles"
+  ],
+  "title": "ExtractionResponse",
+  "type": "object"
+}

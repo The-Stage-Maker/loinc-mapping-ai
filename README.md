@@ -5,17 +5,22 @@ and New-Term Request Preparation
 
 DADS 5250 Generative AI in Practice capstone. Deadline: December 18, 2026.
 
-## Current scope: Phase 1C deterministic semantic comparison and scoring
+## Current scope: Phase 2A-1 offline structured extraction and review
 
-The app retains exact/text retrieval and adds a manually editable six-axis semantic
-profile for each order/result track. It compares explicit/inferred evidence against
-unchanged official candidate axes and shows rules, points, coverage, conflicts,
-missing information and a ranked shortlist for qualified human review.
+Start in **Laboratory input / Mock extraction**. Load a supported synthetic demo,
+extract a visibly labeled mock profile, review/edit the immediately visible six
+axes and their evidence, then inspect the proposed query before local search and
+comparison. The existing **Manual search fallback** and setup diagnostics remain.
 
-A score is not a probability or clinical confidence. No code is recommended,
-assigned or automatically approved. Unknown meanings require clarification;
-confirmed hard conflicts exclude a candidate regardless of score. AI extraction,
-live LLM review and workbook generation remain planned for later phases.
+**Mock Mode is deterministic fixture playback, not a real language model.** No
+API key or live call is required. Arbitrary edited/custom inputs are refused by
+the mock; use a supported demo or manual fallback. Schema validity does not prove
+correct meaning. Quoted evidence, bounded consistency checks and explicit human
+review are separate steps. Unconfirmed/contradictory claims stay UNKNOWN at scoring.
+
+No automatic code recommendation/assignment, workbook generation or live OpenAI
+provider is implemented. Retrieved candidates and scores remain decision support
+requiring qualified human review; original retrieval and scoring policy is unchanged.
 
 This tool provides decision support only. Final LOINC assignment requires qualified human review.
 This is a classroom prototype, not a production clinical system.
@@ -265,3 +270,47 @@ report and refuses to overwrite an existing file. It does not touch final evalua
 See [scoring rules](docs/scoring_rules.md),
 [scoring validation](docs/scoring_validation.md), and
 [recorded smoke results](docs/scoring_smoke_results.json).
+
+## Offline mock extraction workflow
+
+1. Choose a **Supported synthetic development case**, then **Load synthetic demo**.
+2. Inspect the test name, description, mapping type, hint, specimen, units and format.
+   Timing, Method, instrument, reagent, answers and notes are under additional details.
+3. Click **Extract Semantic Profile**. The mock accepts only its exact fixture input.
+   Source edits invalidate extraction and downstream results and need fresh extraction;
+   edited arbitrary input will be unsupported by this fixture-only provider.
+4. Review each visible axis. Detailed provenance, source field, quoted text and
+   inference rationale are expandable. Original extracted values remain separate.
+5. Review the method-applicability evidence independently. Check only values/evidence
+   you have reviewed. Editing a value clears its old evidence and confirmation;
+   corrections cannot automatically inherit extraction evidence.
+6. Click **Validate and confirm order/result profile**. Invalid quotes, contradictions,
+   unsupported assertions and unchecked values are withheld as UNKNOWN. A quote's
+   occurrence does not prove the interpretation. Inferred values remain inferred.
+7. Inspect/edit the proposed query and **Search and compare** using the existing
+   local DB and scoring engine. Both-track profiles and confirmations stay separate.
+
+The known Phase 1C SCnc/mass-concentration inconsistency now triggers clarification
+through a bounded shared guard, including the manual fallback. No general
+natural-language contradiction detector or clinical correctness guarantee is claimed.
+Broader candidate classification and final decision/submission policy remain future
+work. Missing information alone does not initiate a submission workflow.
+
+```sh
+# Offline extraction-only smoke report (no database needed):
+.venv/bin/python scripts/extraction_smoke.py
+
+# Also exercise the existing local read-only retrieval/scoring pipeline:
+LOINC_VERSION=2.83 .venv/bin/python scripts/extraction_smoke.py --with-database
+```
+
+Optional `--output output/new-extraction-report.json` writes a new synthetic report
+and refuses to overwrite existing files. Smoke confirmations are simulated software
+test actions, not actual human clinical review. Development cases/results remain
+separate from final independent evaluation. Read
+[extraction_design.md](docs/extraction_design.md),
+[extraction_validation.md](docs/extraction_validation.md), and
+[extraction_schema.json](docs/extraction_schema.json) for contracts, rules and limits.
+
+`prompts/semantic_extraction_v1.txt` is a future-model instruction, not an executed
+LLM call. Live model/API spending selection remains deferred to Phase 2A-2 approval.

@@ -1,7 +1,8 @@
-"""Phase 1C manual semantic comparison, retrieval and setup screen. No mapping or external API calls."""
+"""Phase 2A-1 offline mock extraction, manual comparison and setup screen. No mapping or external API calls."""
 import streamlit as st
 from pydantic import ValidationError
 
+from src.extraction_ui import render_extraction
 from src.loinc_db import inspect_database
 from src.config import APP_TITLE, APP_SUBTITLE, ATTRIBUTION, DISCLAIMER, load_settings
 from src.search_ui import render_search
@@ -13,7 +14,7 @@ st.caption(APP_SUBTITLE)
 st.warning('Classroom prototype — not a production clinical system. ' + DISCLAIMER)
 st.info('Use public terminology and synthetic examples only. Do not enter patient '
         'information, PHI, or proprietary organizational data.')
-st.write('Phase 1C: Deterministic Six-Axis Comparison and Scoring')
+st.write('Phase 2A-1: Structured Extraction Foundation — Mock Mode')
 try:
     settings = load_settings()
 except (ValidationError, OSError):
@@ -24,7 +25,9 @@ st.write(f'Configured LOINC release: {settings.loinc_version or "Not configured"
 st.caption('The configured version is not inferred from CSV contents. '
            'Documented release counts are compared during import; archive authenticity is separate.')
 database = inspect_database(settings)
-search_tab, setup_tab = st.tabs(['Terminology search', 'Setup diagnostics'])
+extraction_tab, search_tab, setup_tab = st.tabs(['Laboratory input / Mock extraction', 'Manual search fallback', 'Setup diagnostics'])
+with extraction_tab:
+    render_extraction(settings,database_ready=database['ok'])
 with search_tab:
     render_search(settings, database_ready=database['ok'])
 with setup_tab:

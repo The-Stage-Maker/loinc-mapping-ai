@@ -259,3 +259,56 @@ to independent evaluation data. No model provider, live call or workbook generat
 is introduced. Future Phase 2A must adapt structured extraction to these evidence
 contracts and preserve the deterministic hard gate, rather than allowing model
 interpretations to override it.
+
+## Phase 2A-1 — offline extraction, evidence validation and human review
+
+The owner authorized this increment after committing Phase 1C (`0008101`). Existing
+AssayInput, semantic profiles, evidence records, and scoring contracts are reused.
+AssayInput and quoted evidence preserve raw strings. EvidenceItem gains a separate
+inference rationale; profiles gain method applicability, contradictions and focused
+questions. ExtractionResponse extends the existing track collection and adds strict
+cross-field requirements without creating a duplicate axis schema.
+
+LLMProvider is a Protocol returning ProviderReply JSON plus transport-owned metadata.
+MockLLMProvider plays back exact synthetic fixtures with explicit mock labels and
+refuses edited/unsupported inputs. It is not a language interpreter. A future
+OpenAIProvider can satisfy the interface without changing review/scoring safeguards;
+no live provider or external API is implemented. Prompt/schema assembly is offline.
+
+Quoted-evidence validation is separate from consistency rules. The former checks
+actual field/quote anchors, unknowns, rationale and bounded explicit field roles;
+the latter finds limited recognizable contradictions in original fields and edited
+assertions. Matching text is not proof of correct interpretation. Units alone are
+only clues. Checks cannot claim comprehensive entailment, negation scope or clinical
+truth. Invalid/unsupported assertions are withheld for clarification, not converted
+into official-candidate hard conflicts.
+
+ExtractionSnapshot stores original input and original response as serialized copies.
+ReviewedProfile is separate controller-owned state. Confirmation hashes bind exact
+input, original extraction, track, value and evidence; they protect against stale
+state, not impersonation or clinical-signature fraud. Edits clear confirmations and
+old evidence in the UI; the adapter revalidates all bindings and evidence before
+passing any assertion into the unchanged ComparisonProfile contract. Reviewed
+inferences stay inferred; only human-reviewed supported explicit applicability can
+set yes/no. A reported unparsed contradiction also needs a review disposition; no
+note/checkbox overrides detected inconsistencies.
+
+The new primary tab shows all six editable values immediately, with evidence details
+expandable. The original extraction is inspectable separately. Proposed queries
+require inspection/editing before search; no extraction output is a code. Source,
+profile, evidence, query, scoring-config and DB changes invalidate applicable results.
+The existing manual fallback stays available and gains the shared consistency guard.
+Its citations cannot be anchored to an independent original input artifact, so that
+limitation is documented rather than presented as equivalent to source validation.
+
+Phase 1B search.py/normalization.py and Phase 1C scoring.py/semantic comparison/rule
+catalog/config are unchanged. Only UI adapters/guards and a minimal insufficient-
+information display distinction were added. No final candidate taxonomy, no-match
+policy, submission eligibility workflow or weighted-coverage metric was introduced.
+
+See [extraction_design.md](extraction_design.md) for schema/provider/prompt/review
+contracts and the Phase 1C usability-status matrix; [extraction_validation.md](extraction_validation.md)
+records actual mock tests, local integration and regressions. These fixtures/results
+are development evidence, never measured live AI performance or held-out evaluation.
+Phase 2A-2 still needs explicit model/spending approval, SDK structured-output
+compatibility checks and mocked API/error/budget tests before any live call.
