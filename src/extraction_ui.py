@@ -1,6 +1,12 @@
 """Visible mock-extracted summary, explicit human review, unchanged search/scoring."""
 
+import json
+import sqlite3
+
 import streamlit as st
+
+from src.llm.openai_provider import OpenAIProvider
+from src.llm.usage import UsageLedger
 
 from src.evidence_validation import validate_evidence
 from src.extraction import ExtractionError, ExtractionSnapshot, extract_semantics, fingerprint
@@ -60,10 +66,10 @@ def _review_track(settings: Settings,snapshot: ExtractionSnapshot,original: Assa
     st.subheader(f'{track.title()} — editable six-axis summary')
     original_issues=validate_evidence(assay,original)
     if original_issues:
-        st.warning('The original mock extraction has validation findings. Review or correct the affected evidence below.')
+        st.warning('The original extraction has validation findings. Review or correct the affected evidence below.')
         with st.expander('Original extraction validation findings',expanded=False):
             _issues(original_issues)
-    st.caption('Mock/provider explicit ≠ human confirmed. Edits clear old evidence and confirmation. '
+    st.caption('Provider explicit ≠ human confirmed. Edits clear old evidence and confirmation. '
                'Inferred evidence remains inferred after review; known facts are not manufactured.')
     with st.expander('Original extracted profile (preserved separately)'):
         st.json(original.model_dump())
@@ -79,7 +85,7 @@ def _review_track(settings: Settings,snapshot: ExtractionSnapshot,original: Assa
         st.session_state.setdefault(key+'_quote',old.supporting_text or '')
         st.session_state.setdefault(key+'_rationale',old.inference_rationale or '')
         value=st.text_input(axis.replace('_',' ').title(),key=key+'_value',on_change=_changed_value,args=(prefix,axis))
-        st.caption(f'Originally extracted: {getattr(original,axis)!r}; provenance: {old.inference_type}; not human-confirmed by the mock.')
+        st.caption(f'Originally extracted: {getattr(original,axis)!r}; provenance: {old.inference_type}; not human-confirmed by the provider.')
         with st.expander(f'{axis} evidence and inference details'):
             provenance=st.selectbox('Provenance', ['unknown','explicit','inferred'],key=key+'_provenance',on_change=_changed_evidence,args=(prefix,axis))
             source=st.selectbox('Original input source field',sources,key=key+'_source',on_change=_changed_evidence,args=(prefix,axis))
@@ -160,8 +166,30 @@ def _review_track(settings: Settings,snapshot: ExtractionSnapshot,original: Assa
 
 
 def render_extraction(settings: Settings, *, database_ready: bool) -> None:
-    st.subheader('Laboratory test input — Mock Mode')
-    st.warning('MOCK MODE: deterministic synthetic fixture playback. No real AI, API key, network connection, or measured model performance.')
+    if st.session_state.pop('live_consent_consumed',False):
+        st.session_state['live_transfer_consent']=False
+    mode=st.selectbox('Extraction provider', ['Mock Mode','OpenAI Live Mode'],key='extraction_provider')
+    live=mode=='OpenAI Live Mode'
+    config=settings.openai
+    signature=(mode,config.model,config.max_input_tokens,config.max_output_tokens,config.enabled,config.live_approved) if config else (mode,)
+    if st.session_state.get('extraction_provider_signature')!=signature:
+        st.session_state.pop('extraction_snapshot',None)
+        st.session_state['live_transfer_consent']=False
+        st.session_state['extraction_provider_signature']=signature
+    st.subheader('Laboratory test input — '+mode)
+    consent=False
+    if live:
+        st.caption('Provider: OpenAI Responses API; selected model: '+config.model)
+        st.warning('EXTERNAL DATA TRANSFER: clicking Send transmits the entered laboratory text to OpenAI. Use synthetic or authorized public examples only; never patient or proprietary data. store=False is not a zero-retention guarantee.')
+        consent=st.checkbox('I confirm this is synthetic/authorized public data and authorize this one external request',key='live_transfer_consent')
+        if not (config.enabled and config.live_approved):
+            st.info('Live requests are locked. Separate owner approval and OPENAI_LIVE_ENABLED / OPENAI_LIVE_APPROVED configuration are required. Mock Mode and manual fallback remain available.')
+        try:
+            st.caption('Persistent local usage (estimated costs, not billing): '+json.dumps(UsageLedger(config.ledger_path).summary()))
+        except (OSError,sqlite3.Error):
+            st.error('Local usage ledger unavailable. Live requests will fail closed.')
+    else:
+        st.warning('MOCK MODE: deterministic synthetic fixture playback. No real AI, API key, network connection, or measured model performance.')
     cases=load_mock_cases();labels={case['id']:case['label'] for case in cases}
     selected=st.selectbox('Supported synthetic development cases',list(labels),format_func=labels.get,key='mock_case',on_change=lambda:st.session_state.pop('extraction_snapshot',None))
     case=next(c for c in cases if c['id']==selected)
@@ -190,16 +218,27 @@ def render_extraction(settings: Settings, *, database_ready: bool) -> None:
         st.info('Source input changed: extraction, evidence confirmations and downstream results invalidated. Extract again.')
     with st.expander('Original input (preserved)'):
         st.json(assay.model_dump())
-    if st.button('Extract Semantic Profile',key='extract_profile'):
+    if st.button('Send extraction request to OpenAI' if live else 'Extract Semantic Profile',key='extract_profile',
+                 disabled=live and not (config.enabled and config.live_approved and consent)):
         try:
-            snapshot=extract_semantics(MockLLMProvider(selected),assay)
+            st.session_state.pop('extraction_snapshot',None)
+            if live:
+                st.session_state['live_consent_consumed']=True
+            provider=OpenAIProvider(config,settings.project_root,consent=consent) if live else MockLLMProvider(selected)
+            snapshot=extract_semantics(provider,assay)
             st.session_state['extraction_snapshot']=snapshot
             st.session_state['extraction_generation']=st.session_state.get('extraction_generation',0)+1
+        except (OSError,sqlite3.Error):
+            st.session_state.pop('extraction_snapshot',None)
+            snapshot=None
+            st.error('Local usage tracking failed. No automatic retry; use manual fallback and inspect local budget records.')
         except (ValueError,UnsupportedMockInput,ExtractionError) as exc:
             st.session_state.pop('extraction_snapshot',None)
             snapshot=None
             st.error(str(exc))
     if snapshot:
         st.caption(f'{snapshot.provider_name}; mode={snapshot.mode}; prompt={snapshot.prompt_version}. Original response is kept separately from edits.')
+        if snapshot.mode=='live':
+            st.caption('Actual API response metadata: '+snapshot.metadata_json)
         for profile in snapshot.response.profiles:
             _review_track(settings,snapshot,profile,assay,database_ready)

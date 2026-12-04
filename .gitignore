@@ -243,3 +243,6 @@ data/loinc/*
 output/*
 !output/.gitkeep
 .DS_Store
+
+# Private local API usage/budget ledger; no descriptions, keys or raw prompts.
+runtime/

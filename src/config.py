@@ -2,6 +2,7 @@
 from collections.abc import Mapping
 from pathlib import Path
 
+from src.llm.openai_settings import OpenAISettings, load_openai_settings
 from dotenv import dotenv_values
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -30,6 +31,8 @@ class Settings(BaseModel):
     output_dir: Path
     scoring_config_path: Path
     release_reference_path: Path
+
+    openai: OpenAISettings | None = None
 
     retrieval_limit: int = Field(default=50, ge=1, le=200)
     inactive_retrieval_limit: int = Field(default=10, ge=0, le=200)
@@ -62,6 +65,7 @@ def load_settings(
     source = configured_path('LOINC_SOURCE_DIR', '../loinc-source-files')
     return Settings(
         project_root=root,
+        openai=load_openai_settings(root, environ),
         scoring_config_path=configured_path('SCORING_CONFIG_PATH', 'config/scoring.json'),
         retrieval_limit=values.get('RETRIEVAL_LIMIT', '50'),
         inactive_retrieval_limit=values.get('INACTIVE_RETRIEVAL_LIMIT', '10'),

@@ -58,6 +58,7 @@ class ExtractionSnapshot:
     provider_name: str
     mode: str
     prompt_version: str
+    metadata_json: str = '{}'
 
     @property
     def assay(self) -> AssayInput:
@@ -81,4 +82,4 @@ def extract_semantics(provider: LLMProvider, assay: AssayInput) -> ExtractionSna
     except ValueError as exc:
         raise ExtractionError('Provider response failed the structured extraction contract. Nothing is confirmed or scored.') from exc
     return ExtractionSnapshot(assay.model_dump_json(),response.model_dump_json(),reply.provider_name,
-                              reply.mode,reply.prompt_version)
+                              reply.mode,reply.prompt_version,reply.metadata_json)

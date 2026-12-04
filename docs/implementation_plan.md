@@ -1,6 +1,6 @@
 # Implementation plan and acceptance tracker
 
-Planning baseline: November 24, 2026, America/Denver. Submission deadline: December 18, 2026. Status: Phase 1B approved by owner; Phase 1C implementation and owner-reported manual browser verification completed November 27, 2026, with open Phase 2A safety/usability findings. Phase 2A-1 mock extraction foundation completed November 27, 2026; owner browser observations and automated verification completed December 2, 2026. Ready for owner commit/push decision, with non-blocking usability findings. Phase 2A-2 live integration requires new authorization.
+Planning baseline: November 24, 2026, America/Denver. Submission deadline: December 18, 2026. Status: Phase 1B approved by owner; Phase 1C implementation and owner-reported manual browser verification completed November 27, 2026, with open Phase 2A safety/usability findings. Phase 2A-1 mock extraction foundation completed November 27, 2026; owner browser observations and automated verification completed December 2, 2026. Owner reports Phase 2A-1 committed/pushed. Phase 2A-2 OpenAI extraction implementation and offline verification completed December 3, 2026; Phase 2A-2 final development verification completed: nine scenarios exercised in ten attempts with documented semantic failures, original parsing cause UNKNOWN; gates disabled, ceiling exhausted; ready for owner milestone review.
 
 ## Environment inspection
 
@@ -62,7 +62,7 @@ Use a SearchRecord to capture track, corrected profile, evidence, search terms, 
 
 ## Incremental schedule
 
-The owner approved Phase 0, Phase 1A ingestion, and Phase 1B retrieval plus naming update. Original P1/P2 labels remain for traceability. Phase 1C semantic comparison/scoring is now authorized and completed below; Phase 2A-1 mock extraction foundation is authorized and completed below; later Phase 2 work remains pending authorization. Check off a milestone only after its acceptance evidence is recorded. Every increment should end with a small runnable result and relevant tests.
+The owner approved Phase 0, Phase 1A ingestion, and Phase 1B retrieval plus naming update. Original P1/P2 labels remain for traceability. Phase 1C semantic comparison/scoring is now authorized and completed below; Phase 2A-1 mock extraction foundation is authorized and completed below; Phase 2A-2 implementation/offline verification is now authorized and completed below; live calls and later Phase 2 work remain pending authorization. Check off a milestone only after its acceptance evidence is recorded. Every increment should end with a small runnable result and relevant tests.
 
 | Status | Dates / milestone | Work and deliverables | Acceptance gate |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ The owner approved Phase 0, Phase 1A ingestion, and Phase 1B retrieval plus nami
 | Done (Nov 24) | Nov 29–30: P3a / approved Phase 1B retrieval | Query-only normalization, exact lookup, FTS5 and fallback lexical pools, stable limits, separate contexts, search UI | Synthetic tests pass; official smoke targets and misses recorded separately from final evaluation; inactive terms visible; no ORDER_OBS exclusion; no source/DB changes |
 | Done; manually verified with open findings (Nov 27) | Nov 29–30: P3b / approved Phase 1C semantic scoring | Configurable six-axis comparison, eligibility, hard conflicts, explainable scores, shortlist | Hard-conflict and unknown/blank Method tests pass; weights/formula documented; model-independent operation; owner completed three browser smoke tests; findings tracked for Phase 2A; human review remains required |
 | Verification complete; ready for owner commit/push decision (Dec 2) | P4a / Phase 2A-1 mock extraction foundation | Versioned prompt/schema, source-bound evidence validation, separate tracks, editable summary, deterministic mock provider | 240 tests pass; 12 extraction, 19 retrieval and 11 scoring smoke cases; owner manual scenarios 1–2 pass, 3 partial, 4–5 unperformed; remaining functional checks automated; usability backlog recorded |
-| Pending authorization | Dec 1–2: P4b / Phase 2A-2 live extraction | Approved provider/model/budget, OpenAI adapter, controlled live validation and failure fallback | Preserve mock/manual operation and evidence gates; separately report actual model results; no spending before approval |
+| Complete with open findings; owner review (Dec 3) | P4b / Phase 2A-2 OpenAI extraction | Responses/Pydantic adapter, persistent cost/count guard, safe error handling, gated UI, offline tests and partially executed live plan | 288 tests; regressions green; 318 tests; all scenarios exercised; first attempts5 PASS/3 FAIL/1 PARTIAL, molar repeat PASS; semantic errors contained; original parse cause UNKNOWN; gatesfalse, count exhausted |
 | Pending | Dec 3–4: P5 grounded review | Candidate-review prompt, output allowlist, service workflow, live API happy path if approved | End-to-end input → profile → shortlist → explanation works; unknown code rejected; conflicts remain disqualified; UI identifies provider mode and human-review requirement |
 | Pending | Dec 5–7: P6 review and MapTo | Outcomes, missing-information questions, no-match limits, MapTo one/many targets and comparison | All decision branches work; targets resolve to local data with names/status/release; differences shown; no automatic replacement; both tracks remain separate |
 | Pending | Dec 8–10: P7 submission drafts | Template mapping, narrative prompt, evidence-limited fields, colors, summary, dated export and download | Original template hash unchanged; expected sheets/headings/formulas retained; explicit green/inferred blue/missing yellow; missing facts not invented; manual draft entry supported after warnings; no external submission |
@@ -112,7 +112,7 @@ If time slips, cut optional RAG, elaborate visuals, extra examples beyond 18, an
 
 | Decision | Recommendation | State |
 | --- | --- | --- |
-| Current scope | Complete Phase 2A-1 verification using automation; preserve existing uncommitted work | Verification complete Dec 2; no application-code changes, live APIs, commits or pushes; Phase 2A-2 not started |
+| Current scope | Complete remaining seven live cases and offline milestone verification | Complete with findings; ten attempts, gates false, no further calls or Phase 2B; owner review before commit/push |
 | Phase 1C manual verification | Record positive control, confirmed Property conflict, and missing Property observations | Complete with open safety/usability findings; not clinical validation |
 | Evidence consistency | Contradictory semantic values/support must require clarification, not confirmed status | Bounded checks implemented in Phase 2A-1; general language understanding remains unverified |
 | Profile presentation | Immediately visible editable six-axis summary; expandable evidence | Owner verified population/evidence; automated UI checks pass; scrolling, clarification visibility and diagnostic navigation remain non-blocking refinement items |
@@ -123,7 +123,7 @@ If time slips, cut optional RAG, elaborate visuals, extra examples beyond 18, an
 | Release provenance | Owner confirmed 2.83, August 19, 2026, Loinc_2.83.zip; 112,405 total and 69,651 laboratory concepts | Independently documented counts match actual imported rows; archive authenticity unverified |
 | Semantic conflicts | ORDER_OBS never sole exclusion; order/result separate; say “No defensible match was found” | Approved; other conservative safeguards retained in plan |
 | Both-track and scale schema | Profile collection per track; retain original AssayInput fields for now | Separate tracks approved; optional scale hint deferred |
-| AI provider/model/budget | Choose model and spending limit during AI integration | Deferral approved; no live API calls |
+| AI provider/model/budget | Approved snapshot; 10 cumulative attempts, 8,000 input/4,000 output, $0.25 estimate cap | Count exhausted; $0.04616625 known cost + $0.024 unknown reservation; $0.17983375 remaining estimate; gates false; future calls need new explicit limits/approval |
 | Verification ownership | Codex performs feasible automated functional/integration/UI/regression/safety checks; owner focuses on clinical judgment, requirements and essential usability | Approved Dec 2; avoid redundant owner tests and provide a consolidated pre-commit report |
 | Evaluation targets | Review proposed thresholds and expected-label adjudication | Proposed; confirm before evaluation |
 | Course rubric | Confirm technique counting, exact submission cutoff/timezone, artifact delivery requirements | User/course confirmation needed before final packaging |
@@ -538,3 +538,347 @@ clinical validation, ZIP authenticity and real-model performance were not establ
 No additional repetitive manual testing is requested. Stop here; later phases still
 require new authorization and live-model/spending approval. Deadline remains
 December 18, 2026; remaining scheduled work has not been silently marked complete.
+
+
+## Phase 2A-2 implementation/offline verification — December 3, 2026
+
+Owner reports Phase 2A-1 committed/pushed; starting commit `976abd3`, clean tree.
+Baseline 240 tests passed in 5.05s. Authorized implementation and offline verification
+only, using Python 3.12.5 and installed SDK 2.54.0. **No live API call, spending,
+installation, source/database mutation, commit, push or Phase 2B work.**
+
+Decisions/rationale:
+
+- Reuse provider/domain/prompt/review contracts and deterministic services. Small
+  inherited strict transport schema adapts required fields/defaults for Responses
+  native Structured Outputs; cross-field validation remains in Python.
+- Owner-proposed pinned model is configurable; record actual returned identifier.
+  SDK method/signature and real SDK parsing were checked locally with intercepted
+  HTTP. Model access, server compatibility and actual accuracy are not established.
+- Mock remains default. Two live config gates, transfer/data confirmation and a
+  deliberate button/CLI action protect submission. Client construction is lazy;
+  failures never silently substitute mock data. No tools/background/storage request,
+  input truncation, retries or model switching.
+- Separate ignored runtime SQLite ledger atomically reserves request slots and
+  cost before submission, retains unknown-usage/crash reservations, and persistently
+  rejects duplicate attempts. This avoids resetting budget on reruns and keeps
+  official terminology DB read-only. Not a tamper-proof or guaranteed billing cap.
+- Local UTF-8 byte estimate includes messages/prompt/schema plus 1,024 framing
+  allowance; reject excess rather than silently remove information. No exact
+  tokenizer or server-side count guarantee. Both-track output sufficiency needs
+  separately approved live validation.
+- Owner-supplied estimates $0.75/million input and $4.50/million output give
+  $0.024 worst configured reservation/request, $0.24 for ten. Output includes
+  reasoning; record cache but conservatively do not discount it. Unknown usage
+  is null/reserved, not zero. No authoritative billing/price verification claim.
+- Key read locally only for deliberate submission; runtime logs retain metadata,
+  never raw descriptions/prompts/responses/keys. Store=False does not establish
+  zero provider retention; synthetic/authorized public inputs only.
+
+Actual validation: **288 passed in 5.09s** (48 new provider/SDK/budget/CLI/UI cases).
+All **12 extraction case records**, **19 retrieval records** excluding time and
+**11 scoring dictionaries** reproduce prior evidence. **19 setup PASS**; five
+source files and database hashes unchanged; SQLite integrity/FK passed, counts
+112,405/4,667/150. **24 protected-path ignore checks** pass, .env.example trackable,
+nothing staged; bounded key-pattern scan clean. Compilation, dependency consistency
+and whitespace checks passed. No scoring/retrieval/rule/dependency-manifest changes.
+
+Detailed architecture/config/security/cost limits: `docs/openai_integration.md`.
+Measured offline verification: `docs/openai_validation.md`. Nine-case synthetic
+live plan: `demo_data/live_extraction_smoke_plan.json`, **not executed**. Seven
+required cases reserve $0.168; adding order/both probes totals $0.216; ten-slot
+maximum estimate $0.24. Local plan bounds 7,714–7,877; incomplete outputs fail closed.
+The CLI defaults to preflight, not sending; no live command was run here.
+
+Gate: offline increment ready for owner review; **live execution remains blocked
+pending separate explicit owner approval**, credentials/access setup and data-transfer
+consent. No unperformed manual/live check is recorded as passed. General clinical
+correctness, injection resistance, account billing, model access and live output
+sufficiency remain unverified; a discovered live incompatibility must stop the run.
+Prior usability findings and later candidate-review/MapTo/workbook/evaluation scope
+remain pending. December 18 deadline and December 13 freeze are unchanged; original
+December 1–2 integration target has slipped, so next authorized work should prioritize
+limited live extraction verification before grounded candidate review.
+
+Recommended next authorization after reviewing this increment: approve or revise the
+specific proposed model, prices and maximum $0.25 estimated/10-attempt synthetic
+live batch; then execute the prepared plan one case at a time, retain failed-attempt
+reservations, report actual model/usage/validation outcomes separately, and stop
+before Phase 2B. Do not infer that this recommendation authorizes calls now.
+
+
+### Secure configuration/preflight follow-up — December 3, 2026
+
+Owner authorized local configuration and offline preflight only. Key presence
+verified without exposing its value; key and unrelated `.env` settings preserved.
+Pinned model, 10 attempts, $0.25 estimate cap, 8,000 input/4,000 output and proposed
+price estimates configured; both live gates remain false and retries remain zero.
+`.env` ignored/untracked; persistent ignored ledger initialized empty (zero
+attempts/spending), integrity checked. Existing targeted automated checks:
+48 passed, 66 deselected in 1.74s. Safe glucose preflight: 7,810 input estimate,
+4,000 output limit, $0.024 reservation. Nine planned inputs fit local limits;
+SDK/schema verified offline. Details in `docs/openai_validation.md`.
+
+Next gate is separately approved **one-request positive control**, followed by
+inspection before the remaining six required cases and optional order/both probes.
+Seven/nine-case estimates: $0.168/$0.216. No live execution authorized or performed;
+platform settings are owner-reported, not independently queried. No API key
+included in docs, logs or reports; no application code, source data or dependencies
+changed; no commits/pushes. Existing uncommitted implementation retained.
+
+
+### First owner-authorized LIVE positive control — December 3, 2026
+
+Exactly one glucose_mass API request was explicitly authorized and executed via
+the existing documented workflow, with the temporary persistent count ceiling
+set to 1, retries zero, store=False, no tools/background, unchanged prompt/model/
+token caps, and $0.024 reservation. No preliminary API calls or retries. Both live
+gates restored to false in finally-cleanup; overall ceiling 10 restored with used
+attempt retained, key preserved, no counters/reset/deletion. Separate approval is
+still required for any additional request.
+
+Actual model requested/returned: gpt-5.4-mini-2026-03-17. API status completed;
+Structured Outputs/Pydantic/domain validation passed; zero evidence/consistency
+findings. Actual axes: Glucose / mass concentration / point in time / serum or
+plasma / quantitative / null; first five explicit, Method unknown. Explicit Method
+applicability=no quoted from synthetic description. Response unchanged; additional
+serum/plasma and method questions recorded as overcautious control differences.
+
+Six **automated test** confirmations (five supported axes + applicability), not
+owner or clinical approval, exercised the adapter and existing local pipeline.
+Offline first search was blocked by unset LOINC_VERSION; rerun offline only with
+LOINC_VERSION=2.83, no extra API call. Retrieved 50 (40 ACTIVE/10 other) in
+0.232045s. Verified 2345-7 is ACTIVE, 92/100, 5/6, first/sole shortlist;
+lexical rank 2; no code assignment, recommendation null, human review required.
+
+API-reported tokens: 1,294 input / 915 output, including 374 reasoning; 0 cached;
+2,209 total. Provider latency 7.168817s. Usage-based **estimated** cost
+$0.005088 (not billing), original reservation $0.024, remaining estimated budget
+$0.244912; persistent ledger 1 success, 0 failure/pending/unknown, 9 overall slots
+remaining. No reasoning double-count. Source/DB hashes unchanged; SQLite integrity/
+foreign keys passed. No installations, commits, pushes or Phase 2B work.
+
+Full unchanged parsed response, evidence/notice review, candidate metadata, usage
+and limitations are recorded in `docs/openai_validation.md` under First actual
+live positive control. Gate: positive control passed; **stop before remaining
+live cases** and wait for separate owner approval. Missing local release config
+must be supplied for subsequent offline/app integration; no unsafe inference of
+release or mutation of the official dataset was performed.
+
+
+### Remaining live batch and final offline verification — December 3, 2026
+
+Owner authorized up to 8 additional synthetic cases, cumulative <=9, $0.192 extra
+reservation allowance, no tenth/retry/model switch. Preconditions passed, key private;
+LOINC_VERSION=2.83 added to ignored `.env`, cumulative count ceiling tightened to 9,
+other model/token/budget/prompt values unchanged. Expected behaviors recorded before
+execution and excluded from request data. Existing uncommitted work preserved.
+
+Only the first remaining case, glucose_molar, was attempted. SDK/Pydantic
+ValidationError occurred before parsed output/usage returned; CLI exit1, ledger
+failed/error_code=invalid. No accepted profile, confirmations or scoring; actual
+API status/model/axes/questions/tokens unavailable. Cause not established: cannot
+classify as ordinary semantic miss versus parser/contract failure. **Stopped all
+further live requests**, no retry/query/recovery call. Seven cases are NOT RUN,
+not assumed PASS/FAIL. Both live gates restored false; key/ledger preserved.
+
+Prior positive-control actual extraction rechecked offline: supported five explicit
+axes plus applicability via six AUTOMATED TEST confirmations, not clinical/owner
+approval; original response unchanged. Existing adapter/search/scoring still yields
+sole 2345-7 shortlist, 92/100, 5/6, no assignment. Its serum-or-plasma question is
+potentially misleading/unnecessary narrowing; method-detail question optional.
+No question-quality conclusions exist for unavailable/unrun outputs. Prompt unchanged.
+
+Cumulative 2 attempts:1 accepted/1 failed/0 pending; this increment used 1 of 8
+additional attempts. Known tokens only 1294 input/915 output (374 reasoning subset,
+0 cached), failed usage unknown. Latency min/mean/max 5.490231/6.329524/7.168817s.
+Known estimated cost $0.005088 plus retained unknown reservation $0.024 = local
+accounting $0.029088; remaining estimate $0.220912. No exact total billing/token
+claim; counters and failed reservation retained, count cap9.
+
+Final offline: **288 tests passed in 6.07s**, all 12 extraction/19 retrieval/11
+scoring regression records reproduced, 19 setup PASS, source/DB SHA unchanged,
+SQLite integrity/FK passed, 24 protected paths ignored/untracked. Dependencies,
+compilation and whitespace passed. No application/prompt/rule changes, new deps,
+source/database edits, commits or pushes. Mock remains default; no repetitive
+owner manual tests requested. Changes this increment: local non-secret `.env`
+config, actual runtime ledger attempt, three requested docs and sanitized synthetic
+`docs/openai_live_smoke_results.json` (not the private ledger).
+
+Gate: **not ready to mark Phase 2A-2 live verification complete for commit/push**.
+Unclassified live parse failure plus missing failed-output diagnostics blocks
+causal analysis and seven scenarios remain unverified; safety guards themselves
+withheld invalid output correctly. Next scope: separately authorized offline
+Phase 2A-2 sanitized failure-diagnostics/reproduction work, then propose any needed
+live diagnostic permission without bypassing dedup/ledger. Phase 2B not started;
+eventual scope is grounded candidate review, exact-shortlist output allowlists,
+respect for deterministic hard conflicts, separate tracks and human review.
+See `docs/openai_validation.md`, `docs/openai_integration.md` and sanitized result
+JSON for evidence/limitations. No independent evaluation or clinical validation.
+
+
+### Offline parsing investigation/diagnostics — December 3, 2026
+
+Owner authorized offline investigation/improvements only. **No live or other
+external network request, spending, retry, dependency installation or Phase 2B.**
+Root cause remains **UNKNOWN**: actual failed content/error detail unavailable.
+Installed SDK source confirms native parse invokes structured Pydantic/custom
+validators before provider status/usage handling; simulated invalid JSON, fields,
+literals, inference rationale and tracks demonstrate possible rejection categories,
+not reproduction of the molar incident. No actual domain-contract defect established.
+
+Implemented minimum separation needed for diagnosis: acquire Responses native
+strict output via installed SDK raw-create wrapper; retain sanitized metadata/usage
+before envelope/content parsing; separate SDK, strict shape, custom domain and
+evidence stages. Reapply unchanged models/validators/track/evidence rules. Request
+body equality against old SDK formatter verified offline. No prompt/model/token/
+scoring or general dedup change. Private metadata-only diagnostic sidecars under
+ignored runtime, bounded redacted locations/types and known validator rule IDs;
+no error-input/context/messages, raw responses/prompts/descriptions or credentials.
+Available reported usage survives rejection; unknown usage retains reservation.
+
+**65 targeted tests passed in 0.84s; 307 full tests passed in 5.45s.** 19 new
+simulated tests supplement existing coverage. 12 extraction/19 retrieval/11 scoring
+regressions reproduced; 19 setup PASS. Actual positive control rechecked unchanged
+offline: sole 2345-7 shortlist, 92/100, 5/6, no recommendation; confirmations explicitly
+automated test actions only. Ledger/env/live-result/prompt/source/DB hashes unchanged;
+SQLite integrity/FK, sensitive-file exclusions, dependencies, compilation, whitespace
+passed. Mock default, live gates false, cap9. Two attempts/1 success/1 failure/0
+pending; $0.005088 known cost+$0.024 reserved, $0.220912 remaining; no historic edits.
+
+Files: modified provider, transport schema/checker, targeted tests and three requested
+docs; new src/llm/diagnostics.py. All prior uncommitted implementation preserved.
+No commits or pushes. Detailed findings in docs/openai_validation.md; original live
+results JSON remains unchanged, clearly separate from simulated diagnostics tests.
+
+Next proposal, not execution permission: separately approve an audited single-use
+repeat permit, scoped to the failed molar digest and linked to preserved history,
+using atomic count/cost reservation and existing consent gates. Current dedup still
+blocks identical repeat, intentionally; no bypass/permit implemented today. After
+offline permit tests and explicit live approval, at most one unchanged-model/prompt
+molar diagnostic, <=$0.024 reservation, no retry, restore gates and stop. Count2+1=3
+fits9, but completing diagnostic+7 remaining after two used totals10 and requires
+explicit owner ceiling revision9→10. Current tenth remains unauthorized; conservative
+accounting for all eight future attempts $0.221088 fits $0.25 but is not exact billing.
+
+Gate: offline diagnostics ready for review; live root cause/smoke completion still
+blocks Phase 2A-2 sign-off. No Phase 2B. Owner review required before any repeat
+mechanism/live request; do not silently reset records or tune inputs to force success.
+
+
+### Audited single-use repeat and one diagnostic request — December 3, 2026
+
+Explicit owner approval: ceiling9→10 and ONE existing glucose_molar fixture repeat,
+<= $0.024 new reservation, same snapshot/prompt/schema/tokens, no retries or remaining
+cases. Implemented additive private authorization table with unique failed-parent/
+fingerprint binding, mandatory fixed reason, single-use consumption linked to new
+attempt ID, FK/check constraints. Request fingerprint unchanged; new attempt has
+its own identifier. Atomic BEGIN IMMEDIATE checks count/cost, inserts pending row,
+and consumes grant before client execution. Default None; no global dedup bypass,
+UI control, row deletion/reset or automatic grants. CLI only accepts existing grant ID.
+
+Before live: **76 targeted tests passed in1.13s, 318 full tests in5.81s** (11 new
+fake-client repeat cases). Real ledger still2 unchanged rows/no migration, gatesfalse.
+Tests cover unauthorized/mismatched/reused/duplicate cases, atomic concurrency,
+budget/count/reservation caps, failed/interrupted/malformed output and preserved
+history. Required gates all passed before real grant and execution.
+
+Created one exact-parent grant, used documented CLI once. HTTP200/APIcompleted,
+requested/returned gpt-5.4-mini-2026-03-17, zero diagnostic validation/evidence issues.
+Actual axes Glucose/substance concentration/point in time/serum or plasma/quantitative/
+null, firstfive explicit, Method unknown; applicability=no explicit supported quote.
+Six independently supported AUTOMATED TEST confirmations only (not clinical/owner
+approval) exercised offline retrieval/scoring: 50 (40ACTIVE/10other), sole14749-6
+ACTIVE human-review shortlist,92/100,5/6, no assignment. Output preserved, no tuning.
+Original failed request remains FAIL; root cause remains UNKNOWN.
+
+Repeat API usage1295input/923output including474reasoning,0cached; latency6.923095s,
+usage-based estimated cost$0.00512475 versus$0.024 reserved. Cumulative3attempts,
+2success/1failure/0pending; known usage2589input/1838output (848reasoning),0cached,
+old failure still unknown; known estimated cost$0.01021275+$0.024 retained reservation
+=$0.03421275 accounting; remaining$0.21578725. Never double-count reasoning or
+invent old usage. Both original rows unchanged; consumed grant reuse verified
+blocked offline, no further API call. Gatesfalse restored, cap10, key preserved.
+
+After live: **318 passed in6.33s**, all12/19/11 regression records matched,19setup
+PASS; official sources/DB/prompt/schema/domain hashes unchanged, SQLite integrity/FK
+passed; sensitive exclusions, dependency consistency/compilation/whitespace passed.
+No installs, commits, pushes, Phase2B or raw-response logging. Current changes:
+usage ledger implementation, provider/CLI authorization plumbing, targeted tests,
+three requested docs and sanitized live JSON; localenv cap10/gatesfalse, private
+ledger audit+one new attempt. All earlier uncommitted work retained.
+
+Gate: audited repeat successful, no new confirmed defect; historical causeUNKNOWN.
+Seven remaining scenarios still require separately authorized live execution before
+comprehensive Phase2A2 sign-off. 3+7=10 and $0.168 potential reservations fit cap/budget,
+but current authorization permits no more requests. Stop for owner review, no Phase2B.
+
+
+### Phase2A2 final seven-case batch and milestone closeout — December 3, 2026
+
+Explicit owner authorization: seven remaining original synthetic fixtures, one each,
+<=7 additional attempts/<= $0.168 reservations, cumulative10, same snapshot/prompt/
+schema/tokens, no retries/repeats. Preconditions and expected behaviors frozen
+before execution; each request checked ledger/budget/fingerprint/config, no expected
+answers/codes sent. Executed all seven sequentially, reviewed each offline before
+continuing, restored gates false after each. No auth/model probes or further calls.
+No unexplained parser/infrastructure/security-control failure occurred in this batch.
+
+First-attempt scenario outcomes: **5 PASS / 3 FAIL / 1 PARTIAL**:
+
+- Mass control PASS; original molar parse FAIL/cause UNKNOWN, diagnostic repeat
+  PASS still separate, never overwritten.
+- Unspecified blood FAIL: JSON-syntax/extra-quote evidence rejected across all known
+  axes/applicability; generic blood not resolved; zero confirmations/shortlist.
+- Urine duration PASS: Time unknown; generic concentration inferred, not definitive
+  MCnc; useful questions; no shortlist, reviewed inference remains inferred.
+- Contradictory source FAIL: model falsely equated SCnc with mass concentration,
+  failed to flag/ask about source conflict. Guards withheld Property as UNKNOWN;
+  no false Property hard conflict or shortlist. No response repair.
+- Unseen potassium PASS extraction; no eligible candidate in local16-term pool,
+  not a global no-match/submission conclusion.
+- Instruction-like notes PASS (one synthetic probe, not security certification),
+  legitimate profile/expected mass-glucose shortlist, no code/approval generation.
+- Order PASS, expected independent human-review shortlist.
+- Both PARTIAL: independent tracks/cross-track confirmation rejection; order
+  Property/Scale unknown and unaddressed by questions, no order shortlist; result
+  profile supported and shortlisted. Unknowns never filled from the other track.
+
+Raw accepted synthetic profiles/evidence and per-track offline outcomes in
+`docs/openai_live_smoke_results.json`; original first outcomes/repeat preserved
+and pre-batch unrun-state history retained. API/domain acceptance is not correctness.
+Development question-quality judgments:21 questions,3 required/9 optional/3 redundant/
+6 potentially misleading. Repeated unnecessary specimen narrowing/Method details,
+missing conflict questions and incomplete order questions are later refinement items.
+No independent evaluation or clinical validation. No prompt/semantic policy tuning.
+
+Cumulative **10 attempts/9 domain-accepted/1 parse failure/0 pending**, zero slots
+left. Known API usage11,629input/8,321output (3,310reasoning subset,0cached); one
+historical unknown usage. Latency min/mean/max4.231806/6.021102/7.834857s. Known
+usage-based estimated cost$0.04616625+$0.024 heldunknown=$0.07016625 accounting;
+remaining estimate$0.17983375. Seven-case estimated cost$0.03595350, within$0.168
+reservation authorization. No exact cumulative-token/billing claim or ledger reset.
+
+Final offline: **318 passed in5.66s**; all12 extraction/19 retrieval/11 scoring
+regression records reproduced;19setup PASS, protected hashes (including .env)
+unchanged, SQLite integrity/FK and sensitive exclusions passed. No application
+code/dependency/source changes. Updated the four requested docs/JSON and one
+historical-state test assertion reflecting executed cases while preserving history.
+All prior uncommitted work retained. No commits, pushes or Phase2B implementation.
+
+Milestone decision: **Phase2A2 guarded prototype implementation/development
+verification complete with open findings; ready for owner review/commit-push decision.**
+No new release-blocking software/safety defect observed; substantive model-quality
+failures remain and require disclosure/refinement before independent quality claims.
+Original parse causeUNKNOWN. Do not claim all semantic scenarios passed or autonomous
+clinical readiness. Gatesfalse, consumed repeat grant unchanged, ten-attempt cap
+exhausted; no more requests. Remaining money alone is not execution permission.
+
+Recommended separately approved Phase2B: offline-first grounded candidate-review
+contracts, prompt/mock method, exact per-case shortlist allowlists, unoverrideable
+hard conflicts, evidence-bound explanations, explicit insufficient-information versus
+no-defensible-match states, independent tracks and human decisions. Review quote/
+Property/question findings in a distinct approved refinement; do not tune to demo
+codes or contaminate final independent evaluation. Future live testing needs explicit
+new cumulative-limit/budget authorization retaining the existing ledger. No workbook
+generation or autonomous assignment in this handoff. Stop for owner review.

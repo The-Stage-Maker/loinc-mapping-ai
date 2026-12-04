@@ -11,6 +11,7 @@ class ProviderReply:
     provider_name: str
     mode: str
     prompt_version: str = 'semantic_extraction_v1'
+    metadata_json: str = '{}'
 
 
 class LLMProvider(Protocol):

@@ -512,3 +512,64 @@ def test_mock_ui_fabricated_evidence_correction_restores_workflow(search_setting
     app.text_area(key=prefix+'_component_quote').input('fabricated again').run()
     assert not app.checkbox(key=prefix+'_component_confirmed').value
     assert prefix+'_review' not in app.session_state and prefix+'_results' not in app.session_state
+
+
+def test_openai_live_ui_is_locked_by_default_and_switch_invalidates_mock(search_settings, monkeypatch):
+    monkeypatch.setenv('OPENAI_LIVE_ENABLED','false')
+    monkeypatch.setenv('OPENAI_LIVE_APPROVED','false')
+    import src.extraction_ui as ui
+    def forbidden(*args, **kwargs):
+        raise AssertionError('Live provider must never be constructed by reruns or locked buttons')
+    monkeypatch.setattr(ui, 'OpenAIProvider', forbidden)
+    app = _mock_app(search_settings, monkeypatch)
+    assert app.selectbox(key='extraction_provider').value == 'Mock Mode'
+    app.selectbox(key='extraction_provider').select('OpenAI Live Mode').run()
+    assert not app.exception and 'extraction_snapshot' not in app.session_state
+    assert app.button(key='extract_profile').disabled
+    app.checkbox(key='live_transfer_consent').check().run()
+    assert app.button(key='extract_profile').disabled
+    assert any('EXTERNAL DATA TRANSFER' in item.value for item in app.warning)
+    assert any('locked' in item.value for item in app.info)
+
+
+def test_openai_live_ui_fake_provider_deliberate_action_review_stale_and_no_fallback(search_settings, monkeypatch):
+    import src.extraction_ui as ui
+    from src.llm.base import ProviderReply
+    from src.llm.mock_provider import MockLLMProvider
+    from src.llm.openai_provider import OpenAIProviderError
+    monkeypatch.setenv('OPENAI_LIVE_ENABLED', 'true')
+    monkeypatch.setenv('OPENAI_LIVE_APPROVED', 'true')
+    calls=[]
+    class FakeLiveProvider:
+        fail=False
+        def __init__(self, settings, root, *, consent):
+            assert consent
+        def extract_semantics(self, assay):
+            calls.append(assay.model_dump_json())
+            if self.fail: raise OpenAIProviderError('network')
+            mock=MockLLMProvider('glucose_mass').extract_semantics(assay)
+            return ProviderReply(mock.content,'OpenAI Responses API','live',metadata_json='{"returned_model":"gpt-synthetic-test"}')
+    monkeypatch.setattr(ui,'OpenAIProvider',FakeLiveProvider)
+    app=_mock_app(search_settings,monkeypatch)
+    assert not calls
+    app.selectbox(key='extraction_provider').select('OpenAI Live Mode').run()
+    assert not calls and app.button(key='extract_profile').disabled
+    app.checkbox(key='live_transfer_consent').check().run()
+    assert not calls
+    app.button(key='extract_profile').click().run()
+    assert not app.exception and len(calls)==1
+    assert app.session_state['extraction_snapshot'].mode=='live'
+    app.run()
+    assert len(calls)==1
+    prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run()
+    assert app.session_state[prefix+'_results'][2].shortlist
+    app.text_input(key=prefix+'_component_value').input('Sodium').run()
+    assert prefix+'_results' not in app.session_state and prefix+'_review' not in app.session_state
+    assert app.session_state['extraction_snapshot'].response.profiles[0].component=='Glucose'
+    FakeLiveProvider.fail=True
+    app.checkbox(key='live_transfer_consent').check().run()
+    app.button(key='extract_profile').click().run()
+    assert 'extraction_snapshot' not in app.session_state
+    assert any('connection failed' in item.value for item in app.error)
+    assert not any('MOCK MODE' in item.value for item in app.warning)

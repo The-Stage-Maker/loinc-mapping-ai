@@ -5,9 +5,9 @@ and New-Term Request Preparation
 
 DADS 5250 Generative AI in Practice capstone. Deadline: December 18, 2026.
 
-## Current scope: Phase 2A-1 offline structured extraction and review
+## Current scope: Phase 2A-2 OpenAI extraction integration — verified offline
 
-Start in **Laboratory input / Mock extraction**. Load a supported synthetic demo,
+Start in **Laboratory input / extraction**. Load a supported synthetic demo,
 extract a visibly labeled mock profile, review/edit the immediately visible six
 axes and their evidence, then inspect the proposed query before local search and
 comparison. The existing **Manual search fallback** and setup diagnostics remain.
@@ -18,8 +18,10 @@ the mock; use a supported demo or manual fallback. Schema validity does not prov
 correct meaning. Quoted evidence, bounded consistency checks and explicit human
 review are separate steps. Unconfirmed/contradictory claims stay UNKNOWN at scoring.
 
-No automatic code recommendation/assignment, workbook generation or live OpenAI
-provider is implemented. Retrieved candidates and scores remain decision support
+An OpenAI Responses API extraction provider is implemented behind explicit live
+configuration and transfer-consent gates, with persistent request/cost guards.
+**No live calls have been run or approved in this increment.** No automatic code
+recommendation/assignment or workbook generation is implemented. Retrieved candidates and scores remain decision support
 requiring qualified human review; original retrieval and scoring policy is unchanged.
 
 This tool provides decision support only. Final LOINC assignment requires qualified human review.
@@ -46,8 +48,8 @@ python3.12 -m venv .venv
 `requirements-lock.txt` records the exact tested direct and indirect versions
 for Python 3.12 on macOS arm64. Other platforms may need compatible wheel versions.
 `pyproject.toml` contains project metadata and pytest settings. No package
-installation outside `.venv` is required. The OpenAI SDK is installed for future
-work but is not invoked and requires no key in this phase.
+installation outside `.venv` is required. The installed OpenAI SDK supports the gated provider. Mock Mode and all automated
+tests remain offline and require no real API key.
 
 ## Public source files and configuration
 
@@ -78,8 +80,7 @@ This copies only the example settings, not the official files. `.env.example`
 contains no credentials. It sets `LOINC_VERSION=2.83`; without `.env` or an exported
 `LOINC_VERSION`, the app deliberately reports the version as unconfigured.
 Process environment values override `.env`. Relative file paths resolve from the
-repository root, so they do not depend on the launching directory. API settings
-remain blank. Do not put keys in documentation, source code, or screenshots.
+repository root, so they do not depend on the launching directory. The API key example remains blank and both live gates remain false. Do not put keys in documentation, source code, or screenshots.
 
 ## Verify and launch
 
@@ -176,7 +177,7 @@ not distributed by this repository.
 
 ## Using terminology search
 
-Open the **Terminology search** tab. Select Order, Result, or Both and choose text
+Open the **Manual search fallback** tab. Select Order, Result, or Both and choose text
 search or exact-code lookup. Both gives separate query fields and results for each
 track. Submit with **Search terminology**; **Reset search** clears results. Changing
 context, mode, configuration or the database invalidates older displayed results.
@@ -312,5 +313,44 @@ separate from final independent evaluation. Read
 [extraction_validation.md](docs/extraction_validation.md), and
 [extraction_schema.json](docs/extraction_schema.json) for contracts, rules and limits.
 
-`prompts/semantic_extraction_v1.txt` is a future-model instruction, not an executed
-LLM call. Live model/API spending selection remains deferred to Phase 2A-2 approval.
+`prompts/semantic_extraction_v1.txt` is reused by the gated OpenAI provider. It has
+not been sent to a live model during implementation. See
+[OpenAI integration, secure key setup and limits](docs/openai_integration.md) and
+[offline validation / planned live gate](docs/openai_validation.md).
+
+## Gated OpenAI extraction — no live calls yet
+
+Default **Mock Mode** remains fixture playback. **OpenAI Live Mode** uses actual
+model-generated extraction only after separate owner approval, both live configuration
+gates, external-data-transfer confirmation and a deliberate request button. Failures
+never silently substitute mock data; manual fallback stays available.
+
+Proposed model: `gpt-5.4-mini-2026-03-17`; installed SDK: `openai 2.54.0`.
+Availability, server compatibility and model quality remain unverified live.
+Owner-supplied price estimates are $0.75/million input and $4.50/million output.
+Caps are 10 attempts, 8,000 conservatively estimated input tokens, 4,000 output
+including reasoning, $0.25 estimated aggregate spending, no retries or switching.
+The worst configured reservation is **$0.024/request, $0.24 for ten**. This is
+not an exact billing guarantee. Oversized inputs are rejected without truncation.
+
+Private usage records persist in ignored `runtime/openai_usage.sqlite3`; failed
+attempts with unknown usage retain reservations. Repeated identical requests are
+blocked across reruns/restarts. Do not reset/change this ledger to regain budget.
+
+Keep `OPENAI_API_KEY` local in ignored `.env` or the process environment; never
+paste keys into chat or commit them. Keep OPENAI_LIVE_ENABLED and
+OPENAI_LIVE_APPROVED **false until separate approval**. Settings/logs contain no key
+or raw laboratory descriptions. `store=False` does not guarantee zero provider
+retention; use synthetic/authorized public inputs only.
+
+Safe preflight, without network or key:
+
+```sh
+.venv/bin/python scripts/live_extraction_smoke.py --case glucose_mass
+```
+
+The [nine-case synthetic live plan](demo_data/live_extraction_smoke_plan.json)
+is prepared but **not executed**. Seven required cases reserve at most $0.168;
+adding order/both probes totals $0.216 under the stated estimates. Follow the
+[approval and execution instructions](docs/openai_integration.md#offline-verification-and-planned-live-gate)
+before any actual request. These development cases are not final independent evaluation.

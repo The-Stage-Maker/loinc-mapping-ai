@@ -312,3 +312,35 @@ records actual mock tests, local integration and regressions. These fixtures/res
 are development evidence, never measured live AI performance or held-out evaluation.
 Phase 2A-2 still needs explicit model/spending approval, SDK structured-output
 compatibility checks and mocked API/error/budget tests before any live call.
+
+
+## Phase 2A-2 — gated OpenAI extraction (offline verified)
+
+OpenAIProvider implements the existing extraction protocol; it does not own evidence
+truth, confirmation, retrieval or scoring. An inherited transport schema removes
+defaults and requires all nullable/nonnullable properties for native Structured
+Outputs. The installed SDK 2.54.0 `responses.parse` is tested with intercepted HTTP,
+then parsed output is revalidated by the existing domain contract. Provider metadata
+records requested/actual model and usage separately from original semantic output.
+
+`OpenAISettings` is composed into existing Settings without secrets. Mock stays the
+UI default. Two configuration gates plus deliberate transfer-confirmed UI action
+(or explicit CLI flags) are necessary for a request. Client creation happens only
+inside that guarded action; no startup/rerun request or silent mock substitution.
+Calls use store=False, no tools/background, disabled truncation, no retries, a
+60-second timeout and no automatic model switching. No live call was executed here.
+
+A separate ignored `runtime/` SQLite ledger atomically reserves count/cost and a
+unique request digest before submission. It survives reruns/restarts and serializes
+concurrent reservations. Known usage replaces reservations; unknown/failed/pending
+usage keeps them. Reasoning is already within output; cache gets no price discount
+in the conservative estimate. This is local accounting, not guaranteed billing or
+a tamper-resistant control. UTF-8 byte-count preflight includes instructions/schema
+plus framing allowance; no exact token count or output sufficiency is claimed.
+
+See [openai_integration.md](openai_integration.md),
+[transport schema](openai_transport_schema.json), and
+[offline verification](openai_validation.md) for safeguards, assumptions and the
+unexecuted live approval gate. Core retrieval/scoring policies and official data
+remain unchanged. Model availability, semantic accuracy and retention/security
+behavior have not been independently established by mocked tests.

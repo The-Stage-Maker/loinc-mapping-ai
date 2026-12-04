@@ -1,4 +1,4 @@
-"""Phase 2A-1 offline mock extraction, manual comparison and setup screen. No mapping or external API calls."""
+"""Extraction/review UI. Mock default; live calls require configuration and deliberate consent."""
 import streamlit as st
 from pydantic import ValidationError
 
@@ -14,7 +14,7 @@ st.caption(APP_SUBTITLE)
 st.warning('Classroom prototype — not a production clinical system. ' + DISCLAIMER)
 st.info('Use public terminology and synthetic examples only. Do not enter patient '
         'information, PHI, or proprietary organizational data.')
-st.write('Phase 2A-1: Structured Extraction Foundation — Mock Mode')
+st.write('Phase 2A-2: Structured Extraction — Mock default / gated OpenAI integration')
 try:
     settings = load_settings()
 except (ValidationError, OSError):
@@ -25,7 +25,7 @@ st.write(f'Configured LOINC release: {settings.loinc_version or "Not configured"
 st.caption('The configured version is not inferred from CSV contents. '
            'Documented release counts are compared during import; archive authenticity is separate.')
 database = inspect_database(settings)
-extraction_tab, search_tab, setup_tab = st.tabs(['Laboratory input / Mock extraction', 'Manual search fallback', 'Setup diagnostics'])
+extraction_tab, search_tab, setup_tab = st.tabs(['Laboratory input / extraction', 'Manual search fallback', 'Setup diagnostics'])
 with extraction_tab:
     render_extraction(settings,database_ready=database['ok'])
 with search_tab:
