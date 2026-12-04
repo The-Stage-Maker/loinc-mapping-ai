@@ -573,3 +573,60 @@ def test_openai_live_ui_fake_provider_deliberate_action_review_stale_and_no_fall
     assert 'extraction_snapshot' not in app.session_state
     assert any('connection failed' in item.value for item in app.error)
     assert not any('MOCK MODE' in item.value for item in app.warning)
+
+
+def test_grounded_review_ui_explicit_action_duplicate_prevention_and_stale_state(search_settings,monkeypatch):
+    import src.candidate_review_ui as ui
+    from src.llm.mock_candidate_review import MockCandidateReviewProvider
+    class Spy(MockCandidateReviewProvider):
+        identity='spy_mock_review';calls=0
+        def review_candidates(self,context):
+            self.calls+=1
+            return super().review_candidates(context)
+    spy=Spy();monkeypatch.setattr(ui,'review_provider',lambda:spy)
+    app=_mock_app(search_settings,monkeypatch);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run()
+    assert not app.exception and spy.calls==0
+    assert app.session_state['grounded_state_result']['display'] is None
+    app.button(key='grounded_review_result').click().run()
+    assert not app.exception and spy.calls==1
+    assert any('Simulated structured review' in c.value for c in app.caption)
+    app.run();app.button(key='grounded_review_result').click().run()
+    assert spy.calls==1
+    app.text_input(key=prefix+'_query').input('glucose').run()
+    assert not any(b.key=='grounded_review_result' for b in app.button)
+    app.button(key=prefix+'_search').click().run()
+    assert app.session_state['grounded_state_result']['display'] is None and spy.calls==1
+    app.button(key='grounded_review_result').click().run()
+    assert spy.calls==2 and not app.exception
+
+
+def test_grounded_review_ui_empty_shortlist_and_both_tracks(search_settings,monkeypatch):
+    app=_mock_app(search_settings,monkeypatch,'both_tracks')
+    result_prefix=_review_mock_profile(app,'result');order_prefix=_review_mock_profile(app,'order')
+    app.button(key=result_prefix+'_search').click().run()
+    app.button(key=order_prefix+'_search').click().run()
+    assert not app.exception
+    app.button(key='grounded_review_order').click().run()
+    assert any('Additional information' in t.value for t in app.text)
+    app.button(key='grounded_review_result').click().run()
+    assert not app.exception
+    assert app.session_state['grounded_state_order']['key']!=app.session_state['grounded_state_result']['key']
+    assert any('deterministic' in c.value for c in app.caption)
+    assert any('mock' in c.value for c in app.caption)
+
+
+def test_grounded_review_ui_failure_is_cached_without_fallback(search_settings,monkeypatch):
+    import src.candidate_review_ui as ui
+    class Broken:
+        identity='broken';calls=0
+        def review_candidates(self,context):
+            self.calls+=1;raise RuntimeError('Private text must not reach UI')
+    broken=Broken();monkeypatch.setattr(ui,'review_provider',lambda:broken)
+    app=_mock_app(search_settings,monkeypatch);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run();app.button(key='grounded_review_result').click().run()
+    assert not app.exception and broken.calls==1
+    assert any('failed validation' in i.value for i in app.info)
+    assert not any('Private text' in i.value for i in app.info)
+    app.button(key='grounded_review_result').click().run()
+    assert broken.calls==1

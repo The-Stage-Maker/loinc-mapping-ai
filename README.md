@@ -354,3 +354,12 @@ is prepared but **not executed**. Seven required cases reserve at most $0.168;
 adding order/both probes totals $0.216 under the stated estimates. Follow the
 [approval and execution instructions](docs/openai_integration.md#offline-verification-and-planned-live-gate)
 before any actual request. These development cases are not final independent evaluation.
+
+
+## Phase 2B-1 — offline grounded candidate review (December 4, 2026)
+
+Owner reports Phase 2A-2 committed and pushed. Phase 2B-1 implementation and automated verification are complete, pending owner review; Phase 2B-2 has not started. The shared review UI packages the existing shortlist/comparisons into bounded, track-specific evidence context, validates strict structured claims and displays explicitly simulated Mock explanations. Empty shortlists use deterministic clarification without a provider request. Retrieval, scoring and extraction policy remain unchanged.
+
+See [design](docs/candidate_review_design.md) and [validation](docs/candidate_review_validation.md) for context/contract details, safeguards, specification reconciliation, actual results, potassium findings and the proposed separately authorized live phase.
+
+Run `.venv/bin/python -m streamlit run app.py` and explicitly choose Generate Mock grounded review after reviewing a profile and running semantic comparison. Test with `.venv/bin/python -m pytest -q`; reproduce local review examples with `.venv/bin/python scripts/candidate_review_smoke.py --output /tmp/candidate-review-new.json` (choose a new path). No API is used.

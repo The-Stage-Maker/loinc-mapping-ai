@@ -344,3 +344,10 @@ See [openai_integration.md](openai_integration.md),
 unexecuted live approval gate. Core retrieval/scoring policies and official data
 remain unchanged. Model availability, semantic accuracy and retention/security
 behavior have not been independently established by mocked tests.
+
+
+## Phase 2B-1 — offline grounded candidate review (December 4, 2026)
+
+Owner reports Phase 2A-2 committed and pushed. Phase 2B-1 implementation and automated verification are complete, pending owner review; Phase 2B-2 has not started. The shared review UI packages the existing shortlist/comparisons into bounded, track-specific evidence context, validates strict structured claims and displays explicitly simulated Mock explanations. Empty shortlists use deterministic clarification without a provider request. Retrieval, scoring and extraction policy remain unchanged.
+
+See [design](candidate_review_design.md) and [validation](candidate_review_validation.md) for context/contract details, safeguards, specification reconciliation, actual results, potassium findings and the proposed separately authorized live phase.

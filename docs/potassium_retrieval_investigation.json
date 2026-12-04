@@ -1,0 +1,375 @@
+{
+  "purpose": "Offline development investigation, NOT clinical mapping or global absence proof",
+  "release": "2.83",
+  "query": "Potassium serum or plasma",
+  "normalized_query": "potassium serum or plasma",
+  "strategy": "FTS5_LEXICAL",
+  "pool_count": 16,
+  "active_count": 13,
+  "other_status_count": 3,
+  "limited": false,
+  "shortlist_count": 0,
+  "profile": {
+    "mapping_type": "result",
+    "component": {
+      "value": "Potassium",
+      "provenance": "explicit",
+      "source": "Human-reviewed input field: component_hint",
+      "supporting_text": "Potassium"
+    },
+    "property": {
+      "value": "mass concentration",
+      "provenance": "explicit",
+      "source": "Human-reviewed input field: description",
+      "supporting_text": "Synthetic potassium mass concentration."
+    },
+    "time_aspect": {
+      "value": "point in time",
+      "provenance": "explicit",
+      "source": "Human-reviewed input field: collection_timing",
+      "supporting_text": "point in time"
+    },
+    "system": {
+      "value": "serum or plasma",
+      "provenance": "explicit",
+      "source": "Human-reviewed input field: specimen",
+      "supporting_text": "serum or plasma"
+    },
+    "scale": {
+      "value": "quantitative",
+      "provenance": "explicit",
+      "source": "Human-reviewed input field: result_format",
+      "supporting_text": "quantitative"
+    },
+    "method": {
+      "value": null,
+      "provenance": "unknown",
+      "source": "",
+      "supporting_text": ""
+    },
+    "method_distinguishing": "no",
+    "method_context_evidence": "Human-reviewed description: Method is not clinically distinguishing for this synthetic case.",
+    "complex_panel": false
+  },
+  "retrieved_matching_discouraged_term": {
+    "candidate": {
+      "loinc_num": "22760-3",
+      "long_common_name": "Potassium [Mass/volume] in Serum or Plasma",
+      "display_name": "Potassium [Mass/Vol]",
+      "component": "Potassium",
+      "property": "MCnc",
+      "time_aspect": "Pt",
+      "system": "Ser/Plas",
+      "scale": "Qn",
+      "method": "",
+      "status": "DISCOURAGED",
+      "order_obs": "Both",
+      "class_name": "CHEM",
+      "short_name": "Potassium SerPl-mCnc",
+      "related_names": "Chemistry; k; K+; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; Potass; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR",
+      "example_units": "",
+      "version_first_released": "1.0n",
+      "version_last_changed": "2.73",
+      "external_copyright_notice": "",
+      "loinc_version": "2.83",
+      "lexical_score": null,
+      "semantic_score": null,
+      "axis_results": [],
+      "rejection_reasons": []
+    },
+    "retrieval_rank": 16,
+    "lexical_score": null,
+    "comparisons": [
+      {
+        "axis": "component",
+        "local": {
+          "value": "Potassium",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: component_hint",
+          "supporting_text": "Potassium"
+        },
+        "candidate_value": "Potassium",
+        "state": "MATCH",
+        "explanation": "Complete axis values are identical; all modifiers are retained.",
+        "rule_id": "AXIS.EXACT_FULL",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/structure"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 22760-3, axis component",
+        "context_evidence": ""
+      },
+      {
+        "axis": "property",
+        "local": {
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: description",
+          "supporting_text": "Synthetic potassium mass concentration."
+        },
+        "candidate_value": "MCnc",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 22760-3, axis property",
+        "context_evidence": ""
+      },
+      {
+        "axis": "time_aspect",
+        "local": {
+          "value": "point in time",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: collection_timing",
+          "supporting_text": "point in time"
+        },
+        "candidate_value": "Pt",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 22760-3, axis time_aspect",
+        "context_evidence": ""
+      },
+      {
+        "axis": "system",
+        "local": {
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: specimen",
+          "supporting_text": "serum or plasma"
+        },
+        "candidate_value": "Ser/Plas",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/structure"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 22760-3, axis system",
+        "context_evidence": ""
+      },
+      {
+        "axis": "scale",
+        "local": {
+          "value": "quantitative",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: result_format",
+          "supporting_text": "quantitative"
+        },
+        "candidate_value": "Qn",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/structure"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 22760-3, axis scale",
+        "context_evidence": ""
+      },
+      {
+        "axis": "method",
+        "local": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "candidate_value": "",
+        "state": "UNKNOWN",
+        "explanation": "Local axis is not established; no default value is assumed.",
+        "rule_id": "EV.LOCAL_MISSING",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/mapping"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 22760-3, axis method",
+        "context_evidence": "Human-reviewed description: Method is not clinically distinguishing for this synthetic case."
+      }
+    ],
+    "weighted_score": 92.0,
+    "score_max": 100.0,
+    "compared_axes": 5,
+    "explicit_axes": 5,
+    "inferred_axes": 0,
+    "hard_conflicts": [],
+    "eligible_for_shortlist": false,
+    "review_reasons": [
+      "Status DISCOURAGED: expert review only, excluded from active shortlist."
+    ]
+  },
+  "active_molar_reference": {
+    "candidate": {
+      "loinc_num": "2823-3",
+      "long_common_name": "Potassium [Moles/volume] in Serum or Plasma",
+      "display_name": "Potassium [Moles/Vol]",
+      "component": "Potassium",
+      "property": "SCnc",
+      "time_aspect": "Pt",
+      "system": "Ser/Plas",
+      "scale": "Qn",
+      "method": "",
+      "status": "ACTIVE",
+      "order_obs": "Both",
+      "class_name": "CHEM",
+      "short_name": "Potassium SerPl-sCnc",
+      "related_names": "Chemistry; k; K+; Level; Pl; Plasma; Plsm; Point in time; Potass; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration; UniversalLabOrders",
+      "example_units": "mmol/L",
+      "version_first_released": "1.0",
+      "version_last_changed": "2.73",
+      "external_copyright_notice": "",
+      "loinc_version": "2.83",
+      "lexical_score": null,
+      "semantic_score": null,
+      "axis_results": [],
+      "rejection_reasons": []
+    },
+    "retrieval_rank": 1,
+    "lexical_score": null,
+    "comparisons": [
+      {
+        "axis": "component",
+        "local": {
+          "value": "Potassium",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: component_hint",
+          "supporting_text": "Potassium"
+        },
+        "candidate_value": "Potassium",
+        "state": "MATCH",
+        "explanation": "Complete axis values are identical; all modifiers are retained.",
+        "rule_id": "AXIS.EXACT_FULL",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/structure"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 2823-3, axis component",
+        "context_evidence": ""
+      },
+      {
+        "axis": "property",
+        "local": {
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: description",
+          "supporting_text": "Synthetic potassium mass concentration."
+        },
+        "candidate_value": "SCnc",
+        "state": "CONFLICT",
+        "explanation": "Mass concentration and substance concentration are distinct properties; units were not used to infer either.",
+        "rule_id": "PROP.MCNC_SCNC",
+        "rule_sources": [
+          "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 2823-3, axis property",
+        "context_evidence": ""
+      },
+      {
+        "axis": "time_aspect",
+        "local": {
+          "value": "point in time",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: collection_timing",
+          "supporting_text": "point in time"
+        },
+        "candidate_value": "Pt",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 2823-3, axis time_aspect",
+        "context_evidence": ""
+      },
+      {
+        "axis": "system",
+        "local": {
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: specimen",
+          "supporting_text": "serum or plasma"
+        },
+        "candidate_value": "Ser/Plas",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/structure"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 2823-3, axis system",
+        "context_evidence": ""
+      },
+      {
+        "axis": "scale",
+        "local": {
+          "value": "quantitative",
+          "provenance": "explicit",
+          "source": "Human-reviewed input field: result_format",
+          "supporting_text": "quantitative"
+        },
+        "candidate_value": "Qn",
+        "state": "MATCH",
+        "explanation": "Complete values resolve through the documented whole-field alias table.",
+        "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/structure"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 2823-3, axis scale",
+        "context_evidence": ""
+      },
+      {
+        "axis": "method",
+        "local": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "candidate_value": "",
+        "state": "UNKNOWN",
+        "explanation": "Local axis is not established; no default value is assumed.",
+        "rule_id": "EV.LOCAL_MISSING",
+        "rule_sources": [
+          "https://loinc.org/kb/faq/mapping"
+        ],
+        "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+        "candidate_source": "Official local LOINC 2.83, 2823-3, axis method",
+        "context_evidence": "Human-reviewed description: Method is not clinically distinguishing for this synthetic case."
+      }
+    ],
+    "weighted_score": 72.0,
+    "score_max": 100.0,
+    "compared_axes": 5,
+    "explicit_axes": 5,
+    "inferred_axes": 0,
+    "hard_conflicts": [
+      {
+        "axis": "property",
+        "rule_id": "PROP.MCNC_SCNC",
+        "reason": "Mass concentration and substance concentration are distinct properties; units were not used to infer either."
+      }
+    ],
+    "eligible_for_shortlist": false,
+    "review_reasons": [
+      "property: Mass concentration and substance concentration are distinct properties; units were not used to infer either.",
+      "property: core meaning requires explicit clarification or expert review (CONFLICT, explicit)."
+    ]
+  },
+  "status_reason": "",
+  "status_text": "No units are associated with this term - cannot verify validity",
+  "finding": "The exact supported six-axis mass-concentration term was retrieved and scored 92/100, 5/6, but DISCOURAGED status excludes it from the ACTIVE shortlist. The active molar reference conflicts on Property. This observed miss is not a query truncation failure; no scoring/retrieval changes or global terminology-absence claim.",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc."
+}

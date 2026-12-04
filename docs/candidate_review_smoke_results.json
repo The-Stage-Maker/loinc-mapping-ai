@@ -1,0 +1,4612 @@
+{
+  "purpose": "Synthetic development smoke; NOT live AI, clinical validation or independent evaluation",
+  "release": "2.83",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc.",
+  "database_sha256_before": "a7bf7309b0ccb850efec659e67257ca9bd2a5c0d7ce10ab63ec81925179ad6fe",
+  "database_sha256_after": "a7bf7309b0ccb850efec659e67257ca9bd2a5c0d7ce10ab63ec81925179ad6fe",
+  "cases": [
+    {
+      "case": "glucose_positive",
+      "query": "glucose serum plasma mass volume",
+      "context_bytes": 26562,
+      "context": {
+        "context_id": "cc099145eb5850f3c05dc9e58579ce9df0d29175ec3d496215c58d99d4a6613b",
+        "mapping_type": "result",
+        "loinc_version": "2.83",
+        "profile": {
+          "mapping_type": "result",
+          "component": {
+            "value": "Glucose",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Glucose"
+          },
+          "property": {
+            "value": "MCnc",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: MCnc"
+          },
+          "time_aspect": {
+            "value": "Pt",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Pt"
+          },
+          "system": {
+            "value": "Ser/Plas",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+          },
+          "scale": {
+            "value": "Qn",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Qn"
+          },
+          "method": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "method_distinguishing": "no",
+          "method_context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method.",
+          "complex_panel": false
+        },
+        "profile_origin": "synthetic_test",
+        "eligible": [
+          {
+            "candidate": {
+              "loinc_num": "2345-7",
+              "long_common_name": "Glucose [Mass/volume] in Serum or Plasma",
+              "display_name": "Glucose [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPl-mCnc",
+              "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+              "example_units": "mg/dL",
+              "version_first_released": "1.0",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 1,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 92.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": true,
+            "review_reasons": []
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "loinc_num": "6777-7",
+              "long_common_name": "Deprecated Glucose [Mass/volume] in Serum or Plasma",
+              "display_name": "Glucose [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "DEPRECATED",
+              "order_obs": "",
+              "class_name": "CHEM",
+              "short_name": "Deprecated Glucose SerPl-mCnc",
+              "related_names": "Chemistry; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR",
+              "example_units": "",
+              "version_first_released": "1.0h(2)",
+              "version_last_changed": "2.36",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 41,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 92.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "Status DEPRECATED: expert review only, excluded from active shortlist."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "93791-2",
+              "long_common_name": "Glucose [Mass/volume] mean in Serum or Plasma",
+              "display_name": "Glucose (Stdy mean) [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Stdy^mean",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose Mean SerPl-mCnc",
+              "related_names": "Average; Avg; Chemistry; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; QNT; Quan; Quant; Quantitative; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Studies; Study; Sutdies",
+              "example_units": "mg/dl",
+              "version_first_released": "2.67",
+              "version_last_changed": "2.67",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 2,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Stdy^mean",
+                "state": "UNKNOWN",
+                "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+                "rule_id": "REL.UNESTABLISHED",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 82.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "time_aspect: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "74774-1",
+              "long_common_name": "Glucose [Mass/volume] in Serum, Plasma or Blood",
+              "display_name": "Glucose (S/P/Bld) [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas/Bld",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPlBld-mCnc",
+              "related_names": "Blood; Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; LimitedUseLabOrders; Mass Concentration; Pl; PlasBld; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; SerPlBld; Serum; Serum or plasma; Serum, plasma or whole blood; SR; WB; Whole blood",
+              "example_units": "mg/dl",
+              "version_first_released": "2.48",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 3,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas/Bld",
+                "state": "UNKNOWN",
+                "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+                "rule_id": "REL.UNESTABLISHED",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "system: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+            ]
+          }
+        ],
+        "references": {
+          "result:cc099145eb5850f3c05dc9e58579ce9d:profile:component": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:profile:property": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:profile:time_aspect": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:profile:system": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:profile:scale": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:profile:method": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "method",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:method": {
+            "kind": "method",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:retrieval": {
+            "kind": "retrieval",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "component",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "property",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "system",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "scale",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "method",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "component",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "property",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "system",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "scale",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "method",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": "component",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": "property",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": "system",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": "scale",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": "method",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "93791-2",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": "component",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": "property",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": "system",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": "scale",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": "method",
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": null,
+            "index": null
+          },
+          "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "74774-1",
+            "axis": null,
+            "index": null
+          }
+        },
+        "unresolved": {},
+        "retrieval_query": "glucose serum plasma mass volume",
+        "retrieval_strategy": "FTS5_LEXICAL",
+        "retrieval_limited": true,
+        "supplied_pool_count": 50,
+        "omitted_from_context_count": 46,
+        "limitations": [
+          "Scores are experimental weighted points, not probabilities or clinical confidence.",
+          "A shortlist is for qualified human review; no code is recommended or assigned.",
+          "The current pool is bounded: scoring cannot recover a term retrieval omitted.",
+          "Retrieval was capped; additional matching terms may have been omitted."
+        ],
+        "scoring_version": "experimental-v1",
+        "rules_version": "conservative-v1",
+        "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW"
+      },
+      "review": {
+        "context_id": "cc099145eb5850f3c05dc9e58579ce9df0d29175ec3d496215c58d99d4a6613b",
+        "mapping_type": "result",
+        "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW",
+        "candidate_reviews": [
+          {
+            "candidate_code": "2345-7",
+            "claims": [
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "component",
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:component"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "property",
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:property"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "time_aspect",
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:time_aspect"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "system",
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:system"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "scale",
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:scale"
+                ]
+              },
+              {
+                "kind": "AXIS_UNKNOWN",
+                "axis": "method",
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:method"
+                ]
+              },
+              {
+                "kind": "POINTS",
+                "axis": null,
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:points"
+                ]
+              },
+              {
+                "kind": "COVERAGE",
+                "axis": null,
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:2345-7:coverage"
+                ]
+              },
+              {
+                "kind": "METHOD_OPTIONAL",
+                "axis": null,
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:method"
+                ]
+              }
+            ]
+          }
+        ],
+        "excluded_discussions": [
+          {
+            "candidate_code": "6777-7",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:6777-7:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "93791-2",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:93791-2:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "74774-1",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:cc099145eb5850f3c05dc9e58579ce9d:74774-1:excluded"
+                ]
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "questions": [],
+        "limitation_refs": [
+          "result:cc099145eb5850f3c05dc9e58579ce9d:retrieval"
+        ],
+        "requires_human_review": true
+      },
+      "provider": "Mock Candidate Review (simulated claim selection)",
+      "mode": "mock",
+      "validation": "PASS"
+    },
+    {
+      "case": "missing_property",
+      "query": "glucose serum plasma",
+      "context_bytes": 22445,
+      "context": {
+        "context_id": "79871ec57a6783054f75f03503e03fb3df69dd870868f413dafa1c3fceadd905",
+        "mapping_type": "result",
+        "loinc_version": "2.83",
+        "profile": {
+          "mapping_type": "result",
+          "component": {
+            "value": "Glucose",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Glucose"
+          },
+          "property": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "time_aspect": {
+            "value": "Pt",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Pt"
+          },
+          "system": {
+            "value": "Ser/Plas",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+          },
+          "scale": {
+            "value": "Qn",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Qn"
+          },
+          "method": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "method_distinguishing": "no",
+          "method_context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method.",
+          "complex_panel": false
+        },
+        "profile_origin": "synthetic_test",
+        "eligible": [],
+        "excluded": [
+          {
+            "candidate": {
+              "loinc_num": "14749-6",
+              "long_common_name": "Glucose [Moles/volume] in Serum or Plasma",
+              "display_name": "Glucose [Moles/Vol]",
+              "component": "Glucose",
+              "property": "SCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPl-sCnc",
+              "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration",
+              "example_units": "mmol/L",
+              "version_first_released": "1.0k",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 1,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "SCnc",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "property: core meaning requires explicit clarification or expert review (UNKNOWN, unknown)."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "2345-7",
+              "long_common_name": "Glucose [Mass/volume] in Serum or Plasma",
+              "display_name": "Glucose [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPl-mCnc",
+              "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+              "example_units": "mg/dL",
+              "version_first_released": "1.0",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 2,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "MCnc",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "property: core meaning requires explicit clarification or expert review (UNKNOWN, unknown)."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "6777-7",
+              "long_common_name": "Deprecated Glucose [Mass/volume] in Serum or Plasma",
+              "display_name": "Glucose [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "DEPRECATED",
+              "order_obs": "",
+              "class_name": "CHEM",
+              "short_name": "Deprecated Glucose SerPl-mCnc",
+              "related_names": "Chemistry; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR",
+              "example_units": "",
+              "version_first_released": "1.0h(2)",
+              "version_last_changed": "2.36",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 42,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "MCnc",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "Status DEPRECATED: expert review only, excluded from active shortlist.",
+              "property: core meaning requires explicit clarification or expert review (UNKNOWN, unknown)."
+            ]
+          }
+        ],
+        "references": {
+          "result:79871ec57a6783054f75f03503e03fb3:profile:component": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:profile:property": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:profile:time_aspect": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:profile:system": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:profile:scale": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:profile:method": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "method",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:method": {
+            "kind": "method",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:retrieval": {
+            "kind": "retrieval",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "component",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "property",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "system",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "scale",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "method",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:14749-6:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "component",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "property",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "system",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "scale",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": "method",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:2345-7:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "component",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "property",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "system",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "scale",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": "method",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:6777-7:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:property": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:component": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:time_aspect": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:system": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:scale": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          }
+        },
+        "unresolved": {
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:property": "Clarify/confirm property: current provenance is unknown; it is not established explicit core evidence.",
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:component": "Seek expert review of unresolved component relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:time_aspect": "Seek expert review of unresolved time_aspect relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:system": "Seek expert review of unresolved system relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:scale": "Seek expert review of unresolved scale relationships in this pool; do not assume missing evidence is a mismatch."
+        },
+        "retrieval_query": "glucose serum plasma",
+        "retrieval_strategy": "FTS5_LEXICAL",
+        "retrieval_limited": true,
+        "supplied_pool_count": 50,
+        "omitted_from_context_count": 47,
+        "limitations": [
+          "Scores are experimental weighted points, not probabilities or clinical confidence.",
+          "A shortlist is for qualified human review; no code is recommended or assigned.",
+          "The current pool is bounded: scoring cannot recover a term retrieval omitted.",
+          "Retrieval was capped; additional matching terms may have been omitted.",
+          "No defensible match was found within the current pool and evidence; clarify or seek expert review.",
+          "Panel membership cannot be validated with the currently imported files."
+        ],
+        "scoring_version": "experimental-v1",
+        "rules_version": "conservative-v1",
+        "outcome": "INFORMATION_REQUIRED"
+      },
+      "review": {
+        "context_id": "79871ec57a6783054f75f03503e03fb3df69dd870868f413dafa1c3fceadd905",
+        "mapping_type": "result",
+        "outcome": "INFORMATION_REQUIRED",
+        "candidate_reviews": [],
+        "excluded_discussions": [
+          {
+            "candidate_code": "14749-6",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:79871ec57a6783054f75f03503e03fb3:14749-6:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "2345-7",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:79871ec57a6783054f75f03503e03fb3:2345-7:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "6777-7",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:79871ec57a6783054f75f03503e03fb3:6777-7:excluded"
+                ]
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "questions": [
+          {
+            "evidence_refs": [
+              "result:79871ec57a6783054f75f03503e03fb3:unresolved:property"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:component"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:time_aspect"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:system"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:79871ec57a6783054f75f03503e03fb3:unresolved:relationship:scale"
+            ]
+          }
+        ],
+        "limitation_refs": [
+          "result:79871ec57a6783054f75f03503e03fb3:retrieval"
+        ],
+        "requires_human_review": true
+      },
+      "provider": "Deterministic empty-shortlist summary",
+      "mode": "deterministic",
+      "validation": "PASS"
+    },
+    {
+      "case": "property_conflict",
+      "query": "14749-6",
+      "context_bytes": 9439,
+      "context": {
+        "context_id": "0f6d8000187c5e8f84013a74c99ef87d269f6db3a456ac962a74027faa4ee395",
+        "mapping_type": "result",
+        "loinc_version": "2.83",
+        "profile": {
+          "mapping_type": "result",
+          "component": {
+            "value": "Glucose",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Glucose"
+          },
+          "property": {
+            "value": "MCnc",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: MCnc"
+          },
+          "time_aspect": {
+            "value": "Pt",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Pt"
+          },
+          "system": {
+            "value": "Ser/Plas",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+          },
+          "scale": {
+            "value": "Qn",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Qn"
+          },
+          "method": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "method_distinguishing": "no",
+          "method_context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method.",
+          "complex_panel": false
+        },
+        "profile_origin": "synthetic_test",
+        "eligible": [],
+        "excluded": [
+          {
+            "candidate": {
+              "loinc_num": "14749-6",
+              "long_common_name": "Glucose [Moles/volume] in Serum or Plasma",
+              "display_name": "Glucose [Moles/Vol]",
+              "component": "Glucose",
+              "property": "SCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPl-sCnc",
+              "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration",
+              "example_units": "mmol/L",
+              "version_first_released": "1.0k",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 1,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "SCnc",
+                "state": "CONFLICT",
+                "explanation": "Mass concentration and substance concentration are distinct properties; units were not used to infer either.",
+                "rule_id": "PROP.MCNC_SCNC",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 14749-6, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [
+              {
+                "axis": "property",
+                "rule_id": "PROP.MCNC_SCNC",
+                "reason": "Mass concentration and substance concentration are distinct properties; units were not used to infer either."
+              }
+            ],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "property: Mass concentration and substance concentration are distinct properties; units were not used to infer either.",
+              "property: core meaning requires explicit clarification or expert review (CONFLICT, explicit)."
+            ]
+          }
+        ],
+        "references": {
+          "result:0f6d8000187c5e8f84013a74c99ef87d:profile:component": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:profile:property": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:profile:time_aspect": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:profile:system": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:profile:scale": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:profile:method": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "method",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:method": {
+            "kind": "method",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:retrieval": {
+            "kind": "retrieval",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "component",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "property",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "system",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "scale",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "method",
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": null,
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": null,
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": null,
+            "index": null
+          },
+          "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:hard:0": {
+            "kind": "hard_conflict",
+            "mapping_type": "result",
+            "candidate_code": "14749-6",
+            "axis": "property",
+            "index": 0
+          }
+        },
+        "unresolved": {},
+        "retrieval_query": "14749-6",
+        "retrieval_strategy": "EXACT_CODE",
+        "retrieval_limited": false,
+        "supplied_pool_count": 1,
+        "omitted_from_context_count": 0,
+        "limitations": [
+          "Scores are experimental weighted points, not probabilities or clinical confidence.",
+          "A shortlist is for qualified human review; no code is recommended or assigned.",
+          "The current pool is bounded: scoring cannot recover a term retrieval omitted.",
+          "No defensible match was found within the current pool and evidence; clarify or seek expert review."
+        ],
+        "scoring_version": "experimental-v1",
+        "rules_version": "conservative-v1",
+        "outcome": "NO_ELIGIBLE_IN_POOL"
+      },
+      "review": {
+        "context_id": "0f6d8000187c5e8f84013a74c99ef87d269f6db3a456ac962a74027faa4ee395",
+        "mapping_type": "result",
+        "outcome": "NO_ELIGIBLE_IN_POOL",
+        "candidate_reviews": [],
+        "excluded_discussions": [
+          {
+            "candidate_code": "14749-6",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:excluded"
+                ]
+              },
+              {
+                "kind": "HARD_CONFLICT",
+                "axis": "property",
+                "evidence_refs": [
+                  "result:0f6d8000187c5e8f84013a74c99ef87d:14749-6:hard:0"
+                ]
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "questions": [],
+        "limitation_refs": [
+          "result:0f6d8000187c5e8f84013a74c99ef87d:retrieval"
+        ],
+        "requires_human_review": true
+      },
+      "provider": "Deterministic empty-shortlist summary",
+      "mode": "deterministic",
+      "validation": "PASS"
+    },
+    {
+      "case": "empty_pool",
+      "query": "zzznosuchsyntheticterm",
+      "context_bytes": 3048,
+      "context": {
+        "context_id": "2f85567530c87c4c593d522fa3cda3f7a29cdfb0ebdc203ae161e65430469ee0",
+        "mapping_type": "result",
+        "loinc_version": "2.83",
+        "profile": {
+          "mapping_type": "result",
+          "component": {
+            "value": "Glucose",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Glucose"
+          },
+          "property": {
+            "value": "MCnc",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: MCnc"
+          },
+          "time_aspect": {
+            "value": "Pt",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Pt"
+          },
+          "system": {
+            "value": "Ser/Plas",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+          },
+          "scale": {
+            "value": "Qn",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Qn"
+          },
+          "method": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "method_distinguishing": "no",
+          "method_context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method.",
+          "complex_panel": false
+        },
+        "profile_origin": "synthetic_test",
+        "eligible": [],
+        "excluded": [],
+        "references": {
+          "result:2f85567530c87c4c593d522fa3cda3f7:profile:component": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:profile:property": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:profile:time_aspect": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:profile:system": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:profile:scale": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:profile:method": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "method",
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:method": {
+            "kind": "method",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:2f85567530c87c4c593d522fa3cda3f7:retrieval": {
+            "kind": "retrieval",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          }
+        },
+        "unresolved": {},
+        "retrieval_query": "zzznosuchsyntheticterm",
+        "retrieval_strategy": "FTS5_LEXICAL",
+        "retrieval_limited": false,
+        "supplied_pool_count": 0,
+        "omitted_from_context_count": 0,
+        "limitations": [
+          "Scores are experimental weighted points, not probabilities or clinical confidence.",
+          "A shortlist is for qualified human review; no code is recommended or assigned.",
+          "The current pool is bounded: scoring cannot recover a term retrieval omitted.",
+          "No candidates were found by the current search; no terminology absence is inferred."
+        ],
+        "scoring_version": "experimental-v1",
+        "rules_version": "conservative-v1",
+        "outcome": "NO_ELIGIBLE_IN_POOL"
+      },
+      "review": {
+        "context_id": "2f85567530c87c4c593d522fa3cda3f7a29cdfb0ebdc203ae161e65430469ee0",
+        "mapping_type": "result",
+        "outcome": "NO_ELIGIBLE_IN_POOL",
+        "candidate_reviews": [],
+        "excluded_discussions": [],
+        "comparisons": [],
+        "questions": [],
+        "limitation_refs": [
+          "result:2f85567530c87c4c593d522fa3cda3f7:retrieval"
+        ],
+        "requires_human_review": true
+      },
+      "provider": "Deterministic empty-shortlist summary",
+      "mode": "deterministic",
+      "validation": "PASS"
+    },
+    {
+      "case": "order_positive",
+      "query": "glucose serum plasma mass volume",
+      "context_bytes": 26474,
+      "context": {
+        "context_id": "daeca0d6228249ff5e9877538f28189e7fa32b85ad16e0f69fc5497fe4d809f4",
+        "mapping_type": "order",
+        "loinc_version": "2.83",
+        "profile": {
+          "mapping_type": "order",
+          "component": {
+            "value": "Glucose",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Glucose"
+          },
+          "property": {
+            "value": "MCnc",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: MCnc"
+          },
+          "time_aspect": {
+            "value": "Pt",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Pt"
+          },
+          "system": {
+            "value": "Ser/Plas",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+          },
+          "scale": {
+            "value": "Qn",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Qn"
+          },
+          "method": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "method_distinguishing": "no",
+          "method_context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method.",
+          "complex_panel": false
+        },
+        "profile_origin": "synthetic_test",
+        "eligible": [
+          {
+            "candidate": {
+              "loinc_num": "2345-7",
+              "long_common_name": "Glucose [Mass/volume] in Serum or Plasma",
+              "display_name": "Glucose [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPl-mCnc",
+              "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+              "example_units": "mg/dL",
+              "version_first_released": "1.0",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 1,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2345-7, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 92.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": true,
+            "review_reasons": []
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "loinc_num": "6777-7",
+              "long_common_name": "Deprecated Glucose [Mass/volume] in Serum or Plasma",
+              "display_name": "Glucose [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "DEPRECATED",
+              "order_obs": "",
+              "class_name": "CHEM",
+              "short_name": "Deprecated Glucose SerPl-mCnc",
+              "related_names": "Chemistry; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR",
+              "example_units": "",
+              "version_first_released": "1.0h(2)",
+              "version_last_changed": "2.36",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 41,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 6777-7, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 92.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "Status DEPRECATED: expert review only, excluded from active shortlist."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "93791-2",
+              "long_common_name": "Glucose [Mass/volume] mean in Serum or Plasma",
+              "display_name": "Glucose (Stdy mean) [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Stdy^mean",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose Mean SerPl-mCnc",
+              "related_names": "Average; Avg; Chemistry; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; QNT; Quan; Quant; Quantitative; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Studies; Study; Sutdies",
+              "example_units": "mg/dl",
+              "version_first_released": "2.67",
+              "version_last_changed": "2.67",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 2,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Stdy^mean",
+                "state": "UNKNOWN",
+                "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+                "rule_id": "REL.UNESTABLISHED",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 93791-2, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 82.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "time_aspect: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "74774-1",
+              "long_common_name": "Glucose [Mass/volume] in Serum, Plasma or Blood",
+              "display_name": "Glucose (S/P/Bld) [Mass/Vol]",
+              "component": "Glucose",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas/Bld",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Glucose SerPlBld-mCnc",
+              "related_names": "Blood; Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; LimitedUseLabOrders; Mass Concentration; Pl; PlasBld; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; SerPlBld; Serum; Serum or plasma; Serum, plasma or whole blood; SR; WB; Whole blood",
+              "example_units": "mg/dl",
+              "version_first_released": "2.48",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 3,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Glucose",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Glucose"
+                },
+                "candidate_value": "Glucose",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas/Bld",
+                "state": "UNKNOWN",
+                "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+                "rule_id": "REL.UNESTABLISHED",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 74774-1, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "system: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+            ]
+          }
+        ],
+        "references": {
+          "order:daeca0d6228249ff5e9877538f28189e:profile:component": {
+            "kind": "profile",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:profile:property": {
+            "kind": "profile",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:profile:time_aspect": {
+            "kind": "profile",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:profile:system": {
+            "kind": "profile",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:profile:scale": {
+            "kind": "profile",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:profile:method": {
+            "kind": "profile",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": "method",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:method": {
+            "kind": "method",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:retrieval": {
+            "kind": "retrieval",
+            "mapping_type": "order",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:component": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": "component",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:property": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": "property",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:system": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": "system",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:scale": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": "scale",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:method": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": "method",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:points": {
+            "kind": "points",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:2345-7:coverage": {
+            "kind": "coverage",
+            "mapping_type": "order",
+            "candidate_code": "2345-7",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:component": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": "component",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:property": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": "property",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:system": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": "system",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:scale": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": "scale",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:method": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": "method",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:points": {
+            "kind": "points",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:coverage": {
+            "kind": "coverage",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:6777-7:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "order",
+            "candidate_code": "6777-7",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:component": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": "component",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:property": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": "property",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:system": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": "system",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:scale": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": "scale",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:method": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": "method",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:points": {
+            "kind": "points",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:coverage": {
+            "kind": "coverage",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:93791-2:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "order",
+            "candidate_code": "93791-2",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:component": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": "component",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:property": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": "property",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:system": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": "system",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:scale": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": "scale",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:method": {
+            "kind": "axis",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": "method",
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:points": {
+            "kind": "points",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:coverage": {
+            "kind": "coverage",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": null,
+            "index": null
+          },
+          "order:daeca0d6228249ff5e9877538f28189e:74774-1:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "order",
+            "candidate_code": "74774-1",
+            "axis": null,
+            "index": null
+          }
+        },
+        "unresolved": {},
+        "retrieval_query": "glucose serum plasma mass volume",
+        "retrieval_strategy": "FTS5_LEXICAL",
+        "retrieval_limited": true,
+        "supplied_pool_count": 50,
+        "omitted_from_context_count": 46,
+        "limitations": [
+          "Scores are experimental weighted points, not probabilities or clinical confidence.",
+          "A shortlist is for qualified human review; no code is recommended or assigned.",
+          "The current pool is bounded: scoring cannot recover a term retrieval omitted.",
+          "Retrieval was capped; additional matching terms may have been omitted."
+        ],
+        "scoring_version": "experimental-v1",
+        "rules_version": "conservative-v1",
+        "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW"
+      },
+      "review": {
+        "context_id": "daeca0d6228249ff5e9877538f28189e7fa32b85ad16e0f69fc5497fe4d809f4",
+        "mapping_type": "order",
+        "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW",
+        "candidate_reviews": [
+          {
+            "candidate_code": "2345-7",
+            "claims": [
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "component",
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:component"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "property",
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:property"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "time_aspect",
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:time_aspect"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "system",
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:system"
+                ]
+              },
+              {
+                "kind": "AXIS_MATCH",
+                "axis": "scale",
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:scale"
+                ]
+              },
+              {
+                "kind": "AXIS_UNKNOWN",
+                "axis": "method",
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:method"
+                ]
+              },
+              {
+                "kind": "POINTS",
+                "axis": null,
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:points"
+                ]
+              },
+              {
+                "kind": "COVERAGE",
+                "axis": null,
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:2345-7:coverage"
+                ]
+              },
+              {
+                "kind": "METHOD_OPTIONAL",
+                "axis": null,
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:method"
+                ]
+              }
+            ]
+          }
+        ],
+        "excluded_discussions": [
+          {
+            "candidate_code": "6777-7",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:6777-7:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "93791-2",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:93791-2:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "74774-1",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "order:daeca0d6228249ff5e9877538f28189e:74774-1:excluded"
+                ]
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "questions": [],
+        "limitation_refs": [
+          "order:daeca0d6228249ff5e9877538f28189e:retrieval"
+        ],
+        "requires_human_review": true
+      },
+      "provider": "Mock Candidate Review (simulated claim selection)",
+      "mode": "mock",
+      "validation": "PASS"
+    },
+    {
+      "case": "potassium_status",
+      "query": "Potassium serum or plasma",
+      "context_bytes": 23196,
+      "context": {
+        "context_id": "37ec75219f9dfd21c0f601ea2eea12b306a9e76162fba809d2b102cee11b4fff",
+        "mapping_type": "result",
+        "loinc_version": "2.83",
+        "profile": {
+          "mapping_type": "result",
+          "component": {
+            "value": "Potassium",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Potassium"
+          },
+          "property": {
+            "value": "MCnc",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: MCnc"
+          },
+          "time_aspect": {
+            "value": "Pt",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Pt"
+          },
+          "system": {
+            "value": "Ser/Plas",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+          },
+          "scale": {
+            "value": "Qn",
+            "provenance": "explicit",
+            "source": "Synthetic development case",
+            "supporting_text": "Hypothetical protocol specifies: Qn"
+          },
+          "method": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "method_distinguishing": "no",
+          "method_context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method.",
+          "complex_panel": false
+        },
+        "profile_origin": "synthetic_test",
+        "eligible": [],
+        "excluded": [
+          {
+            "candidate": {
+              "loinc_num": "22760-3",
+              "long_common_name": "Potassium [Mass/volume] in Serum or Plasma",
+              "display_name": "Potassium [Mass/Vol]",
+              "component": "Potassium",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "DISCOURAGED",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Potassium SerPl-mCnc",
+              "related_names": "Chemistry; k; K+; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; Potass; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR",
+              "example_units": "",
+              "version_first_released": "1.0n",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 16,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Potassium",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Potassium"
+                },
+                "candidate_value": "Potassium",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 22760-3, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MCnc",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 22760-3, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 22760-3, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 22760-3, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 22760-3, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 22760-3, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 92.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "Status DISCOURAGED: expert review only, excluded from active shortlist."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "2823-3",
+              "long_common_name": "Potassium [Moles/volume] in Serum or Plasma",
+              "display_name": "Potassium [Moles/Vol]",
+              "component": "Potassium",
+              "property": "SCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "ACTIVE",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Potassium SerPl-sCnc",
+              "related_names": "Chemistry; k; K+; Level; Pl; Plasma; Plsm; Point in time; Potass; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration; UniversalLabOrders",
+              "example_units": "mmol/L",
+              "version_first_released": "1.0",
+              "version_last_changed": "2.73",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 1,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Potassium",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Potassium"
+                },
+                "candidate_value": "Potassium",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2823-3, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "SCnc",
+                "state": "CONFLICT",
+                "explanation": "Mass concentration and substance concentration are distinct properties; units were not used to infer either.",
+                "rule_id": "PROP.MCNC_SCNC",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2823-3, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2823-3, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2823-3, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2823-3, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 2823-3, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 5,
+            "explicit_axes": 5,
+            "inferred_axes": 0,
+            "hard_conflicts": [
+              {
+                "axis": "property",
+                "rule_id": "PROP.MCNC_SCNC",
+                "reason": "Mass concentration and substance concentration are distinct properties; units were not used to infer either."
+              }
+            ],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "property: Mass concentration and substance concentration are distinct properties; units were not used to infer either.",
+              "property: core meaning requires explicit clarification or expert review (CONFLICT, explicit)."
+            ]
+          },
+          {
+            "candidate": {
+              "loinc_num": "42569-4",
+              "long_common_name": "Potassium [Mass or Moles/volume] in Serum or Plasma",
+              "display_name": "Potassium [Mass or moles/Vol]",
+              "component": "Potassium",
+              "property": "MSCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": "",
+              "status": "DISCOURAGED",
+              "order_obs": "Both",
+              "class_name": "CHEM",
+              "short_name": "Potassium SerPl-msCnc",
+              "related_names": "Chemistry; k; K+; Level; Pl; Plasma; Plsm; Point in time; Potass; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR",
+              "example_units": "",
+              "version_first_released": "2.16",
+              "version_last_changed": "2.42",
+              "external_copyright_notice": "",
+              "loinc_version": "2.83",
+              "lexical_score": null,
+              "semantic_score": null,
+              "axis_results": [],
+              "rejection_reasons": []
+            },
+            "retrieval_rank": 15,
+            "lexical_score": null,
+            "comparisons": [
+              {
+                "axis": "component",
+                "local": {
+                  "value": "Potassium",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Potassium"
+                },
+                "candidate_value": "Potassium",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 42569-4, axis component",
+                "context_evidence": ""
+              },
+              {
+                "axis": "property",
+                "local": {
+                  "value": "MCnc",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: MCnc"
+                },
+                "candidate_value": "MSCnc",
+                "state": "UNKNOWN",
+                "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+                "rule_id": "REL.UNESTABLISHED",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 42569-4, axis property",
+                "context_evidence": ""
+              },
+              {
+                "axis": "time_aspect",
+                "local": {
+                  "value": "Pt",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Pt"
+                },
+                "candidate_value": "Pt",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 42569-4, axis time_aspect",
+                "context_evidence": ""
+              },
+              {
+                "axis": "system",
+                "local": {
+                  "value": "Ser/Plas",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Ser/Plas"
+                },
+                "candidate_value": "Ser/Plas",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 42569-4, axis system",
+                "context_evidence": ""
+              },
+              {
+                "axis": "scale",
+                "local": {
+                  "value": "Qn",
+                  "provenance": "explicit",
+                  "source": "Synthetic development case",
+                  "supporting_text": "Hypothetical protocol specifies: Qn"
+                },
+                "candidate_value": "Qn",
+                "state": "MATCH",
+                "explanation": "Complete axis values are identical; all modifiers are retained.",
+                "rule_id": "AXIS.EXACT_FULL",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/structure"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 42569-4, axis scale",
+                "context_evidence": ""
+              },
+              {
+                "axis": "method",
+                "local": {
+                  "value": null,
+                  "provenance": "unknown",
+                  "source": "",
+                  "supporting_text": ""
+                },
+                "candidate_value": "",
+                "state": "UNKNOWN",
+                "explanation": "Local axis is not established; no default value is assumed.",
+                "rule_id": "EV.LOCAL_MISSING",
+                "rule_sources": [
+                  "https://loinc.org/kb/faq/mapping"
+                ],
+                "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+                "candidate_source": "Official local LOINC 2.83, 42569-4, axis method",
+                "context_evidence": "Synthetic case explicitly assumes no clinically distinguishing method."
+              }
+            ],
+            "weighted_score": 72.0,
+            "score_max": 100.0,
+            "compared_axes": 4,
+            "explicit_axes": 4,
+            "inferred_axes": 0,
+            "hard_conflicts": [],
+            "eligible_for_shortlist": false,
+            "review_reasons": [
+              "Status DISCOURAGED: expert review only, excluded from active shortlist.",
+              "property: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+            ]
+          }
+        ],
+        "references": {
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:profile:component": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:profile:property": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:profile:time_aspect": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:profile:system": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:profile:scale": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:profile:method": {
+            "kind": "profile",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "method",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:method": {
+            "kind": "method",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:retrieval": {
+            "kind": "retrieval",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": "component",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": "property",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": "system",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": "scale",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": "method",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "22760-3",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "component",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "property",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "system",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "scale",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "method",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:hard:0": {
+            "kind": "hard_conflict",
+            "mapping_type": "result",
+            "candidate_code": "2823-3",
+            "axis": "property",
+            "index": 0
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:component": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": "component",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:property": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": "property",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:time_aspect": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:system": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": "system",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:scale": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": "scale",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:method": {
+            "kind": "axis",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": "method",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:points": {
+            "kind": "points",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:coverage": {
+            "kind": "coverage",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:excluded": {
+            "kind": "exclusion",
+            "mapping_type": "result",
+            "candidate_code": "42569-4",
+            "axis": null,
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:component": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "component",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:property": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "property",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:time_aspect": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "time_aspect",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:system": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "system",
+            "index": null
+          },
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:scale": {
+            "kind": "unresolved",
+            "mapping_type": "result",
+            "candidate_code": null,
+            "axis": "scale",
+            "index": null
+          }
+        },
+        "unresolved": {
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:component": "Seek expert review of unresolved component relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:property": "Seek expert review of unresolved property relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:time_aspect": "Seek expert review of unresolved time_aspect relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:system": "Seek expert review of unresolved system relationships in this pool; do not assume missing evidence is a mismatch.",
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:scale": "Seek expert review of unresolved scale relationships in this pool; do not assume missing evidence is a mismatch."
+        },
+        "retrieval_query": "Potassium serum or plasma",
+        "retrieval_strategy": "FTS5_LEXICAL",
+        "retrieval_limited": false,
+        "supplied_pool_count": 16,
+        "omitted_from_context_count": 13,
+        "limitations": [
+          "Scores are experimental weighted points, not probabilities or clinical confidence.",
+          "A shortlist is for qualified human review; no code is recommended or assigned.",
+          "The current pool is bounded: scoring cannot recover a term retrieval omitted.",
+          "No defensible match was found within the current pool and evidence; clarify or seek expert review.",
+          "Panel membership cannot be validated with the currently imported files."
+        ],
+        "scoring_version": "experimental-v1",
+        "rules_version": "conservative-v1",
+        "outcome": "INFORMATION_REQUIRED"
+      },
+      "review": {
+        "context_id": "37ec75219f9dfd21c0f601ea2eea12b306a9e76162fba809d2b102cee11b4fff",
+        "mapping_type": "result",
+        "outcome": "INFORMATION_REQUIRED",
+        "candidate_reviews": [],
+        "excluded_discussions": [
+          {
+            "candidate_code": "22760-3",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:37ec75219f9dfd21c0f601ea2eea12b3:22760-3:excluded"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "2823-3",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:excluded"
+                ]
+              },
+              {
+                "kind": "HARD_CONFLICT",
+                "axis": "property",
+                "evidence_refs": [
+                  "result:37ec75219f9dfd21c0f601ea2eea12b3:2823-3:hard:0"
+                ]
+              }
+            ]
+          },
+          {
+            "candidate_code": "42569-4",
+            "claims": [
+              {
+                "kind": "EXCLUDED",
+                "axis": null,
+                "evidence_refs": [
+                  "result:37ec75219f9dfd21c0f601ea2eea12b3:42569-4:excluded"
+                ]
+              }
+            ]
+          }
+        ],
+        "comparisons": [],
+        "questions": [
+          {
+            "evidence_refs": [
+              "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:component"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:property"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:time_aspect"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:system"
+            ]
+          },
+          {
+            "evidence_refs": [
+              "result:37ec75219f9dfd21c0f601ea2eea12b3:unresolved:relationship:scale"
+            ]
+          }
+        ],
+        "limitation_refs": [
+          "result:37ec75219f9dfd21c0f601ea2eea12b3:retrieval"
+        ],
+        "requires_human_review": true
+      },
+      "provider": "Deterministic empty-shortlist summary",
+      "mode": "deterministic",
+      "validation": "PASS"
+    }
+  ]
+}

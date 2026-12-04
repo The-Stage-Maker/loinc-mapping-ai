@@ -2,6 +2,8 @@
 
 Planning baseline: November 24, 2026, America/Denver. Submission deadline: December 18, 2026. Status: Phase 1B approved by owner; Phase 1C implementation and owner-reported manual browser verification completed November 27, 2026, with open Phase 2A safety/usability findings. Phase 2A-1 mock extraction foundation completed November 27, 2026; owner browser observations and automated verification completed December 2, 2026. Owner reports Phase 2A-1 committed/pushed. Phase 2A-2 OpenAI extraction implementation and offline verification completed December 3, 2026; Phase 2A-2 final development verification completed: nine scenarios exercised in ten attempts with documented semantic failures, original parsing cause UNKNOWN; gates disabled, ceiling exhausted; ready for owner milestone review.
 
+Current milestone (December 4): Phase 2A-2 committed/pushed per owner; Phase 2B-1 offline implementation and automated verification complete, awaiting owner review. Both live gates disabled; ten-attempt ledger preserved.
+
 ## Environment inspection
 
 | Item | Observed November 24 |
@@ -882,3 +884,19 @@ Property/question findings in a distinct approved refinement; do not tune to dem
 codes or contaminate final independent evaluation. Future live testing needs explicit
 new cumulative-limit/budget authorization retaining the existing ledger. No workbook
 generation or autonomous assignment in this handoff. Stop for owner review.
+
+
+## Phase 2B-1 — offline grounded candidate review (December 4, 2026)
+
+Owner reports Phase 2A-2 committed and pushed. Phase 2B-1 implementation and automated verification are complete, pending owner review; Phase 2B-2 has not started. The shared review UI packages the existing shortlist/comparisons into bounded, track-specific evidence context, validates strict structured claims and displays explicitly simulated Mock explanations. Empty shortlists use deterministic clarification without a provider request. Retrieval, scoring and extraction policy remain unchanged.
+
+See [design](candidate_review_design.md) and [validation](candidate_review_validation.md) for context/contract details, safeguards, specification reconciliation, actual results, potassium findings and the proposed separately authorized live phase.
+
+### Decision log and acceptance gate
+
+- Accepted strict claim selection plus controlled wording instead of unverifiable free prose. Reuse ScoringReport, existing ProviderReply and a task-specific provider protocol; do not force extraction providers to implement candidate review.
+- Bound eligible/excluded context to 5/3 records and 128,000 bytes; preserve official content, evidence provenance, Method applicability and omission disclosures. Empty shortlist outcomes are intermediate review states, never global absence/submission decisions.
+- Explicit per-track UI actions; stale-context invalidation and eight-context success/failure cache. Mock simulation is not measured AI performance.
+- Potassium 22760-3 was retrieved but DISCOURAGED; keep existing ACTIVE eligibility and hard-conflict policies. No baseline tuning.
+- Acceptance: 350 automated tests passed; six new local smoke examples accepted. Existing regression, source/database integrity and security checks are recorded in candidate_review_validation.md.
+- Next gate: owner review of Phase 2B-1. Phase 2B-2 needs explicit model, token, budget and cumulative-request authorization retaining the exhausted ledger. No additional live requests authorized here. Complete subsequent approved live verification, independent evaluation and capstone deliverables before December 18, 2026; do not compress safety gates to meet the deadline.

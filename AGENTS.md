@@ -2,7 +2,7 @@
 
 ## Scope and authority
 - Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
-- Follow the user's latest explicit scope. The latest request authorizes Phase 2A-2 OpenAI structured extraction implementation and offline verification only, using the existing `.venv`. Stop for human review before any live API call. No live LLM/other external API calls, new dependencies, workbook generation, commits or pushes. Preserve approved retrieval and scoring policy.
+- Follow the user's latest explicit scope. Phase 2B-1 authorizes offline grounded candidate review and verification only, using the existing `.venv`. Stop for owner review. No live calls/network, spending, dependencies, ledger/history changes, extraction prompt tuning, scoring-policy changes, official-source/database edits, commits or pushes. Both live gates remain disabled; ten live attempts are already consumed. No Phase 2B-2 or Phase 3 work.
 - Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the approved product title is AI-Assisted LOINC Mapping System, with subtitle Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation.
 - Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
 - Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
@@ -79,3 +79,8 @@
 - Reserve persistent local request/cost budget atomically before submission; retain unknown-usage reservations and deduplicate attempts across reruns/restarts. Never reset/delete/relocate a ledger to regain budget.
 - Reject over-limit inputs without truncation. Input-byte and price estimates are conservative approximations, not exact token counts or billing guarantees. Reasoning tokens are part of output, never charged twice.
 - Keep keys/raw descriptions/prompts/responses out of usage logs; keep runtime files ignored. Never ask for a key in chat. Live-model availability, cost, quality and server compatibility require separately approved live evidence.
+
+## Grounded review maintenance
+- Read docs/candidate_review_design.md and docs/candidate_review_validation.md. Keep extraction/review tasks and prompts separate.
+- Bind typed claims to the exact eligible/excluded sets and track-specific fact references. A valid reference does not prove arbitrary prose. Preserve deterministic scores, exclusions and unknown evidence.
+- Require explicit review actions, invalidate stale contexts, label Mock simulation and never silently fall back after failure. Empty shortlists use deterministic clarification without provider calls.
