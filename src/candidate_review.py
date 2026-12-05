@@ -7,6 +7,7 @@ from typing import Literal, Protocol
 
 from pydantic import BaseModel, ConfigDict, Field
 from src.extraction import fingerprint
+from src.grounding_diagnostics import ReviewError, GroundingError
 from src.llm.base import ProviderReply
 from src.models import Axis, Track
 from src.scoring_models import AXES, CORE_AXES, ComparisonProfile, ScoredCandidate, ScoringReport
@@ -14,10 +15,6 @@ from src.scoring_models import AXES, CORE_AXES, ComparisonProfile, ScoredCandida
 PROMPT_PATH=Path(__file__).resolve().parents[1]/'prompts/candidate_review_v1.txt'
 PROMPT_VERSION='candidate_review_v1'
 MAX_CONTEXT_BYTES=128_000
-
-
-class ReviewError(ValueError):
-    pass
 
 
 class Strict(BaseModel):
@@ -169,51 +166,75 @@ def _items(context):return {x.candidate.loinc_num:x for x in context.eligible+co
 
 
 def validate_review(context: ReviewContext, response: CandidateReviewResponse) -> None:
-    if (response.context_id,response.mapping_type,response.outcome)!=(context.context_id,context.mapping_type,context.outcome):raise ReviewError('Review context, track or outcome mismatch.')
+    """Fail closed at first violation, with bounded diagnostic metadata only."""
+    def fail(rule,loc,**metadata):raise GroundingError(rule,context,loc,**metadata)
+    if response.context_id!=context.context_id:fail('CONTEXT_ID',['context_id'],expected='current_context',observed='different_context')
+    if response.mapping_type!=context.mapping_type:fail('TRACK',['mapping_type'],expected=context.mapping_type,observed=response.mapping_type)
+    if response.outcome!=context.outcome:fail('OUTCOME',['outcome'],expected=context.outcome,observed=response.outcome)
     eligible={x.candidate.loinc_num for x in context.eligible};excluded={x.candidate.loinc_num for x in context.excluded};items=_items(context)
-    def source(key,kind,code=None,axis=None):
+    def source(key,kind,loc,code=None,axis=None,claim=None):
         ref=context.references.get(key)
-        if ref is None or (ref.mapping_type,ref.kind,ref.candidate_code,ref.axis)!=(context.mapping_type,kind,code,axis):raise ReviewError('Evidence reference does not support this claim identity.')
+        meta=dict(code=code,reference=key,claim=claim)
+        if ref is None:fail('REFERENCE_UNKNOWN',loc,expected='present',observed='absent',**meta)
+        for rule,expected,observed in [('REFERENCE_TRACK',context.mapping_type,ref.mapping_type),
+            ('REFERENCE_KIND',kind,ref.kind),('REFERENCE_CANDIDATE',code,ref.candidate_code),('REFERENCE_AXIS',axis,ref.axis)]:
+            if expected!=observed:
+                # Candidate identities are separately bounded, never unrestricted controlled values.
+                if rule=='REFERENCE_CANDIDATE':expected='supported';observed='unsupported'
+                fail(rule,loc,expected=expected,observed=observed,**meta)
         return ref
-    def discussions(values,allowed,is_excluded):
+    def discussions(values,allowed,is_excluded,field):
         codes=[x.candidate_code for x in values]
-        if len(codes)!=len(set(codes)) or set(codes)-allowed:raise ReviewError('Candidate outside supplied allowlist or duplicate review.')
-        if not is_excluded and set(codes)!=eligible:raise ReviewError('Eligible review coverage mismatch.')
-        for discussion in values:
+        seen_codes=set()
+        for i,discussion in enumerate(values):
+            code=discussion.candidate_code;loc=[field,i,'candidate_code']
+            if code in seen_codes:fail('CANDIDATE_DUPLICATE',loc,code=code,expected='unique',observed='duplicate')
+            seen_codes.add(code)
+            if code not in allowed:fail('CANDIDATE_ALLOWLIST',loc,code=code,expected='excluded' if is_excluded else 'eligible',observed='excluded' if code in excluded else 'unapproved')
+        if not is_excluded and set(codes)!=eligible:fail('ELIGIBLE_COVERAGE',[field],expected='complete',observed='incomplete')
+        for i,discussion in enumerate(values):
             item=items[discussion.candidate_code];code=item.candidate.loinc_num
             seen=set()
-            for claim in discussion.claims:
+            for j,claim in enumerate(discussion.claims):
+                loc=[field,i,'claims',j];meta=dict(code=code,claim=claim.kind)
                 token=claim.model_dump_json()
-                if token in seen:raise ReviewError('Duplicate claim.')
-                seen.add(token);key=claim.evidence_refs[0]
+                if token in seen:fail('CLAIM_DUPLICATE',loc,expected='unique',observed='duplicate',**meta)
+                seen.add(token);key=claim.evidence_refs[0];ref_loc=loc+['evidence_refs',0]
                 if claim.kind.startswith('AXIS_'):
-                    source(key,'axis',code,claim.axis)
-                    if is_excluded and claim.kind!='AXIS_CONFLICT':raise ReviewError('Excluded discussion must remain conflict/withholding context.')
-                    actual=next(c for c in item.comparisons if c.axis==claim.axis)
-                    if actual.state!=claim.kind.removeprefix('AXIS_'):raise ReviewError('Structured claim contradicts comparison.')
+                    source(key,'axis',ref_loc,code,claim.axis,claim.kind)
+                    if is_excluded and claim.kind!='AXIS_CONFLICT':fail('EXCLUDED_AXIS',loc,expected='AXIS_CONFLICT',observed=claim.kind,reference=key,**meta)
+                    actual=next((c for c in item.comparisons if c.axis==claim.axis),None)
+                    if actual is None:fail('CONTEXT_AXIS',loc+['axis'],reference=key,expected='present',observed='absent',**meta)
+                    if actual.state!=claim.kind.removeprefix('AXIS_'):fail('COMPARISON_STATE',loc+['kind'],expected=actual.state,observed=claim.kind.removeprefix('AXIS_'),reference=key,**meta)
                 elif claim.kind in {'POINTS','COVERAGE'}:
-                    if is_excluded:raise ReviewError('Excluded candidates cannot be promoted by a score claim.')
-                    source(key,claim.kind.casefold(),code)
-                    if claim.axis is not None:raise ReviewError('Unexpected axis.')
+                    if is_excluded:fail('EXCLUDED_SCORE',loc,expected='excluded',observed=claim.kind,reference=key,**meta)
+                    source(key,claim.kind.casefold(),ref_loc,code,claim=claim.kind)
+                    if claim.axis is not None:fail('UNEXPECTED_AXIS',loc+['axis'],observed=claim.axis,reference=key,**meta)
                 elif claim.kind=='METHOD_OPTIONAL':
-                    source(key,'method')
+                    source(key,'method',ref_loc,claim=claim.kind)
                     if (is_excluded or claim.axis is not None or context.profile.method_distinguishing!='no'
-                            or context.profile.method.value is not None or (item.candidate.method or '').strip()):raise ReviewError('Method exemption unsupported.')
+                            or context.profile.method.value is not None or (item.candidate.method or '').strip()):fail('METHOD_OPTIONAL',loc,expected='supported',observed='unsupported',reference=key,**meta)
                 elif claim.kind=='EXCLUDED':
-                    source(key,'exclusion',code)
-                    if not is_excluded or claim.axis is not None or item.eligible_for_shortlist:raise ReviewError('Exclusion claim unsupported.')
+                    source(key,'exclusion',ref_loc,code,claim=claim.kind)
+                    if not is_excluded or claim.axis is not None or item.eligible_for_shortlist:fail('EXCLUSION',loc,expected='excluded',observed='unsupported',reference=key,**meta)
                 elif claim.kind=='HARD_CONFLICT':
-                    ref=source(key,'hard_conflict',code,claim.axis)
-                    if not is_excluded or ref.index is None or item.hard_conflicts[ref.index].axis!=claim.axis:raise ReviewError('Hard conflict claim unsupported.')
-    discussions(response.candidate_reviews,eligible,False);discussions(response.excluded_discussions,excluded,True)
-    for difference in response.comparisons:
-        if difference.left_code not in eligible or difference.right_code not in eligible or difference.left_code==difference.right_code:raise ReviewError('Comparison outside eligible shortlist.')
-        for key,code in zip(difference.evidence_refs,[difference.left_code,difference.right_code]):source(key,'axis',code,difference.axis)
-        if getattr(items[difference.left_code].candidate,difference.axis)==getattr(items[difference.right_code].candidate,difference.axis):raise ReviewError('Claimed difference is absent.')
+                    ref=source(key,'hard_conflict',ref_loc,code,claim.axis,claim.kind)
+                    if (not is_excluded or ref.index is None or not 0<=ref.index<len(item.hard_conflicts)
+                            or item.hard_conflicts[ref.index].axis!=claim.axis):fail('HARD_CONFLICT',loc,expected='supported',observed='unsupported',reference=key,**meta)
+    discussions(response.candidate_reviews,eligible,False,'candidate_reviews')
+    discussions(response.excluded_discussions,excluded,True,'excluded_discussions')
+    for i,difference in enumerate(response.comparisons):
+        loc=['comparisons',i]
+        if difference.left_code not in eligible or difference.right_code not in eligible or difference.left_code==difference.right_code:fail('PAIR_ALLOWLIST',loc,expected='eligible',observed='unsupported')
+        for j,(key,code) in enumerate(zip(difference.evidence_refs,[difference.left_code,difference.right_code])):source(key,'axis',loc+['evidence_refs',j],code,difference.axis)
+        if getattr(items[difference.left_code].candidate,difference.axis)==getattr(items[difference.right_code].candidate,difference.axis):fail('PAIR_DIFFERENCE',loc+['axis'],expected='supported',observed='unsupported')
     questions=[q.evidence_refs[0] for q in response.questions]
-    if len(questions)!=len(set(questions)) or set(questions)!=set(context.unresolved):raise ReviewError('Clarification must cover only supplied unresolved information.')
-    for key in questions:source(key,'unresolved',axis=context.references[key].axis)
-    source(response.limitation_refs[0],'retrieval')
+    if len(questions)!=len(set(questions)):fail('QUESTION_SET',['questions'],expected='unique',observed='duplicate')
+    for i,key in enumerate(questions):
+        if key not in context.unresolved:fail('QUESTION_SET',['questions',i,'evidence_refs',0],reference=key,expected='unresolved',observed='unsupported')
+    if set(questions)!=set(context.unresolved):fail('QUESTION_SET',['questions'],expected='complete',observed='incomplete')
+    for i,key in enumerate(questions):source(key,'unresolved',['questions',i,'evidence_refs',0],axis=context.references[key].axis)
+    source(response.limitation_refs[0],'retrieval',['limitation_refs',0])
 
 
 def review_request(context: ReviewContext):
@@ -228,9 +249,10 @@ class ValidatedReview:
     provider_name: str
     mode: str
     prompt_version: str
+    metadata_json: str | None = None
 
 
-def run_review(snapshot: ContextSnapshot, provider: CandidateReviewProvider) -> ValidatedReview:
+def run_review(snapshot: ContextSnapshot, provider: CandidateReviewProvider, *, allow_live=False) -> ValidatedReview:
     context=snapshot.context
     try:
         if not context.eligible:
@@ -249,10 +271,14 @@ def run_review(snapshot: ContextSnapshot, provider: CandidateReviewProvider) -> 
             response=response.model_copy(update={'excluded_discussions':excluded})
             name='Deterministic empty-shortlist summary';mode='deterministic'
         else:
+            if getattr(provider,'mode',None)=='live' and not allow_live:raise ReviewError('Live review requires explicit task authorization.')
             reply=provider.review_candidates(snapshot.context)  # detached copy; provider cannot mutate validation source
-            if reply.mode!='mock' or reply.prompt_version!=PROMPT_VERSION:raise ReviewError('Only offline mock review is enabled in Phase 2B-1.')
+            if reply.mode not in ({'mock','live'} if allow_live else {'mock'}) or reply.prompt_version!=PROMPT_VERSION:raise ReviewError('Review mode or prompt version not authorized.')
             response=CandidateReviewResponse.model_validate_json(reply.content);name=reply.provider_name;mode=reply.mode
         validate_review(context,response)
+    except GroundingError:
+        raise
     except Exception:
         raise ReviewError('Candidate review failed grounding/shape validation or provider execution. No recommendation or fallback was produced.') from None
-    return ValidatedReview(context.context_id,response.model_dump_json(),name,mode,PROMPT_VERSION)
+    return ValidatedReview(context.context_id,response.model_dump_json(),name,mode,PROMPT_VERSION,
+                           reply.metadata_json if context.eligible else None)

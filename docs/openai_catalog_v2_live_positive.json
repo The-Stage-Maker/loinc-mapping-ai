@@ -1,0 +1,362 @@
+{
+  "case": "review_glucose_with_hard_conflict_catalog_v2",
+  "purpose": "One actual synthetic development request, NOT independent or clinical validation",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc.",
+  "preflight": {
+    "case": "review_glucose_with_hard_conflict_catalog_v2",
+    "contract": "claim_catalog_v2",
+    "prompt_version": "candidate_review_v2",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "conservative_input_bound": 14768,
+    "request_fingerprint": "3e5750e7422be08e6f0c92e5840386c436a54c873e1eadc56e6b4ee48e2f2019",
+    "historical_attempts": 12,
+    "pending": 0,
+    "duplicate": false,
+    "reservation_usd": 0.05175,
+    "remaining_estimated_budget_before": 0.16507375000000002,
+    "review_limits": [
+      45000,
+      4000
+    ],
+    "extraction_limits": [
+      8000,
+      4000
+    ],
+    "key_present": true
+  },
+  "status": "ACCEPTED",
+  "accepted_selections": {
+    "context_id": "2bfa5e7b26ead3b09c9ac237be4d35f4ed42326eca2b0a7100850cd424cd717b",
+    "mapping_type": "result",
+    "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW",
+    "candidate_reviews": [
+      {
+        "candidate_code": "2345-7",
+        "claim_ids": [
+          "re939005e-c002",
+          "re939005e-c001",
+          "re939005e-c004",
+          "re939005e-c003",
+          "re939005e-c005",
+          "re939005e-c006",
+          "re939005e-c009"
+        ]
+      }
+    ],
+    "excluded_discussions": [
+      {
+        "candidate_code": "14749-6",
+        "claim_ids": [
+          "re939005e-c011"
+        ]
+      }
+    ],
+    "comparison_ids": [],
+    "clarification_ids": [],
+    "requires_human_review": true
+  },
+  "api_metadata": {
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "usage": {
+      "input_tokens": 2978,
+      "output_tokens": 698,
+      "cached_tokens": 0,
+      "reasoning_tokens": 516
+    },
+    "latency_seconds": 5.464625959284604,
+    "request_key": "3e5750e7422be08e6f0c92e5840386c436a54c873e1eadc56e6b4ee48e2f2019",
+    "diagnostics": {
+      "http_status": 200,
+      "api_request_id": "req_2e8acaf0402e4b80a894e48d16aa6b5a",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "api_completion_status": "completed",
+      "incomplete_reason": null,
+      "refusal": false,
+      "usage": {
+        "input_tokens": 2978,
+        "output_tokens": 698,
+        "cached_tokens": 0,
+        "reasoning_tokens": 516
+      },
+      "stage": "complete",
+      "exception_category": null,
+      "validation_errors": []
+    }
+  },
+  "gates_disabled_after": true,
+  "ledger_attempt": {
+    "request_key": "3e5750e7422be08e6f0c92e5840386c436a54c873e1eadc56e6b4ee48e2f2019",
+    "attempted_at": "2026-12-05T06:55:51.323606+00:00",
+    "status": "success",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "prompt_version": "candidate_review_v2",
+    "estimated_input_tokens": 14768,
+    "reserved_usd": 0.05175,
+    "input_rate": 0.75,
+    "output_rate": 4.5,
+    "input_tokens": 2978,
+    "output_tokens": 698,
+    "reasoning_tokens": 516,
+    "cached_tokens": 0,
+    "estimated_cost_usd": 0.0053745,
+    "latency_seconds": 5.464625959284604,
+    "error_code": null
+  },
+  "cumulative_ledger": {
+    "attempts": 13,
+    "successful": 10,
+    "failed": 3,
+    "pending": 0,
+    "known_input_tokens": 24537,
+    "known_output_tokens": 10644,
+    "known_reasoning_tokens": 4097,
+    "known_cached_tokens": 0,
+    "unknown_usage_attempts": 1,
+    "estimated_or_reserved_usd": 0.09030075,
+    "remaining_estimated_budget": 0.15969925000000001
+  },
+  "resolved_selected_findings": [
+    {
+      "selection_id": "re939005e-c002",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "property",
+      "support": [
+        "comparisons",
+        "2345-7",
+        "property"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c001",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "component",
+      "support": [
+        "comparisons",
+        "2345-7",
+        "component"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c004",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "system",
+      "support": [
+        "comparisons",
+        "2345-7",
+        "system"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c003",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "time_aspect",
+      "support": [
+        "comparisons",
+        "2345-7",
+        "time_aspect"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c005",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "scale",
+      "support": [
+        "comparisons",
+        "2345-7",
+        "scale"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c006",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "AXIS_UNKNOWN",
+      "axis": "method",
+      "support": [
+        "comparisons",
+        "2345-7",
+        "method"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c009",
+      "role": "eligible",
+      "codes": [
+        "2345-7"
+      ],
+      "kind": "METHOD_OPTIONAL",
+      "axis": null,
+      "support": [
+        "profile",
+        "method_context_evidence"
+      ]
+    },
+    {
+      "selection_id": "re939005e-c011",
+      "role": "excluded",
+      "codes": [
+        "14749-6"
+      ],
+      "kind": "HARD_CONFLICT",
+      "axis": "property",
+      "support": [
+        "candidates",
+        "14749-6",
+        "hard_conflicts",
+        0
+      ]
+    }
+  ],
+  "validation": {
+    "api_dynamic_schema_acceptance": "PASS for this specific single-eligible-candidate shape",
+    "strict_shape": "PASS",
+    "pydantic": "PASS",
+    "catalog_scope": "PASS",
+    "v1_grounding_bridge": "PASS"
+  },
+  "deterministic_facts": {
+    "eligible": {
+      "code": "2345-7",
+      "official": {
+        "loinc_num": "2345-7",
+        "long_common_name": "Glucose [Mass/volume] in Serum or Plasma",
+        "display_name": "Glucose [Mass/Vol]",
+        "component": "Glucose",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "Ser/Plas",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "CHEM",
+        "short_name": "Glucose SerPl-mCnc",
+        "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+        "example_units": "mg/dL",
+        "version_first_released": "1.0",
+        "version_last_changed": "2.73",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "points": 92.0,
+      "coverage": 5
+    },
+    "excluded": {
+      "code": "14749-6",
+      "official": {
+        "loinc_num": "14749-6",
+        "long_common_name": "Glucose [Moles/volume] in Serum or Plasma",
+        "display_name": "Glucose [Moles/Vol]",
+        "component": "Glucose",
+        "property": "SCnc",
+        "time_aspect": "Pt",
+        "system": "Ser/Plas",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "CHEM",
+        "short_name": "Glucose SerPl-sCnc",
+        "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration",
+        "example_units": "mmol/L",
+        "version_first_released": "1.0k",
+        "version_last_changed": "2.73",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "hard_conflicts": [
+        {
+          "axis": "property",
+          "rule_id": "PROP.MCNC_SCNC",
+          "reason": "Mass concentration and substance concentration are distinct properties; units were not used to infer either."
+        }
+      ]
+    },
+    "automatic_assignment": false
+  },
+  "comparison_with_mock": {
+    "mode": "offline simulated all-options baseline; NOT actual generative output",
+    "baseline_selection": {
+      "context_id": "2bfa5e7b26ead3b09c9ac237be4d35f4ed42326eca2b0a7100850cd424cd717b",
+      "mapping_type": "result",
+      "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW",
+      "candidate_reviews": [
+        {
+          "candidate_code": "2345-7",
+          "claim_ids": [
+            "re939005e-c001",
+            "re939005e-c002",
+            "re939005e-c003",
+            "re939005e-c004",
+            "re939005e-c005",
+            "re939005e-c006",
+            "re939005e-c007",
+            "re939005e-c008",
+            "re939005e-c009"
+          ]
+        }
+      ],
+      "excluded_discussions": [
+        {
+          "candidate_code": "14749-6",
+          "claim_ids": [
+            "re939005e-c010",
+            "re939005e-c011"
+          ]
+        }
+      ],
+      "comparison_ids": [],
+      "clarification_ids": [],
+      "requires_human_review": true
+    },
+    "actual_selected_count": 8,
+    "mock_selected_count": 11,
+    "observed_differences": [
+      "Property placed before Component",
+      "System placed before Time",
+      "POINTS/COVERAGE omitted",
+      "HARD_CONFLICT selected instead of generic EXCLUDED"
+    ]
+  },
+  "usage_comparison": {
+    "conservative_v2_input": 14768,
+    "actual_input_to_estimate_ratio": 0.2016522210184182,
+    "previous_v1_input_tokens_per_request": 4965,
+    "input_reduction_vs_v1_percent": 40.02014098690836,
+    "not_generalizable_from_one_case": true
+  },
+  "next_live_requests_authorized": 0,
+  "normal_request_not_repeat": true
+}

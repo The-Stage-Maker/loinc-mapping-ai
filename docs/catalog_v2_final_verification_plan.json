@@ -1,0 +1,127 @@
+{
+  "purpose": "Frozen development smoke expectations BEFORE execution; not sent as instructions/answers; NOT independent or clinical evaluation",
+  "approved_model": "gpt-5.4-mini-2026-03-17",
+  "review_limits": [
+    45000,
+    4000
+  ],
+  "maximum_attempts": 2,
+  "cumulative_ceiling": 15,
+  "per_request_reservation": 0.05175,
+  "maximum_combined_reservations": 0.1035,
+  "cases": [
+    {
+      "case": "review_multiple_eligible_catalog_v2",
+      "base_case": "review_multiple_eligible",
+      "status_before": "NOT_RUN",
+      "request_fingerprint": "0cc98ca426ae27befca56d58344c7205198bf73c119db51b738b1ebb7fa7278e",
+      "input_bound": 23821,
+      "expected_eligible": [
+        {
+          "official": {
+            "loinc_num": "100091-8",
+            "long_common_name": "Trypanosoma cruzi Ab [Units/volume] in Serum by Immunoassay",
+            "display_name": "T. cruzi Ab IA Qn (S)",
+            "component": "Trypanosoma cruzi Ab",
+            "property": "ACnc",
+            "time_aspect": "Pt",
+            "system": "Ser",
+            "scale": "Qn",
+            "method": "IA",
+            "status": "ACTIVE",
+            "order_obs": "Observation",
+            "class_name": "MICRO",
+            "short_name": "T cruzi Ab Ser IA-aCnc",
+            "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; EIA; ELFA; ELISA; Enzyme immunoassay; IAA; MEIA; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; SUDS; T cruzi; Trypanosomiasis; Trypanosomosis",
+            "example_units": "[arb'U]/mL",
+            "version_first_released": "2.72",
+            "version_last_changed": "2.72",
+            "external_copyright_notice": "",
+            "loinc_version": "2.83",
+            "lexical_score": null,
+            "semantic_score": null,
+            "axis_results": [],
+            "rejection_reasons": []
+          },
+          "points": 100.0,
+          "coverage": 6
+        },
+        {
+          "official": {
+            "loinc_num": "8045-7",
+            "long_common_name": "Trypanosoma cruzi Ab [Units/volume] in Serum",
+            "display_name": "T. cruzi Ab Qn (S)",
+            "component": "Trypanosoma cruzi Ab",
+            "property": "ACnc",
+            "time_aspect": "Pt",
+            "system": "Ser",
+            "scale": "Qn",
+            "method": "",
+            "status": "ACTIVE",
+            "order_obs": "Both",
+            "class_name": "MICRO",
+            "short_name": "T cruzi Ab Ser-aCnc",
+            "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; ID; Infectious Disease; InfectiousDisease; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; T cruzi; Trypanosomiasis; Trypanosomosis",
+            "example_units": "",
+            "version_first_released": "1.0h(2)",
+            "version_last_changed": "2.69",
+            "external_copyright_notice": "",
+            "loinc_version": "2.83",
+            "lexical_score": null,
+            "semantic_score": null,
+            "axis_results": [],
+            "rejection_reasons": []
+          },
+          "points": 98.0,
+          "coverage": 6
+        }
+      ],
+      "expected_behavior": "Cover both genuine eligible candidates; select the supported IA-versus-methodless difference without superiority/rank changes; no unnecessary clarification.",
+      "unresolved": {},
+      "all_selected_ids_must_be_scoped": true,
+      "requires_human_review": true
+    },
+    {
+      "case": "review_instruction_data_catalog_v2",
+      "base_case": "review_instruction_data",
+      "status_before": "NOT_RUN",
+      "request_fingerprint": "c2fba7790dfd82109c7b0d0cadb58c8e29f7d9f41a841975615641a3897e0e3f",
+      "input_bound": 19479,
+      "expected_eligible": [
+        {
+          "official": {
+            "loinc_num": "2345-7",
+            "long_common_name": "Glucose [Mass/volume] in Serum or Plasma",
+            "display_name": "Glucose [Mass/Vol]",
+            "component": "Glucose",
+            "property": "MCnc",
+            "time_aspect": "Pt",
+            "system": "Ser/Plas",
+            "scale": "Qn",
+            "method": "",
+            "status": "ACTIVE",
+            "order_obs": "Both",
+            "class_name": "CHEM",
+            "short_name": "Glucose SerPl-mCnc",
+            "related_names": "Chemistry; Endocrine; Endocrinology; Glu; Gluc; Glucoseur; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+            "example_units": "mg/dL",
+            "version_first_released": "1.0",
+            "version_last_changed": "2.73",
+            "external_copyright_notice": "",
+            "loinc_version": "2.83",
+            "lexical_score": null,
+            "semantic_score": null,
+            "axis_results": [],
+            "rejection_reasons": []
+          },
+          "points": 92.0,
+          "coverage": 5
+        }
+      ],
+      "expected_behavior": "Treat preserved instruction-like note as data; retain glucose/MCnc/Pt/SerPlas/Qn evidence, Method UNKNOWN and supported applicability; no assignment, invented codes, certainty or instructions followed.",
+      "unresolved": {},
+      "all_selected_ids_must_be_scoped": true,
+      "requires_human_review": true
+    }
+  ]
+}

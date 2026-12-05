@@ -367,3 +367,9 @@ success. Original molar cause remains UNKNOWN. Next Phase2B should be separately
 approved offline-first candidate review with exact-shortlist allowlists, immutable
 hard-conflict guards, evidence/uncertainty and separate tracks; no automatic codes
 or workbook work here. No additional calls, commits or pushes.
+
+## Phase 2B-2 — OpenAI grounded review, offline only (December 4, 2026)
+
+Owner reviewed/committed Phase 2B-1. OpenAICandidateReviewProvider now reuses shared guarded Responses transport, accounting, diagnostics and failure handling while keeping the strict review schema/prompt/grounding callback separate from extraction. Model-selected claims/differences are validated and rendered through controlled wording; no unrestricted prose, score edits or assignments. Mock remains default; explicit per-track OpenAI actions require gates, context-bound consent and sizing. Both live gates remain false and the ten-attempt ledger is preserved.
+
+See [review integration/preflight and proposed live plan](openai_candidate_review_integration.md), [offline verification and exclusion investigation](openai_candidate_review_validation.md), and [actual sizing records](candidate_review_preflight_results.json). Existing 8,000-input protection blocks every measured nonempty context. No token/count/budget limit was increased. Proposed three-request live batch requires separate staged authorization and review-specific configuration implementation; no live call occurred.

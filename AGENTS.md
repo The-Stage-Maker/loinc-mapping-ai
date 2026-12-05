@@ -2,7 +2,7 @@
 
 ## Scope and authority
 - Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
-- Follow the user's latest explicit scope. Phase 2B-1 authorizes offline grounded candidate review and verification only, using the existing `.venv`. Stop for owner review. No live calls/network, spending, dependencies, ledger/history changes, extraction prompt tuning, scoring-policy changes, official-source/database edits, commits or pushes. Both live gates remain disabled; ten live attempts are already consumed. No Phase 2B-2 or Phase 3 work.
+- Follow the user's latest explicit scope. Final two authorized V2 live cases are consumed and accepted technically; Phase 2B engineering verification is complete pending owner acceptance. Stop for review. No more API calls, retries/grants, prompt/context/scoring tuning, dependencies, source/database writes, historical edits, commits/pushes or Phase3. Preserve fifteen attempts, both false live gates, Mock default, all V1 failures and unknown-usage reservation. See docs/phase2b_milestone_review.md.
 - Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the approved product title is AI-Assisted LOINC Mapping System, with subtitle Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation.
 - Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
 - Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
@@ -84,3 +84,9 @@
 - Read docs/candidate_review_design.md and docs/candidate_review_validation.md. Keep extraction/review tasks and prompts separate.
 - Bind typed claims to the exact eligible/excluded sets and track-specific fact references. A valid reference does not prove arbitrary prose. Preserve deterministic scores, exclusions and unknown evidence.
 - Require explicit review actions, invalidate stale contexts, label Mock simulation and never silently fall back after failure. Empty shortlists use deterministic clarification without provider calls.
+
+- Read docs/openai_candidate_review_integration.md and docs/openai_candidate_review_validation.md. Reuse the shared guarded transport/ledger, strict review schema and exact grounding checks. Keep paid-request dedup independent of ephemeral UI revisions. Review-only limits/count13 were explicitly approved for consumed attempts. The ceiling is exhausted; remaining money does not authorize another call. Record the actual grounding rejection without inventing unavailable model claims.
+
+- Read docs/grounding_diagnostics.md. Original discarded live-review cause remains UNKNOWN. Preserve GR.* allowlists, fail-closed grounding and safe metadata; never infer actual claims from simulated tests. Legacy extraction grants remain capped at $0.024. A separately approved review audit table supports one bound $0.05175 grant; the actual grant is consumed. No renewal or reuse; cap13 exhausted.
+
+- Read docs/claim_catalog_v2.md. Active v2 selects finite scoped options and expands through the v1 validator; validate every ID locally even with dynamic enums. Preserve raw terminology/provenance, unknowns and immutable conflicts. SDK simulation is not measured live quality. V2 is a new experiment, not a repeat permit or fingerprint workaround.

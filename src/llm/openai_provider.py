@@ -6,6 +6,7 @@ import openai
 from pydantic import ValidationError
 
 from src.evidence_validation import validate_evidence
+from src.grounding_diagnostics import GroundingError, sanitize_grounding
 from src.llm.diagnostics import metadata, safe_errors, persist, redact_secret
 
 from src.extraction import ExtractionResponse, fingerprint
@@ -78,17 +79,34 @@ class OpenAIProvider:
         self.diagnostic_authorization_id = diagnostic_authorization_id
 
     def extract_semantics(self, assay_input: AssayInput) -> ProviderReply:
+        payload, estimate, prompt_version = request_payload(assay_input, self.settings)
+        def validate_content(value, diagnostic, key):
+            validate_wire_shape(value)
+            diagnostic['stage']='domain_validation'
+            parsed=OpenAIExtractionResponse.model_validate(value)
+            domain=ExtractionResponse.model_validate_json(parsed.model_dump_json())
+            if domain.mapping_type!=assay_input.mapping_type:raise OpenAIProviderError('invalid')
+            returned=diagnostic['returned_model']
+            if returned is None or key in returned:raise OpenAIProviderError('invalid')
+            diagnostic['stage']='evidence_validation'
+            evidence_issues=[(profile.mapping_type,issue) for profile in domain.profiles for issue in validate_evidence(assay_input,profile)]
+            diagnostic['evidence_findings']=[{'mapping_type':track,'axis':i.axis,'rule_id':i.rule_id,'severity':i.severity} for track,i in evidence_issues]
+            diagnostic['stage']='evidence_validation' if evidence_issues else 'complete'
+            return domain
+        return self._execute_structured(payload, estimate, prompt_version, OpenAIExtractionResponse, validate_content)
+
+    def _execute_structured(self, payload, estimate, prompt_version, schema_type, validate_content, *, request_fingerprint=None, request_binding=None):
+        """Shared guarded transport/accounting; task callback validates acquired content."""
         settings = self.settings
         if not (settings.enabled and settings.live_approved and self.consent):
             raise OpenAIProviderError('configuration')
-        payload, estimate, prompt_version = request_payload(assay_input, settings)
         if estimate > settings.max_input_tokens:
             raise ValueError(f'Input exceeds the conservative local token estimate ({estimate} > {settings.max_input_tokens}). Nothing was truncated or sent; shorten nonessential text deliberately or use manual fallback.')
         key = read_api_key(self.root)
-        request_key = fingerprint([payload['input'], OpenAIExtractionResponse.model_json_schema(),
+        request_key = request_fingerprint or fingerprint([payload['input'], schema_type.model_json_schema(),
                                    settings.model, settings.max_output_tokens, payload['reasoning'], prompt_version])
         request_key=self.ledger.reserve(request_key,settings,estimate,prompt_version,
-                                       diagnostic_authorization_id=self.diagnostic_authorization_id)
+                                       diagnostic_authorization_id=self.diagnostic_authorization_id, request_binding=request_binding)
         diagnostic=metadata({})
         diagnostic.update(stage='transport',exception_category=None,validation_errors=[])
         start = perf_counter()
@@ -96,8 +114,8 @@ class OpenAIProvider:
             # Same native strict schema on the wire as responses.parse; acquire
             # metadata first, then parse locally so rejected content cannot hide usage.
             wire={k:v for k,v in payload.items() if k!='text_format'}
-            wire['text']={'format':{'type':'json_schema','name':OpenAIExtractionResponse.__name__,
-                                   'strict':True,'schema':OpenAIExtractionResponse.model_json_schema()}}
+            wire['text']={'format':{'type':'json_schema','name':schema_type.__name__,
+                                   'strict':True,'schema':schema_type.model_json_schema()}}
             with self.client_factory(api_key=key, base_url='https://api.openai.com/v1',
                                      max_retries=0, timeout=settings.timeout_seconds) as client:
                 raw=client.responses.with_raw_response.create(**wire)
@@ -119,19 +137,9 @@ class OpenAIProvider:
             if len(messages)!=1 or len(messages[0].content)!=1:raise OpenAIProviderError('invalid')
             diagnostic['stage']='schema_validation'
             value=json.loads(messages[0].content[0].text)
-            validate_wire_shape(value)
-            diagnostic['stage']='domain_validation'
-            parsed=OpenAIExtractionResponse.model_validate(value)
-            domain=ExtractionResponse.model_validate_json(parsed.model_dump_json())
-            if domain.mapping_type!=assay_input.mapping_type:raise OpenAIProviderError('invalid')
+            domain=validate_content(value,diagnostic,key)
             returned=diagnostic['returned_model']
             if returned is None or key in returned:raise OpenAIProviderError('invalid')
-            diagnostic['stage']='evidence_validation'
-            evidence_issues=[(profile.mapping_type,issue) for profile in domain.profiles for issue in validate_evidence(assay_input,profile)]
-            # Existing policy: evidence issues require clarification/UNKNOWN in the
-            # reviewed adapter; do not rewrite output or silently approve evidence.
-            diagnostic['evidence_findings']=[{'mapping_type':track,'axis':i.axis,'rule_id':i.rule_id,'severity':i.severity} for track,i in evidence_issues]
-            diagnostic['stage']='evidence_validation' if evidence_issues else 'complete'
         except Exception as exc:
             code=classify_error(exc)
             if diagnostic['stage']=='transport':
@@ -139,7 +147,9 @@ class OpenAIProvider:
                 diagnostic.update(metadata({},getattr(exc,'status_code',None),
                     http.headers.get('x-request-id') if http is not None else None))
             diagnostic['exception_category']='pydantic_validation' if isinstance(exc,ValidationError) else 'json_decode' if isinstance(exc,json.JSONDecodeError) else 'wire_schema' if isinstance(exc,WireSchemaError) else code
-            diagnostic['validation_errors']=safe_errors(exc)
+            diagnostic['validation_errors']=safe_errors(exc, schema_type)
+            if isinstance(exc,GroundingError):
+                diagnostic['grounding_failure']=sanitize_grounding(exc.finding)
             if isinstance(exc,WireSchemaError):
                 diagnostic['validation_errors']=[{'location':exc.location,'type':exc.error_type}]
             elif isinstance(exc,json.JSONDecodeError):

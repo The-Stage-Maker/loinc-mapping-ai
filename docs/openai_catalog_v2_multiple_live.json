@@ -1,0 +1,670 @@
+{
+  "case": "review_multiple_eligible_catalog_v2",
+  "purpose": "One actual synthetic development request, NOT independent or clinical validation",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc.",
+  "preflight": {
+    "case": "review_multiple_eligible_catalog_v2",
+    "contract": "claim_catalog_v2",
+    "prompt_version": "candidate_review_v2",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "conservative_input_bound": 23821,
+    "request_fingerprint": "0cc98ca426ae27befca56d58344c7205198bf73c119db51b738b1ebb7fa7278e",
+    "historical_attempts": 13,
+    "pending": 0,
+    "duplicate": false,
+    "reservation_usd": 0.05175,
+    "remaining_estimated_budget_before": 0.15969925000000001,
+    "review_limits": [
+      45000,
+      4000
+    ],
+    "extraction_limits": [
+      8000,
+      4000
+    ],
+    "key_present": true,
+    "combined_maximum_additional_reservations_usd": 0.1035
+  },
+  "status": "ACCEPTED",
+  "accepted_selections": {
+    "context_id": "d74d273a822f0e2165c1aff247dc40478bcd09807e6bed8d4bc799722d46ebac",
+    "mapping_type": "result",
+    "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW",
+    "candidate_reviews": [
+      {
+        "candidate_code": "100091-8",
+        "claim_ids": [
+          "r2e80b2c4-c001",
+          "r2e80b2c4-c002",
+          "r2e80b2c4-c003",
+          "r2e80b2c4-c004",
+          "r2e80b2c4-c005",
+          "r2e80b2c4-c006",
+          "r2e80b2c4-c007",
+          "r2e80b2c4-c008"
+        ]
+      },
+      {
+        "candidate_code": "8045-7",
+        "claim_ids": [
+          "r2e80b2c4-c009",
+          "r2e80b2c4-c010",
+          "r2e80b2c4-c011",
+          "r2e80b2c4-c012",
+          "r2e80b2c4-c013",
+          "r2e80b2c4-c014",
+          "r2e80b2c4-c015",
+          "r2e80b2c4-c016"
+        ]
+      }
+    ],
+    "excluded_discussions": [
+      {
+        "candidate_code": "51827-4",
+        "claim_ids": [
+          "r2e80b2c4-c017"
+        ]
+      },
+      {
+        "candidate_code": "59387-1",
+        "claim_ids": [
+          "r2e80b2c4-c018"
+        ]
+      },
+      {
+        "candidate_code": "13290-2",
+        "claim_ids": [
+          "r2e80b2c4-c019"
+        ]
+      }
+    ],
+    "comparison_ids": [
+      "r2e80b2c4-x001"
+    ],
+    "clarification_ids": [],
+    "requires_human_review": true
+  },
+  "api_metadata": {
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "usage": {
+      "input_tokens": 5378,
+      "output_tokens": 473,
+      "cached_tokens": 0,
+      "reasoning_tokens": 94
+    },
+    "latency_seconds": 3.851325291674584,
+    "request_key": "0cc98ca426ae27befca56d58344c7205198bf73c119db51b738b1ebb7fa7278e",
+    "diagnostics": {
+      "http_status": 200,
+      "api_request_id": "req_06bc8c6377094bc7a5fbaa40cf10df05",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "api_completion_status": "completed",
+      "incomplete_reason": null,
+      "refusal": false,
+      "usage": {
+        "input_tokens": 5378,
+        "output_tokens": 473,
+        "cached_tokens": 0,
+        "reasoning_tokens": 94
+      },
+      "stage": "complete",
+      "exception_category": null,
+      "validation_errors": []
+    }
+  },
+  "gates_disabled_after": true,
+  "ledger_attempt": {
+    "request_key": "0cc98ca426ae27befca56d58344c7205198bf73c119db51b738b1ebb7fa7278e",
+    "attempted_at": "2026-12-05T07:11:32.240554+00:00",
+    "status": "success",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "prompt_version": "candidate_review_v2",
+    "estimated_input_tokens": 23821,
+    "reserved_usd": 0.05175,
+    "input_rate": 0.75,
+    "output_rate": 4.5,
+    "input_tokens": 5378,
+    "output_tokens": 473,
+    "reasoning_tokens": 94,
+    "cached_tokens": 0,
+    "estimated_cost_usd": 0.006162,
+    "latency_seconds": 3.851325291674584,
+    "error_code": null
+  },
+  "cumulative_ledger_after_batch": {
+    "attempts": 15,
+    "successful": 12,
+    "failed": 3,
+    "pending": 0,
+    "known_input_tokens": 34038,
+    "known_output_tokens": 11864,
+    "known_reasoning_tokens": 4707,
+    "known_cached_tokens": 0,
+    "unknown_usage_attempts": 1,
+    "estimated_or_reserved_usd": 0.1029165,
+    "remaining_estimated_budget": 0.1470835
+  },
+  "resolved_findings": [
+    {
+      "selection_id": "r2e80b2c4-c001",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "component",
+      "support": [
+        "comparisons",
+        "100091-8",
+        "component"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c002",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "property",
+      "support": [
+        "comparisons",
+        "100091-8",
+        "property"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c003",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "time_aspect",
+      "support": [
+        "comparisons",
+        "100091-8",
+        "time_aspect"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c004",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "system",
+      "support": [
+        "comparisons",
+        "100091-8",
+        "system"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c005",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "scale",
+      "support": [
+        "comparisons",
+        "100091-8",
+        "scale"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c006",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "method",
+      "support": [
+        "comparisons",
+        "100091-8",
+        "method"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c007",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "POINTS",
+      "axis": null,
+      "support": [
+        "candidates",
+        "100091-8"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c008",
+      "role": "eligible",
+      "codes": [
+        "100091-8"
+      ],
+      "kind": "COVERAGE",
+      "axis": null,
+      "support": [
+        "candidates",
+        "100091-8"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c009",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "component",
+      "support": [
+        "comparisons",
+        "8045-7",
+        "component"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c010",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "property",
+      "support": [
+        "comparisons",
+        "8045-7",
+        "property"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c011",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "time_aspect",
+      "support": [
+        "comparisons",
+        "8045-7",
+        "time_aspect"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c012",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "system",
+      "support": [
+        "comparisons",
+        "8045-7",
+        "system"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c013",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "AXIS_MATCH",
+      "axis": "scale",
+      "support": [
+        "comparisons",
+        "8045-7",
+        "scale"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c014",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "AXIS_COMPATIBLE",
+      "axis": "method",
+      "support": [
+        "comparisons",
+        "8045-7",
+        "method"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c015",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "POINTS",
+      "axis": null,
+      "support": [
+        "candidates",
+        "8045-7"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c016",
+      "role": "eligible",
+      "codes": [
+        "8045-7"
+      ],
+      "kind": "COVERAGE",
+      "axis": null,
+      "support": [
+        "candidates",
+        "8045-7"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c017",
+      "role": "excluded",
+      "codes": [
+        "51827-4"
+      ],
+      "kind": "EXCLUDED",
+      "axis": null,
+      "support": [
+        "candidates",
+        "51827-4",
+        "reasons"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c018",
+      "role": "excluded",
+      "codes": [
+        "59387-1"
+      ],
+      "kind": "EXCLUDED",
+      "axis": null,
+      "support": [
+        "candidates",
+        "59387-1",
+        "reasons"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-c019",
+      "role": "excluded",
+      "codes": [
+        "13290-2"
+      ],
+      "kind": "EXCLUDED",
+      "axis": null,
+      "support": [
+        "candidates",
+        "13290-2",
+        "reasons"
+      ]
+    },
+    {
+      "selection_id": "r2e80b2c4-x001",
+      "role": "comparison",
+      "codes": [
+        "100091-8",
+        "8045-7"
+      ],
+      "kind": "DIFFERENCE",
+      "axis": "method",
+      "support": [
+        [
+          "candidates",
+          "100091-8",
+          "official",
+          "method"
+        ],
+        [
+          "candidates",
+          "8045-7",
+          "official",
+          "method"
+        ]
+      ]
+    }
+  ],
+  "validation": {
+    "api_schema": "PASS",
+    "pydantic": "PASS",
+    "catalog_and_v1_grounding": "PASS",
+    "all_ids_scoped": true,
+    "coverage_preserved": true,
+    "automatic_assignment": false,
+    "immutable_scores_and_exclusions": true
+  },
+  "deterministic_candidates": {
+    "100091-8": {
+      "official": {
+        "loinc_num": "100091-8",
+        "long_common_name": "Trypanosoma cruzi Ab [Units/volume] in Serum by Immunoassay",
+        "display_name": "T. cruzi Ab IA Qn (S)",
+        "component": "Trypanosoma cruzi Ab",
+        "property": "ACnc",
+        "time_aspect": "Pt",
+        "system": "Ser",
+        "scale": "Qn",
+        "method": "IA",
+        "status": "ACTIVE",
+        "order_obs": "Observation",
+        "class_name": "MICRO",
+        "short_name": "T cruzi Ab Ser IA-aCnc",
+        "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; EIA; ELFA; ELISA; Enzyme immunoassay; IAA; MEIA; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; SUDS; T cruzi; Trypanosomiasis; Trypanosomosis",
+        "example_units": "[arb'U]/mL",
+        "version_first_released": "2.72",
+        "version_last_changed": "2.72",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "role": "eligible",
+      "points": 100.0,
+      "coverage": 6,
+      "hard_conflicts": []
+    },
+    "8045-7": {
+      "official": {
+        "loinc_num": "8045-7",
+        "long_common_name": "Trypanosoma cruzi Ab [Units/volume] in Serum",
+        "display_name": "T. cruzi Ab Qn (S)",
+        "component": "Trypanosoma cruzi Ab",
+        "property": "ACnc",
+        "time_aspect": "Pt",
+        "system": "Ser",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "MICRO",
+        "short_name": "T cruzi Ab Ser-aCnc",
+        "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; ID; Infectious Disease; InfectiousDisease; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; T cruzi; Trypanosomiasis; Trypanosomosis",
+        "example_units": "",
+        "version_first_released": "1.0h(2)",
+        "version_last_changed": "2.69",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "role": "eligible",
+      "points": 98.0,
+      "coverage": 6,
+      "hard_conflicts": []
+    },
+    "51827-4": {
+      "official": {
+        "loinc_num": "51827-4",
+        "long_common_name": "Trypanosoma cruzi IgM Ab [Units/volume] in Serum by Immunoassay",
+        "display_name": "T. cruzi IgM IA Qn (S)",
+        "component": "Trypanosoma cruzi Ab.IgM",
+        "property": "ACnc",
+        "time_aspect": "Pt",
+        "system": "Ser",
+        "scale": "Qn",
+        "method": "IA",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "MICRO",
+        "short_name": "T cruzi IgM Ser IA-aCnc",
+        "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; EIA; ELFA; ELISA; Enzyme immunoassay; IAA; ID; Immune globulin M; Immunoglobulin M; Infectious Disease; InfectiousDisease; MEIA; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; SUDS; T cruzi; Trypanosomiasis; Trypanosomosis",
+        "example_units": "",
+        "version_first_released": "2.24",
+        "version_last_changed": "2.69",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "role": "excluded",
+      "points": 70.0,
+      "coverage": 5,
+      "hard_conflicts": []
+    },
+    "59387-1": {
+      "official": {
+        "loinc_num": "59387-1",
+        "long_common_name": "Trypanosoma cruzi IgG Ab [Units/volume] in Serum by Immunoassay",
+        "display_name": "T. cruzi IgG IA Qn (S)",
+        "component": "Trypanosoma cruzi Ab.IgG",
+        "property": "ACnc",
+        "time_aspect": "Pt",
+        "system": "Ser",
+        "scale": "Qn",
+        "method": "IA",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "MICRO",
+        "short_name": "T cruzi IgG Ser IA-aCnc",
+        "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; EIA; ELFA; ELISA; Enzyme immunoassay; IAA; ID; Immune globulin G; Immunoglobulin G; Infectious Disease; InfectiousDisease; MEIA; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; SUDS; T cruzi; Trypanosomiasis; Trypanosomosis",
+        "example_units": "Index",
+        "version_first_released": "2.32",
+        "version_last_changed": "2.73",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "role": "excluded",
+      "points": 70.0,
+      "coverage": 5,
+      "hard_conflicts": []
+    },
+    "13290-2": {
+      "official": {
+        "loinc_num": "13290-2",
+        "long_common_name": "Trypanosoma cruzi IgM Ab [Units/volume] in Serum",
+        "display_name": "T. cruzi IgM Qn (S)",
+        "component": "Trypanosoma cruzi Ab.IgM",
+        "property": "ACnc",
+        "time_aspect": "Pt",
+        "system": "Ser",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "MICRO",
+        "short_name": "T cruzi IgM Ser-aCnc",
+        "related_names": "ABS; Aby; Antby; Anti; Antibodies; Antibody; Arbitrary concentration; Autoantibodies; Autoantibody; Chagas disease; ID; Immune globulin M; Immunoglobulin M; Infectious Disease; InfectiousDisease; Microbiology; Point in time; QNT; Quan; Quant; Quantitative; Random; Serum; SR; T cruzi; Trypanosomiasis; Trypanosomosis",
+        "example_units": "",
+        "version_first_released": "1.0j-a",
+        "version_last_changed": "2.73",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "role": "excluded",
+      "points": 68.0,
+      "coverage": 5,
+      "hard_conflicts": []
+    }
+  },
+  "comparison_with_mock": {
+    "actual_count": 20,
+    "mock_count": 20,
+    "exact_same_selection_and_order": true,
+    "baseline_mode": "Offline simulated deterministic all-options",
+    "baseline_selection": {
+      "context_id": "d74d273a822f0e2165c1aff247dc40478bcd09807e6bed8d4bc799722d46ebac",
+      "mapping_type": "result",
+      "outcome": "ELIGIBLE_FOR_HUMAN_REVIEW",
+      "candidate_reviews": [
+        {
+          "candidate_code": "100091-8",
+          "claim_ids": [
+            "r2e80b2c4-c001",
+            "r2e80b2c4-c002",
+            "r2e80b2c4-c003",
+            "r2e80b2c4-c004",
+            "r2e80b2c4-c005",
+            "r2e80b2c4-c006",
+            "r2e80b2c4-c007",
+            "r2e80b2c4-c008"
+          ]
+        },
+        {
+          "candidate_code": "8045-7",
+          "claim_ids": [
+            "r2e80b2c4-c009",
+            "r2e80b2c4-c010",
+            "r2e80b2c4-c011",
+            "r2e80b2c4-c012",
+            "r2e80b2c4-c013",
+            "r2e80b2c4-c014",
+            "r2e80b2c4-c015",
+            "r2e80b2c4-c016"
+          ]
+        }
+      ],
+      "excluded_discussions": [
+        {
+          "candidate_code": "51827-4",
+          "claim_ids": [
+            "r2e80b2c4-c017"
+          ]
+        },
+        {
+          "candidate_code": "59387-1",
+          "claim_ids": [
+            "r2e80b2c4-c018"
+          ]
+        },
+        {
+          "candidate_code": "13290-2",
+          "claim_ids": [
+            "r2e80b2c4-c019"
+          ]
+        }
+      ],
+      "comparison_ids": [
+        "r2e80b2c4-x001"
+      ],
+      "clarification_ids": [],
+      "requires_human_review": true
+    }
+  },
+  "practical_assessment": "Technically accepted, useful method distinction present, but selections and ordering exactly match deterministic all-options Mock. No incremental prioritization benefit demonstrated.",
+  "actual_input_to_conservative_bound_ratio": 0.2257671802191344,
+  "next_live_requests_authorized": 0
+}

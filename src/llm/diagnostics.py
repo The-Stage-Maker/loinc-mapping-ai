@@ -4,6 +4,7 @@ import re
 from pathlib import Path
 from pydantic import ValidationError
 from src.llm.openai_schema import OpenAIExtractionResponse
+from src.grounding_diagnostics import sanitize_grounding
 
 STAGES = {'transport', 'sdk_parsing', 'schema_validation', 'domain_validation', 'evidence_validation', 'complete'}
 ERROR_TYPES = {'missing','literal_error','extra_forbidden','value_error','string_type','list_type',
@@ -11,7 +12,7 @@ ERROR_TYPES = {'missing','literal_error','extra_forbidden','value_error','string
                'schema_required','schema_type','schema_enum','schema_extra','schema_length','schema_unsupported'}
 
 
-def field_names():
+def field_names(schema_type=OpenAIExtractionResponse):
     def collect(node):
         names=set()
         if isinstance(node,dict):
@@ -20,7 +21,7 @@ def field_names():
         elif isinstance(node,list):
             for value in node: names.update(collect(value))
         return names
-    return collect(OpenAIExtractionResponse.model_json_schema())
+    return collect(schema_type.model_json_schema())
 
 
 RULE_MESSAGES = {
@@ -41,10 +42,10 @@ RULE_MESSAGES = {
 }
 
 
-def safe_errors(exc):
+def safe_errors(exc, schema_type=OpenAIExtractionResponse):
     """Never use str(exc), messages, input or ctx; even unknown field names are redacted."""
     errors=exc.errors(include_url=False,include_input=False,include_context=False) if isinstance(exc,ValidationError) else []
-    allowed=field_names()
+    allowed=field_names(schema_type)
     return [{'location':[part if (type(part) is int and 0<=part<=10000) or
                          (isinstance(part,str) and part in allowed) else '[redacted]' for part in e['loc'][:16]],
              'type':e['type'] if e['type'] in ERROR_TYPES else 'validation_error',
@@ -83,9 +84,11 @@ def metadata(body, status_code=None, request_id=None):
 def persist(ledger_path: Path, request_key: str, diagnostic: dict):
     """Caller supplies controller-owned stages/errors plus allowlisted metadata only."""
     if not re.fullmatch('[0-9a-f]{64}',request_key):raise ValueError('Invalid diagnostic record identifier.')
-    allowed=set(metadata({}))|{'stage','exception_category','validation_errors','evidence_findings'}
+    allowed=set(metadata({}))|{'stage','exception_category','validation_errors','evidence_findings','grounding_failure'}
     if set(diagnostic)-allowed or diagnostic.get('stage') not in STAGES:
         raise ValueError('Diagnostic fields are not allowlisted.')
+    if 'grounding_failure' in diagnostic:
+        diagnostic={**diagnostic,'grounding_failure':sanitize_grounding(diagnostic['grounding_failure'])}
     directory=ledger_path.with_suffix('.diagnostics')
     directory.mkdir(parents=True,exist_ok=True)
     path=directory/(request_key+'.json')

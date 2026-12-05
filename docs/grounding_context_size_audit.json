@@ -1,0 +1,28 @@
+{
+  "purpose": "OFFLINE serialization audit; original live cause UNKNOWN",
+  "size_breakdown": {
+    "conservative_input_bound": 22280,
+    "contributions_byte_per_token": {
+      "confirmed_profile": 1169,
+      "eligible_candidate_information": 4853,
+      "excluded_candidate_information": 5295,
+      "evidence_references": 4514,
+      "review_prompt": 1734,
+      "structured_outputs_schema": 2780,
+      "other_context_and_request_overhead": 1935
+    },
+    "context_utf8_bytes": 15021,
+    "framing_allowance": 1024,
+    "method": "UTF-8 byte-per-token upper approximation plus framing; not an exact tokenizer"
+  },
+  "serialized_request_bytes_excluding_sdk_defaults": 21458,
+  "reference_count": 26,
+  "repeated_local_evidence_records_in_comparisons": 12,
+  "repeated_local_evidence_bytes": 1512,
+  "comparison_rule_source_url_occurrences": 12,
+  "actual_historical_input_tokens": 4965,
+  "historical_input_to_bound_ratio": 0.22284560143626572,
+  "maximum_stress_conservative_input": 60089,
+  "configured_review_input_limit": 45000,
+  "estimator_context_prompt_schema_limits_changed": false
+}

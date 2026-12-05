@@ -1,0 +1,151 @@
+{
+  "case": "review_glucose_with_hard_conflict",
+  "purpose": "Actual single synthetic development review, NOT independent/clinical evaluation",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc.",
+  "preflight": {
+    "case": "review_glucose_with_hard_conflict",
+    "sizing": {
+      "conservative_input_bound": 22280,
+      "contributions_byte_per_token": {
+        "confirmed_profile": 1169,
+        "eligible_candidate_information": 4853,
+        "excluded_candidate_information": 5295,
+        "evidence_references": 4514,
+        "review_prompt": 1734,
+        "structured_outputs_schema": 2780,
+        "other_context_and_request_overhead": 1935
+      },
+      "context_utf8_bytes": 15021,
+      "framing_allowance": 1024,
+      "method": "UTF-8 byte-per-token upper approximation plus framing; not an exact tokenizer"
+    },
+    "model": "gpt-5.4-mini-2026-03-17",
+    "historical_attempts": 11,
+    "pending_attempts": 0,
+    "duplicate": true,
+    "initial_reservation_usd": 0.05175,
+    "remaining_estimated_budget_before": 0.17234349999999998,
+    "review_limits": [
+      45000,
+      4000
+    ],
+    "extraction_limits": [
+      8000,
+      4000
+    ],
+    "key_present": true,
+    "parent_request_key": "323eae1cb959dad80b44424319b287c77caea4950537380139edb288632bf38b",
+    "request_binding": {
+      "task": "candidate_review",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "prompt_version": "candidate_review_v1",
+      "prompt_sha256": "b730f5052a601fb8d3fbacc139e738c28dc691d8289ec9bd0b805d58d4f62e00",
+      "schema_sha256": "41e0dbf34ed5b2c2355d98ac380914b159fee98bc9453a884809384f3b9f2fb5",
+      "context_sha256": "8ad04821e6fb46a059f317d22f972fa520b6a6149e1c870a8b3e68a02abfb0ce",
+      "payload_sha256": "5fd29f786167d089e0840403732b2f5e921b05ec23a142a30e1bed884650dc85"
+    },
+    "reason": "investigate_grounding_failure",
+    "grounding_repeat": true
+  },
+  "diagnostic_authorization_id": "review_diag_c6804f2aacfc44bd9c262bea42ba1767",
+  "status": "REJECTED_OR_FAILED",
+  "detail": "Inspect sanitized per-attempt diagnostics and ledger; no retry or raw response logging.",
+  "gates_disabled_after": true,
+  "api_metadata": {
+    "http_status": 200,
+    "api_request_id": "req_0e797f84fb78424cb614c70e78f76c11",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "api_completion_status": "completed",
+    "incomplete_reason": null,
+    "refusal": false,
+    "usage": {
+      "input_tokens": 4965,
+      "output_tokens": 788,
+      "cached_tokens": 0,
+      "reasoning_tokens": 114
+    },
+    "stage": "evidence_validation",
+    "exception_category": "invalid",
+    "validation_errors": [],
+    "grounding_failure": {
+      "stage": "evidence_validation",
+      "rule_id": "GR.REFERENCE_UNKNOWN",
+      "claim_type": "AXIS_MATCH",
+      "candidate_id": "2345-7",
+      "mapping_type": "result",
+      "reference_id": null,
+      "location": [
+        "candidate_reviews",
+        0,
+        "claims",
+        0,
+        "evidence_refs",
+        0
+      ],
+      "expected": "present",
+      "observed": "absent",
+      "disposition": "WITHHELD"
+    }
+  },
+  "ledger_attempt": {
+    "request_key": "e250365792aa9e8d3d647f7c3c8bebcea25691d74af30acc76fc06f549441638",
+    "attempted_at": "2026-12-05T06:10:41.434885+00:00",
+    "status": "failed",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "prompt_version": "candidate_review_v1",
+    "estimated_input_tokens": 22280,
+    "reserved_usd": 0.05175,
+    "input_rate": 0.75,
+    "output_rate": 4.5,
+    "input_tokens": 4965,
+    "output_tokens": 788,
+    "reasoning_tokens": 114,
+    "cached_tokens": 0,
+    "estimated_cost_usd": 0.00726975,
+    "latency_seconds": 6.11990312486887,
+    "error_code": "invalid"
+  },
+  "diagnostic_authorization": {
+    "authorization_id": "review_diag_c6804f2aacfc44bd9c262bea42ba1767",
+    "parent_request_key": "323eae1cb959dad80b44424319b287c77caea4950537380139edb288632bf38b",
+    "request_fingerprint": "323eae1cb959dad80b44424319b287c77caea4950537380139edb288632bf38b",
+    "reason": "investigate_grounding_failure",
+    "created_at": "2026-12-05T06:10:41.430144+00:00",
+    "consumed_at": "2026-12-05T06:10:41.434973+00:00",
+    "repeat_request_key": "e250365792aa9e8d3d647f7c3c8bebcea25691d74af30acc76fc06f549441638",
+    "max_reservation_usd": 0.05175,
+    "task": "candidate_review",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "prompt_version": "candidate_review_v1",
+    "prompt_sha256": "b730f5052a601fb8d3fbacc139e738c28dc691d8289ec9bd0b805d58d4f62e00",
+    "schema_sha256": "41e0dbf34ed5b2c2355d98ac380914b159fee98bc9453a884809384f3b9f2fb5",
+    "context_sha256": "8ad04821e6fb46a059f317d22f972fa520b6a6149e1c870a8b3e68a02abfb0ce",
+    "payload_sha256": "5fd29f786167d089e0840403732b2f5e921b05ec23a142a30e1bed884650dc85"
+  },
+  "cumulative_ledger": {
+    "attempts": 12,
+    "successes": 9,
+    "failures": 3,
+    "pending": 0,
+    "known_input_tokens": 21559,
+    "known_output_tokens": 9946,
+    "known_reasoning_tokens": 3581,
+    "known_cached_tokens": 0,
+    "unknown_usage_attempts": 1,
+    "estimated_or_reserved_usd": 0.08492625,
+    "remaining_estimated_budget": 0.16507375000000002
+  },
+  "actual_model_selected_claims": null,
+  "claims_unavailable_reason": "Review rejected at GR.REFERENCE_UNKNOWN; only bounded diagnostic fields retained, no raw response logging.",
+  "validation": {
+    "strict_wire_schema": "PASS",
+    "pydantic_shape": "PASS",
+    "grounding": "REJECTED",
+    "grounding_rule": "GR.REFERENCE_UNKNOWN"
+  },
+  "consumed_authorization_reuse_blocked_offline": true,
+  "ordinary_duplicate_blocked_offline": true,
+  "original_failure_cause": "UNKNOWN; this repeat does not diagnose the discarded historical response",
+  "next_live_requests_authorized": 0
+}

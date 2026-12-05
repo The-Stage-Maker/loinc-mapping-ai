@@ -1,0 +1,115 @@
+{
+  "case": "review_glucose_with_hard_conflict",
+  "purpose": "Actual single synthetic development review, NOT independent/clinical evaluation",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc.",
+  "preflight": {
+    "case": "review_glucose_with_hard_conflict",
+    "sizing": {
+      "conservative_input_bound": 22280,
+      "contributions_byte_per_token": {
+        "confirmed_profile": 1169,
+        "eligible_candidate_information": 4853,
+        "excluded_candidate_information": 5295,
+        "evidence_references": 4514,
+        "review_prompt": 1734,
+        "structured_outputs_schema": 2780,
+        "other_context_and_request_overhead": 1935
+      },
+      "context_utf8_bytes": 15021,
+      "framing_allowance": 1024,
+      "method": "UTF-8 byte-per-token upper approximation plus framing; not an exact tokenizer"
+    },
+    "model": "gpt-5.4-mini-2026-03-17",
+    "historical_attempts": 10,
+    "pending_attempts": 0,
+    "duplicate": false,
+    "initial_reservation_usd": 0.05175,
+    "remaining_estimated_budget_before": 0.17983375000000001,
+    "review_limits": [
+      45000,
+      4000
+    ],
+    "extraction_limits": [
+      8000,
+      4000
+    ],
+    "key_present": true
+  },
+  "status": "REJECTED_OR_FAILED",
+  "detail": "Inspect sanitized per-attempt diagnostics and ledger; no retry or raw response logging.",
+  "gates_disabled_after": true,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "api_metadata": {
+    "http_status": 200,
+    "api_request_id": "req_c931b899408a497f87bb1f766fd8d64d",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "api_completion_status": "completed",
+    "incomplete_reason": null,
+    "refusal": false,
+    "usage": {
+      "input_tokens": 4965,
+      "output_tokens": 837,
+      "cached_tokens": 0,
+      "reasoning_tokens": 157
+    },
+    "stage": "evidence_validation",
+    "exception_category": "invalid",
+    "validation_errors": []
+  },
+  "ledger_attempt": {
+    "request_key": "323eae1cb959dad80b44424319b287c77caea4950537380139edb288632bf38b",
+    "attempted_at": "2026-12-04T23:47:55.455862+00:00",
+    "status": "failed",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "prompt_version": "candidate_review_v1",
+    "estimated_input_tokens": 22280,
+    "reserved_usd": 0.05175,
+    "input_rate": 0.75,
+    "output_rate": 4.5,
+    "input_tokens": 4965,
+    "output_tokens": 837,
+    "reasoning_tokens": 157,
+    "cached_tokens": 0,
+    "estimated_cost_usd": 0.00749025,
+    "latency_seconds": 5.42620262503624,
+    "error_code": "invalid"
+  },
+  "cumulative_ledger": {
+    "attempts": 11,
+    "successes": 9,
+    "failures": 2,
+    "pending": 0,
+    "known_input_tokens": 16594,
+    "known_output_tokens": 9158,
+    "known_reasoning_tokens": 3467,
+    "known_cached_tokens": 0,
+    "unknown_usage_attempts": 1,
+    "estimated_or_reserved_usd": 0.0776565,
+    "remaining_estimated_budget": 0.17234349999999998
+  },
+  "api_latency_seconds": 5.42620262503624,
+  "actual_to_estimated_input_ratio": 0.22284560143626572,
+  "actual_model_selected_claims": null,
+  "claims_unavailable_reason": "Local grounding rejected output; no raw response logged or recoverable from this run.",
+  "validation": {
+    "api_completion": "completed",
+    "strict_wire_schema": "PASS",
+    "pydantic_shape": "PASS",
+    "grounding": "REJECTED",
+    "specific_grounding_rule": "UNKNOWN; existing sanitized diagnostics do not retain a rule ID"
+  },
+  "deterministic_control": {
+    "code": "2345-7",
+    "status": "ACTIVE",
+    "weighted_points": 92,
+    "coverage": "5/6",
+    "eligible_for_human_review": true,
+    "automatic_assignment": false,
+    "excluded_code": "14749-6",
+    "hard_conflict": "PROP.MCNC_SCNC",
+    "source": "Frozen synthetic profile and unchanged deterministic scoring; NOT accepted model behavior"
+  },
+  "next_live_requests_authorized": 0
+}

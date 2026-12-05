@@ -363,3 +363,24 @@ Owner reports Phase 2A-2 committed and pushed. Phase 2B-1 implementation and aut
 See [design](docs/candidate_review_design.md) and [validation](docs/candidate_review_validation.md) for context/contract details, safeguards, specification reconciliation, actual results, potassium findings and the proposed separately authorized live phase.
 
 Run `.venv/bin/python -m streamlit run app.py` and explicitly choose Generate Mock grounded review after reviewing a profile and running semantic comparison. Test with `.venv/bin/python -m pytest -q`; reproduce local review examples with `.venv/bin/python scripts/candidate_review_smoke.py --output /tmp/candidate-review-new.json` (choose a new path). No API is used.
+
+
+## Phase 2B-2 status — offline integration
+
+OpenAI grounded-review integration is implemented and offline tested; no live review was run. Mock remains default. The OpenAI selector requires an explicit action and transfer consent, and current false gates, exhausted request ceiling and input limit block execution. No settings were raised. See [integration, sizing and proposed authorization](docs/openai_candidate_review_integration.md) and [verification](docs/openai_candidate_review_validation.md).
+
+Safe offline sizing: `.venv/bin/python scripts/candidate_review_preflight.py --output /tmp/review-preflight-new.json` (choose a new path). It has no send option. Do not raise limits or reset the ledger to make it run live; separate owner approval is required.
+
+December 4 live-review update: exactly one authorized glucose review completed HTTP200 but was rejected by local grounding validation; the specific rule is unknown and no review was accepted. Both gates are false, all11 attempts are preserved and the ceiling is exhausted. See [actual result](docs/openai_candidate_review_live_positive.json) and [validation](docs/openai_candidate_review_validation.md). No further live request/retry is authorized. Extraction remains8,000/4,000; review-only limits are45,000/4,000.
+
+Audited review-repeat update (December4): one separately authorized diagnostic repeat was executed and rejected as GR.REFERENCE_UNKNOWN; output withheld. Both live gates false, ceiling12 exhausted, original eleven rows and extraction grant preserved, one review grant consumed. No further calls/repeats authorized. See [actual repeat](docs/openai_candidate_review_diagnostic_repeat.json) and [diagnostic findings](docs/grounding_diagnostics.md). Historical original failure remains UNKNOWN.
+
+## Claim catalog v2 — current offline review contract
+
+The review UI now defaults to **Claim catalog v2 / Mock Mode**. The model selects and prioritizes pre-grounded options; dynamic schema enums and local validation prevent arbitrary citations. Historical v1 remains selectable and its failed live results are preserved. No v2 live request has run; both gates are false and the twelve-attempt ceiling is exhausted.
+
+See [v2 design and future one-request proposal](docs/claim_catalog_v2.md). Reproduce offline sizing with `.venv/bin/python scripts/catalog_review_preflight.py --output /tmp/catalog-v2-new.json` (use a new path). The script has no send option. No permission to raise limits or make a call is implied.
+
+First live v2 control: one synthetic glucose review was accepted by the API/dynamic schema and all grounding checks. Actual selection prioritized semantic findings and the verified Property conflict; no code assigned. This is one development control, not clinical validation or full Phase2B acceptance. Both gatesfalse, Mockdefault, cap13 exhausted. V1 failures preserved. See [actual selections/usage](docs/openai_catalog_v2_live_positive.json) and [assessment](docs/claim_catalog_v2.md). No further live request authorized.
+
+Current Phase 2B status (December 5, 2026): bounded V2 live verification complete, pending owner acceptance; both live gates disabled and Mock default. See [milestone report](docs/phase2b_milestone_review.md) for actual results, modest usefulness, limitations and offline checks. No further live calls or Phase 3 work authorized.

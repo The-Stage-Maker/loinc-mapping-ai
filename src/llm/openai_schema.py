@@ -29,13 +29,13 @@ class WireSchemaError(ValueError):
         super().__init__('Structured content does not satisfy the strict transport schema.')
 
 
-def validate_wire_shape(value):
+def validate_wire_shape(value, schema=None):
     """Check the generated schema's structural subset before unchanged domain validators.
 
     This diagnostic layer is not a replacement for Pydantic. Fail closed if a
     future generated schema needs an assertion this small walker cannot enforce.
     """
-    schema=OpenAIExtractionResponse.model_json_schema()
+    schema=OpenAIExtractionResponse.model_json_schema() if schema is None else schema
     assertions={'$ref','type','properties','required','additionalProperties','items','anyOf',
                 'enum','const','minItems','maxItems','minLength','maxLength'}
     annotations={'$defs','title','description'}

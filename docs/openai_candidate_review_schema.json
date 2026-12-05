@@ -1,0 +1,227 @@
+{
+  "$defs": {
+    "CandidateExplanation": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_code": {
+          "title": "Candidate Code",
+          "type": "string"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Claims",
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_code",
+        "claims"
+      ],
+      "title": "CandidateExplanation",
+      "type": "object"
+    },
+    "Claim": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "AXIS_MATCH",
+            "AXIS_COMPATIBLE",
+            "AXIS_UNKNOWN",
+            "AXIS_CONFLICT",
+            "POINTS",
+            "COVERAGE",
+            "METHOD_OPTIONAL",
+            "EXCLUDED",
+            "HARD_CONFLICT"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "axis": {
+          "anyOf": [
+            {
+              "enum": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Axis"
+        },
+        "evidence_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Evidence Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "axis",
+        "evidence_refs"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "Difference": {
+      "additionalProperties": false,
+      "properties": {
+        "left_code": {
+          "title": "Left Code",
+          "type": "string"
+        },
+        "right_code": {
+          "title": "Right Code",
+          "type": "string"
+        },
+        "axis": {
+          "enum": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method"
+          ],
+          "title": "Axis",
+          "type": "string"
+        },
+        "evidence_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Evidence Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "left_code",
+        "right_code",
+        "axis",
+        "evidence_refs"
+      ],
+      "title": "Difference",
+      "type": "object"
+    },
+    "Question": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_refs": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Evidence Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "evidence_refs"
+      ],
+      "title": "Question",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "context_id": {
+      "title": "Context Id",
+      "type": "string"
+    },
+    "mapping_type": {
+      "enum": [
+        "order",
+        "result"
+      ],
+      "title": "Mapping Type",
+      "type": "string"
+    },
+    "outcome": {
+      "enum": [
+        "ELIGIBLE_FOR_HUMAN_REVIEW",
+        "INFORMATION_REQUIRED",
+        "NO_ELIGIBLE_IN_POOL"
+      ],
+      "title": "Outcome",
+      "type": "string"
+    },
+    "candidate_reviews": {
+      "items": {
+        "$ref": "#/$defs/CandidateExplanation"
+      },
+      "maxItems": 5,
+      "title": "Candidate Reviews",
+      "type": "array"
+    },
+    "excluded_discussions": {
+      "items": {
+        "$ref": "#/$defs/CandidateExplanation"
+      },
+      "maxItems": 3,
+      "title": "Excluded Discussions",
+      "type": "array"
+    },
+    "comparisons": {
+      "items": {
+        "$ref": "#/$defs/Difference"
+      },
+      "maxItems": 10,
+      "title": "Comparisons",
+      "type": "array"
+    },
+    "questions": {
+      "items": {
+        "$ref": "#/$defs/Question"
+      },
+      "maxItems": 16,
+      "title": "Questions",
+      "type": "array"
+    },
+    "limitation_refs": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 1,
+      "minItems": 1,
+      "title": "Limitation Refs",
+      "type": "array"
+    },
+    "requires_human_review": {
+      "const": true,
+      "title": "Requires Human Review",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "context_id",
+    "mapping_type",
+    "outcome",
+    "candidate_reviews",
+    "excluded_discussions",
+    "comparisons",
+    "questions",
+    "limitation_refs",
+    "requires_human_review"
+  ],
+  "title": "OpenAICandidateReviewResponse",
+  "type": "object"
+}

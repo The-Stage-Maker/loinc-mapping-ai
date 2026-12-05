@@ -1,5 +1,6 @@
 """Clearly synthetic terminology fixtures; no identifier is an official golden code."""
 import csv
+import json
 import hashlib
 import sqlite3
 from contextlib import closing
@@ -321,7 +322,7 @@ def test_manual_semantic_profile_scoring_ui_and_conflict_gate(search_settings, m
     assert any('inferences need a rationale' in item.value for item in app.error)
 
 
-def _mock_app(search_settings,monkeypatch,case_id='glucose_mass'):
+def _mock_app(search_settings,monkeypatch,case_id='glucose_mass',review_contract='Evidence references v1 (historical)'):
     from streamlit.testing.v1 import AppTest
     # Modify temporary SYNTHETIC fixtures only, to exercise end-to-end adapter use.
     path=search_settings.source_dir/'Loinc.csv'
@@ -335,6 +336,10 @@ def _mock_app(search_settings,monkeypatch,case_id='glucose_mass'):
     monkeypatch.setenv('LOINC_SOURCE_DIR',str(search_settings.source_dir))
     monkeypatch.setenv('LOINC_DB_PATH',str(search_settings.db_path))
     app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=15)
+    # Historical v1 integration cases explicitly exercise their original contract.
+    if review_contract is not None:
+        app.session_state['grounded_contract_result']=review_contract
+        app.session_state['grounded_contract_order']=review_contract
     app.selectbox(key='mock_case').select(case_id).run()
     app.button(key='load_mock_demo').click().run()
     app.button(key='extract_profile').click().run()
@@ -630,3 +635,191 @@ def test_grounded_review_ui_failure_is_cached_without_fallback(search_settings,m
     assert not any('Private text' in i.value for i in app.info)
     app.button(key='grounded_review_result').click().run()
     assert broken.calls==1
+
+
+def test_review_openai_ui_locked_without_calls(search_settings,monkeypatch):
+    import src.candidate_review_ui as ui
+    monkeypatch.setenv('OPENAI_LIVE_ENABLED','false');monkeypatch.setenv('OPENAI_LIVE_APPROVED','false')
+    class Inert:
+        def __init__(self,*a,**k):pass
+        def review_candidates(self,*a):raise AssertionError('Locked UI must not invoke provider')
+    monkeypatch.setattr(ui,'OpenAICandidateReviewProvider',Inert)
+    app=_mock_app(search_settings,monkeypatch);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run()
+    assert app.selectbox(key='grounded_mode_result').value=='Mock Mode'
+    app.selectbox(key='grounded_mode_result').select('OpenAI Live Mode').run()
+    assert not app.exception and app.button(key='grounded_review_result').disabled
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('grounded_consent_result_'))
+    app.checkbox(key=key).check().run()
+    assert app.button(key='grounded_review_result').disabled
+
+
+def test_review_live_ui_simulated_action_duplicate_stale_and_failure(search_settings,monkeypatch):
+    import src.candidate_review_ui as ui
+    from src.llm.mock_candidate_review import MockCandidateReviewProvider
+    from src.llm.base import ProviderReply
+    monkeypatch.setenv('OPENAI_LIVE_ENABLED','true');monkeypatch.setenv('OPENAI_LIVE_APPROVED','true')
+    calls=[]
+    class SimulatedLive:
+        identity='simulated_live_test';fail=False
+        def __init__(self,settings,root,*,consent):self.consent=consent
+        def review_candidates(self,context):
+            assert self.consent;calls.append(context.context_id)
+            if self.fail:raise ValueError('PRIVATE FAKE FAILURE')
+            reply=MockCandidateReviewProvider().review_candidates(context)
+            return ProviderReply(reply.content,'SIMULATED OpenAI test provider','live',reply.prompt_version,
+                json.dumps({'returned_model':'gpt-synthetic','usage':{'input_tokens':100},'latency_seconds':.01}))
+    # Simulated small request ONLY to exercise UI action gates; actual sizing separately tested.
+    monkeypatch.setattr(ui,'review_payload',lambda *a:({},1000,'candidate_review_v1'))
+    monkeypatch.setattr(ui,'OpenAICandidateReviewProvider',SimulatedLive)
+    app=_mock_app(search_settings,monkeypatch);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run();app.selectbox(key='grounded_mode_result').select('OpenAI Live Mode').run()
+    assert not calls and app.button(key='grounded_review_result').disabled
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('grounded_consent_result_'))
+    app.checkbox(key=key).check().run();assert not calls
+    app.button(key='grounded_review_result').click().run()
+    assert not app.exception and len(calls)==1
+    assert any('SIMULATED OpenAI' in c.value for c in app.caption)
+    app.run();app.button(key='grounded_review_result').click().run();assert len(calls)==1
+    app.selectbox(key='grounded_mode_result').select('Mock Mode').run()
+    assert app.session_state['grounded_state_result']['display'] is None
+    app.selectbox(key='grounded_mode_result').select('OpenAI Live Mode').run()
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('grounded_consent_result_'))
+    app.checkbox(key=key).check().run()
+    app.text_input(key=prefix+'_query').input('glucose').run();app.button(key=prefix+'_search').click().run()
+    app.selectbox(key='grounded_mode_result').select('OpenAI Live Mode').run()
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('grounded_consent_result_'))
+    app.checkbox(key=key).check().run();SimulatedLive.fail=True
+    app.button(key='grounded_review_result').click().run()
+    assert not app.exception and len(calls)==2
+    assert any('failed validation' in c.value for c in app.info)
+    app.button(key='grounded_review_result').click().run();assert len(calls)==2
+
+
+def test_grounding_rejection_not_rendered_or_replaced_with_mock(search_settings,monkeypatch):
+    import src.candidate_review_ui as ui
+    from src.llm.base import ProviderReply
+    class Invalid:
+        identity='independent_invalid_review';calls=0
+        def review_candidates(self,context):
+            self.calls+=1
+            # Independently authored, schema-shaped but missing eligible coverage.
+            data={'context_id':context.context_id,'mapping_type':context.mapping_type,'outcome':context.outcome,
+                'candidate_reviews':[],'excluded_discussions':[],'comparisons':[],'questions':[],
+                'limitation_refs':[k for k,v in context.references.items() if v.kind=='retrieval'],'requires_human_review':True}
+            return ProviderReply(json.dumps(data),'PRIVATE REJECTED PROVIDER','mock','candidate_review_v1')
+    fake=Invalid();monkeypatch.setattr(ui,'review_provider',lambda:fake)
+    app=_mock_app(search_settings,monkeypatch);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run();app.button(key='grounded_review_result').click().run()
+    assert not app.exception and fake.calls==1
+    assert any('failed validation' in x.value for x in app.info)
+    assert not any('PRIVATE REJECTED PROVIDER' in x.value for x in app.caption)
+    assert not any('Selected supported axes:' in x.value for x in app.text)
+    app.button(key='grounded_review_result').click().run();assert fake.calls==1
+
+
+def test_catalog_ui_defaults_explicit_action_priorities_duplicates_and_stale_state(search_settings,monkeypatch):
+    import src.catalog_review_ui as ui
+    from src.llm.catalog_review_provider import MockCatalogReviewProvider
+    class Spy(MockCatalogReviewProvider):
+        identity='spy_catalog';calls=0
+        def select_claims(self,snapshot):self.calls+=1;return super().select_claims(snapshot)
+    spy=Spy();monkeypatch.setattr(ui,'catalog_provider',lambda:spy)
+    app=_mock_app(search_settings,monkeypatch,review_contract=None);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run()
+    assert app.selectbox(key='grounded_contract_result').value=='Claim catalog v2'
+    assert app.selectbox(key='catalog_mode_result').value=='Mock Mode' and spy.calls==0
+    app.button(key='catalog_review_result').click().run()
+    assert not app.exception and spy.calls==1
+    assert any('Selected finding' in x.value for x in app.text)
+    app.run();app.button(key='catalog_review_result').click().run();assert spy.calls==1
+    app.text_input(key=prefix+'_query').input('glucose').run()
+    assert not any(b.key=='catalog_review_result' for b in app.button)
+    app.button(key=prefix+'_search').click().run()
+    assert app.session_state['catalog_state_result']['display'] is None
+    app.button(key='catalog_review_result').click().run();assert spy.calls==2
+
+
+def test_catalog_ui_both_tracks_empty_and_invalid_withholding(search_settings,monkeypatch):
+    import src.catalog_review_ui as ui
+    from src.llm.base import ProviderReply
+    app=_mock_app(search_settings,monkeypatch,'both_tracks',review_contract=None)
+    result=_review_mock_profile(app,'result');order=_review_mock_profile(app,'order')
+    app.button(key=result+'_search').click().run();app.button(key=order+'_search').click().run()
+    app.button(key='catalog_review_order').click().run()
+    assert any('Additional information required' in x.value for x in app.text)
+    class Invalid:
+        identity='invalid_catalog'
+        def select_claims(self,snapshot):
+            wire=snapshot.wire
+            return ProviderReply(json.dumps({'context_id':wire['context_id'],'mapping_type':'result','outcome':wire['outcome'],
+                'candidate_reviews':[{'candidate_code':snapshot.legacy.eligible[0].candidate.loinc_num,'claim_ids':['PRIVATE UNKNOWN']}],
+                'excluded_discussions':[],'comparison_ids':[],'clarification_ids':[],'requires_human_review':True}),'PRIVATE FAIL','mock','candidate_review_v2')
+    monkeypatch.setattr(ui,'catalog_provider',lambda:Invalid())
+    app.button(key='catalog_review_result').click().run()
+    assert not app.exception
+    assert any('selection rejected' in x.value for x in app.info)
+    assert not any('PRIVATE FAIL' in x.value for x in app.caption)
+    assert app.session_state['catalog_state_result']['key']!=app.session_state['catalog_state_order']['key']
+
+
+def test_catalog_contract_switch_and_cached_response_validation(search_settings,monkeypatch):
+    from dataclasses import replace
+    app=_mock_app(search_settings,monkeypatch,review_contract=None);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run();app.button(key='catalog_review_result').click().run()
+    assert not app.exception
+    app.selectbox(key='grounded_contract_result').select('Evidence references v1 (historical)').run()
+    app.selectbox(key='grounded_contract_result').select('Claim catalog v2').run()
+    assert app.session_state['catalog_state_result']['display'] is None
+    app.button(key='catalog_review_result').click().run()
+    state=app.session_state['catalog_state_result'];key=state['key'];result=state['attempts'][key]
+    data=json.loads(result.selection_json);data['candidate_reviews'][0]['claim_ids']=['PRIVATE UNKNOWN']
+    state['attempts'][key]=replace(result,selection_json=json.dumps(data))
+    app.session_state['catalog_state_result']=state;app.run()
+    assert not app.exception and any('Cached selection failed grounding validation' in x.value for x in app.info)
+    assert not any('Selected finding' in x.value for x in app.text)
+
+
+def test_catalog_live_ui_locked_gates_without_calls(search_settings,monkeypatch):
+    import src.catalog_review_ui as ui
+    monkeypatch.setenv('OPENAI_LIVE_ENABLED','false');monkeypatch.setenv('OPENAI_LIVE_APPROVED','false')
+    class Inert:
+        def __init__(self,*a,**k):pass
+        def select_claims(self,*a):raise AssertionError('Locked UI must not call provider')
+    monkeypatch.setattr(ui,'OpenAICatalogReviewProvider',Inert)
+    app=_mock_app(search_settings,monkeypatch,review_contract=None);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run();app.selectbox(key='catalog_mode_result').select('OpenAI Live Mode').run()
+    assert not app.exception and app.button(key='catalog_review_result').disabled
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('catalog_consent_result_'))
+    app.checkbox(key=key).check().run();assert app.button(key='catalog_review_result').disabled
+
+
+def test_catalog_live_ui_simulated_explicit_success_and_failure(search_settings,monkeypatch):
+    import src.catalog_review_ui as ui
+    from src.llm.base import ProviderReply
+    from test_claim_catalog import independent
+    monkeypatch.setenv('OPENAI_LIVE_ENABLED','true');monkeypatch.setenv('OPENAI_LIVE_APPROVED','true')
+    calls=[]
+    class Simulated:
+        mode='live';identity='simulated_catalog_live';fail=False
+        def __init__(self,*a,consent,**k):self.consent=consent
+        def select_claims(self,snapshot):
+            assert self.consent;calls.append(1)
+            if self.fail:raise RuntimeError('PRIVATE')
+            return ProviderReply(json.dumps(independent(snapshot)),'SIMULATED OpenAI catalog test','live','candidate_review_v2',
+                json.dumps({'returned_model':'gpt-synthetic','usage':{'input_tokens':100},'latency_seconds':.01}))
+    monkeypatch.setattr(ui,'OpenAICatalogReviewProvider',Simulated)
+    app=_mock_app(search_settings,monkeypatch,review_contract=None);prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run();app.selectbox(key='catalog_mode_result').select('OpenAI Live Mode').run()
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('catalog_consent_result_'))
+    assert not calls
+    app.checkbox(key=key).check().run();app.button(key='catalog_review_result').click().run()
+    assert not app.exception and len(calls)==1 and any('SIMULATED OpenAI' in x.value for x in app.caption)
+    app.run();app.button(key='catalog_review_result').click().run();assert len(calls)==1
+    app.text_input(key=prefix+'_query').input('glucose').run();app.button(key=prefix+'_search').click().run()
+    app.selectbox(key='catalog_mode_result').select('OpenAI Live Mode').run()
+    key=next(c.key for c in app.checkbox if c.key and c.key.startswith('catalog_consent_result_'))
+    app.checkbox(key=key).check().run();Simulated.fail=True
+    app.button(key='catalog_review_result').click().run()
+    assert not app.exception and len(calls)==2 and any('provider failed' in x.value for x in app.info)
+    app.button(key='catalog_review_result').click().run();assert len(calls)==2
