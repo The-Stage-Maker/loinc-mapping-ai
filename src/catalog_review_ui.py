@@ -91,3 +91,4 @@ def render_catalog_review(report,*,profile_origin='manual_assertion',revision_to
                 st.text(item.candidate_code+' — '+c['official']['long_common_name']+'; '+c['official']['status']+'; release '+wire['loinc_version'])
                 st.json({'official':c['official'],'fixed_exclusion_reasons':c['reasons'],'selected_options':{k:wire['catalog'][k] for k in item.claim_ids}})
     st.caption(f'Bounded catalog: {len(snapshot.legacy.eligible)} eligible/{len(snapshot.legacy.excluded)} excluded; {snapshot.legacy.omitted_from_context_count} pool records omitted.')
+    return result

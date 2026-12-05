@@ -159,7 +159,7 @@ def _review_track(settings: Settings,snapshot: ExtractionSnapshot,original: Assa
         saved=st.session_state.get(prefix+'_results')
         if saved and saved[0]==signature and database_ready:
             _render_result(saved[1])
-            render_scoring_report(saved[2],clarification_required=bool(saved[3]),profile_origin='extraction_review',revision_token=fingerprint([repr(saved[0]),saved[1].runtime_seconds,st.session_state.get('extraction_generation')]))
+            render_scoring_report(saved[2],clarification_required=bool(saved[3]),profile_origin='extraction_review',revision_token=fingerprint([repr(saved[0]),fingerprint(assay)]),evidence_binding=fingerprint([assay.model_dump(mode='json'),repr(reviewed)]))
         elif saved:
             st.session_state.pop(prefix+'_results',None)
             st.info('Query, reviewed evidence, configuration or database changed; search/compare again.')

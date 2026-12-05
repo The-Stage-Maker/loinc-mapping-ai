@@ -383,4 +383,13 @@ See [v2 design and future one-request proposal](docs/claim_catalog_v2.md). Repro
 
 First live v2 control: one synthetic glucose review was accepted by the API/dynamic schema and all grounding checks. Actual selection prioritized semantic findings and the verified Property conflict; no code assigned. This is one development control, not clinical validation or full Phase2B acceptance. Both gatesfalse, Mockdefault, cap13 exhausted. V1 failures preserved. See [actual selections/usage](docs/openai_catalog_v2_live_positive.json) and [assessment](docs/claim_catalog_v2.md). No further live request authorized.
 
-Current Phase 2B status (December 5, 2026): bounded V2 live verification complete, pending owner acceptance; both live gates disabled and Mock default. See [milestone report](docs/phase2b_milestone_review.md) for actual results, modest usefulness, limitations and offline checks. No further live calls or Phase 3 work authorized.
+Phase 2B status (December 5, 2026): owner reports reviewed, committed and pushed; bounded V2 live verification complete; both live gates disabled and Mock default. See [milestone report](docs/phase2b_milestone_review.md) for actual results, modest usefulness, limitations and offline checks. No further live calls authorized; subsequent offline Phase3A is documented below.
+
+
+### Phase 3A human review
+
+After confirming a profile and comparing candidates, use **Human Mapping Review** to select an outcome. Accepting an existing candidate requires deliberate selection, a meaningful rationale and explicit confirmation; AI advice is optional. Matching scores do not approve codes. Order/result and manual/extraction-reviewed workflows remain separate.
+
+History survives ordinary reruns in this browser session only; restart/disconnection can clear it. Changed evidence, query/pool, release, policy or relevant advice makes prior decisions stale. Revisions preserve history. New-term consideration is provisional and cannot enable submission. This is an educational prototype, not a clinically validated system or durable clinical audit log. No new API calls are authorized.
+
+See [design](docs/human_decision_design.md) and [verification](docs/human_decision_validation.md). Run `.venv/bin/streamlit run app.py`; test with `.venv/bin/python -m pytest -q`. Phase3A awaits owner review; MapTo/readiness and workbook generation remain later work.

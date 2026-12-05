@@ -823,3 +823,26 @@ def test_catalog_live_ui_simulated_explicit_success_and_failure(search_settings,
     app.button(key='catalog_review_result').click().run()
     assert not app.exception and len(calls)==2 and any('provider failed' in x.value for x in app.info)
     app.button(key='catalog_review_result').click().run();assert len(calls)==2
+
+
+def test_human_acceptance_in_full_extraction_workflow_and_stale_evidence(search_settings,monkeypatch):
+    """Synthetic integration: recorded human action is separate from profile confirmation."""
+    app=_mock_app(search_settings,monkeypatch,review_contract=None)
+    prefix=_review_mock_profile(app)
+    app.button(key=prefix+'_search').click().run()
+    assert not app.exception
+    def widget(kind,suffix):
+        return next(x for x in getattr(app,kind) if (x.key or '').startswith('human_extraction_review:result_') and x.key.endswith(suffix))
+    store=app.session_state['human_decision_history'];assert not store.records
+    code=app.session_state[prefix+'_results'][2].shortlist[0].candidate.loinc_num
+    widget('selectbox','_outcome').select('ACCEPT_EXISTING_CANDIDATE')
+    widget('selectbox','_candidate').select(code)
+    widget('text_area','_rationale').input('Automated synthetic confirmation: supported core evidence agrees.')
+    widget('checkbox','_confirmed').check();widget('button','_record').click().run()
+    assert not app.exception
+    store=app.session_state['human_decision_history'];assert len(store.records)==1 and store.records[0].state=='current'
+    app.button(key=prefix+'_search').click().run()  # changed search latency is not a changed case
+    assert not app.exception and app.session_state['human_decision_history'].records[0].state=='current'
+    assert len(app.session_state['human_decision_history'].records)==1
+    app.text_input(key=prefix+'_component_value').input('Sodium').run()
+    assert not app.exception and app.session_state['human_decision_history'].records[0].state=='stale'

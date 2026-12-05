@@ -5,6 +5,7 @@ from pydantic import ValidationError
 from src.config import Settings
 from src.candidate_review_ui import render_grounded_review
 from src.extraction import fingerprint
+from src.human_decision_ui import render_human_review
 from src.consistency import manual_consistency_issues
 from src.scoring import load_scoring_config, score_pool
 from src.scoring_models import AXES, ComparisonProfile, SemanticValue
@@ -79,10 +80,10 @@ def render_scoring(settings: Settings, result: SearchResult) -> None:
         st.session_state.pop(key, None)
         st.info('Profile, query, pool, or scoring configuration changed; compare again.')
         return
-    render_scoring_report(saved[1],revision_token=fingerprint([repr(saved[0]),result.runtime_seconds]))
+    render_scoring_report(saved[1],revision_token=fingerprint([repr(saved[0]),]))
 
 
-def render_scoring_report(report, *, clarification_required: bool = False, profile_origin='manual_assertion',revision_token='') -> None:
+def render_scoring_report(report, *, clarification_required: bool = False, profile_origin='manual_assertion',revision_token='',evidence_binding='') -> None:
     st.warning('Human review is required. Points are experimental—not a probability, clinical confidence, '
                'or an approval threshold. No LOINC code is recommended or assigned.')
     st.markdown('**Reviewed semantic profile**')
@@ -100,7 +101,8 @@ def render_scoring_report(report, *, clarification_required: bool = False, profi
         if incomplete and 'No defensible match' in limitation:
             continue
         st.caption(limitation)
-    render_grounded_review(report,profile_origin=profile_origin,revision_token=revision_token)
+    advisory=render_grounded_review(report,profile_origin=profile_origin,revision_token=revision_token)
+    render_human_review(report,origin=profile_origin,revision_token=revision_token,advisory=advisory,evidence_binding=evidence_binding)
     st.markdown('**Ranked shortlist for human review**')
     if not report.shortlist:
         st.info('No eligible shortlist candidate in this pool and evidence. Clarify the profile or seek expert review.')

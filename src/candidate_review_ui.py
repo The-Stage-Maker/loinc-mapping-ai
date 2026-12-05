@@ -94,6 +94,7 @@ def render_legacy_grounded_review(report, *, profile_origin='manual_assertion',r
                 for reason in item.review_reasons:st.text(reason)
                 if c.external_copyright_notice:st.text(c.external_copyright_notice)
     st.caption(f'Bounded review: {len(context.eligible)} eligible, {len(context.excluded)} excluded supplied; {context.omitted_from_context_count} pool records omitted. No global absence claim.')
+    return result
 
 
 def render_grounded_review(report, *, profile_origin='manual_assertion',revision_token=''):
