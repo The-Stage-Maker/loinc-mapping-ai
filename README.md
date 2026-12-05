@@ -393,3 +393,12 @@ After confirming a profile and comparing candidates, use **Human Mapping Review*
 History survives ordinary reruns in this browser session only; restart/disconnection can clear it. Changed evidence, query/pool, release, policy or relevant advice makes prior decisions stale. Revisions preserve history. New-term consideration is provisional and cannot enable submission. This is an educational prototype, not a clinically validated system or durable clinical audit log. No new API calls are authorized.
 
 See [design](docs/human_decision_design.md) and [verification](docs/human_decision_validation.md). Run `.venv/bin/streamlit run app.py`; test with `.venv/bin/python -m pytest -q`. Phase3A awaits owner review; MapTo/readiness and workbook generation remain later work.
+
+
+### Phase3B: official MapTo and draft readiness
+
+Human Mapping Review now includes direct official MapTo relationships for retrieved non-ACTIVE terms. Targets are independently scored and separately reviewed; a link never approves replacement. New-term consideration needs a separate current human-approved draft-readiness gate. Existing eligible candidates, unresolved evidence/investigation, incomplete MapTo review or missing essential facts block it. Missing information is not terminology absence.
+
+Readiness permits protected draft preparation only. No workbook/export/submission is implemented yet. Approvals and human history remain session-only. Both live gates remain disabled; no new API calls authorized. See [Phase3B results and limitations](docs/mapto_validation.md), [relationship design](docs/mapto_design.md) and [Phase4 field/interface preparation](docs/new_term_readiness.md).
+
+Run `.venv/bin/streamlit run app.py` and `.venv/bin/python -m pytest -q`. To reproduce the official potassium investigation, choose a new output path: `.venv/bin/python scripts/mapto_smoke.py --output /tmp/potassium-mapto-review.json`. Phase3B awaits owner review before Phase4; no commits/pushes performed.

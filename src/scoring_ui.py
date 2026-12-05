@@ -83,7 +83,7 @@ def render_scoring(settings: Settings, result: SearchResult) -> None:
     render_scoring_report(saved[1],revision_token=fingerprint([repr(saved[0]),]))
 
 
-def render_scoring_report(report, *, clarification_required: bool = False, profile_origin='manual_assertion',revision_token='',evidence_binding='') -> None:
+def render_scoring_report(report, *, clarification_required: bool = False, profile_origin='manual_assertion',revision_token='',evidence_binding='',draft_assay=None) -> None:
     st.warning('Human review is required. Points are experimental—not a probability, clinical confidence, '
                'or an approval threshold. No LOINC code is recommended or assigned.')
     st.markdown('**Reviewed semantic profile**')
@@ -102,7 +102,7 @@ def render_scoring_report(report, *, clarification_required: bool = False, profi
             continue
         st.caption(limitation)
     advisory=render_grounded_review(report,profile_origin=profile_origin,revision_token=revision_token)
-    render_human_review(report,origin=profile_origin,revision_token=revision_token,advisory=advisory,evidence_binding=evidence_binding)
+    render_human_review(report,origin=profile_origin,revision_token=revision_token,advisory=advisory,evidence_binding=evidence_binding,assay=draft_assay)
     st.markdown('**Ranked shortlist for human review**')
     if not report.shortlist:
         st.info('No eligible shortlist candidate in this pool and evidence. Clarify the profile or seek expert review.')

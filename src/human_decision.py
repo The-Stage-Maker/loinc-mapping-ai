@@ -1,6 +1,7 @@
 """Offline human dispositions and a session-local audit trail, independent of AI providers."""
 from datetime import datetime, timezone
 from enum import StrEnum
+import json
 from uuid import uuid4
 from typing import Literal
 
@@ -58,6 +59,8 @@ class DecisionContext(Contract):
     context_fingerprint: str
     report_json: str
     source: ReviewSource
+    related_evidence_fingerprint: str = ''
+    related_evidence_json: str = ''
 
 
 class HumanDecision(Contract):
@@ -73,6 +76,7 @@ class HumanDecision(Contract):
     unresolved_information: list[str]
     # Detached full evidence and policy snapshot for educational audit, never a raw prompt.
     report_json: str
+    related_evidence_json: str = ''
     state: Literal['current', 'superseded', 'stale'] = 'current'
     state_changed_at_utc: str
     prior_decision_id: str | None = None
@@ -113,13 +117,16 @@ def checked_report(report: ScoringReport) -> ScoringReport:
 
 
 def context_for(report: ScoringReport, *, origin='manual_assertion', source: ReviewSource | None = None,
-                evidence_binding='') -> DecisionContext:
+                evidence_binding='', related_evidence_fingerprint='',related_evidence_json='') -> DecisionContext:
     fresh = checked_report(report)
     source = source or ReviewSource()
     scope = origin + ':' + fresh.profile.mapping_type
     digest = fingerprint([fresh.model_dump(mode='json'), origin, source.model_dump(), evidence_binding])
+    if related_evidence_json and fingerprint(json.loads(related_evidence_json))!=related_evidence_fingerprint:
+        raise ValueError('Related evidence snapshot differs from its fingerprint.')
+    if related_evidence_fingerprint:digest=fingerprint([digest,related_evidence_fingerprint])
     return DecisionContext(scope=scope, track=fresh.profile.mapping_type, context_fingerprint=digest,
-                           report_json=fresh.model_dump_json(), source=source)
+                           report_json=fresh.model_dump_json(), source=source, related_evidence_fingerprint=related_evidence_fingerprint,related_evidence_json=related_evidence_json)
 
 
 def validated_source(report, result, *, origin, revision_token) -> ReviewSource:
@@ -212,7 +219,7 @@ class DecisionHistory:
             scope=context.scope, track=context.track, context_fingerprint=context.context_fingerprint,
             loinc_version=report.loinc_version, request=request, selected_candidate=selected,
             source=context.source, unresolved_information=report.missing_information + request.clarification_needs,
-            report_json=context.report_json, prior_decision_id=previous.decision_id if previous else None,
+            report_json=context.report_json,related_evidence_json=context.related_evidence_json, prior_decision_id=previous.decision_id if previous else None,
             provisional=request.outcome != Outcome.ACCEPT_EXISTING_CANDIDATE)
         self.records.append(decision)
         return decision
@@ -228,7 +235,7 @@ class DecisionHistory:
 
 
 class NewTermReadiness(Contract):
-    """Phase 3B extension contract; no traversal or readiness implementation yet."""
+    """Context-only compatibility result; full gate inputs are required for assessment."""
     track: Track
     context_fingerprint: str
     assessed: Literal[False] = False
@@ -239,5 +246,11 @@ class NewTermReadiness(Contract):
         'Explicit new-term readiness and submission review')
 
 
-def new_term_readiness(context: DecisionContext) -> NewTermReadiness:
-    return NewTermReadiness(track=context.track,context_fingerprint=context.context_fingerprint)
+def new_term_readiness(context: DecisionContext, *, history=None,review=None,facts=None,template=None,confirmation=None):
+    """Legacy context-only calls remain unassessed; complete calls use the Phase 3B gate."""
+    if history is None and facts is None and confirmation is None:
+        return NewTermReadiness(track=context.track,context_fingerprint=context.context_fingerprint)
+    if history is None or facts is None or confirmation is None:
+        raise ValueError('Readiness requires the current decision history, facts and human confirmation.')
+    from src.draft_readiness import assess_readiness
+    return assess_readiness(context,history,review,facts,template,confirmation)

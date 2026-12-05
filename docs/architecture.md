@@ -372,3 +372,10 @@ Positive-control bound22,280→14,768; measured five-plus-three stress60,089→3
 Separate human decision service/UI reuse confirmed profiles, deterministic reports and validated optional advice. Acceptance re-scores the existing pool without changing policy and requires deliberate code selection, rationale and confirmation. Session-memory history preserves stale/superseded decisions and blocks downstream reuse without a matching current context. Original input/confirmation bindings and independent workflow/order/result scopes prevent cross-case acceptance; search runtime changes alone do not invalidate unchanged evidence. No new database, authentication or provider action is introduced.
 
 See [human decision design](human_decision_design.md) and [actual validation](human_decision_validation.md). CONSIDER_NEW_TERM is provisional; the typed readiness boundary is always unassessed/false pending Phase3B. Existing MapTo ingestion is inspected/documented only, with no traversal or automatic replacement. Educational prototype; history is not durable or clinically authenticated.
+
+
+## Phase3B — official direct relationships and protected readiness
+
+Read-only src/mapto.py validates local release/manifest, loads direct rows for relevant non-ACTIVE sources and independently scores a separate bounded target pool through unchanged services. Raw fields, comments and full official records remain intact; no chains/equivalence or automatic replacement. Parent and target human decisions bind relationship snapshots; targets use a separate human-review scope.
+
+src/draft_readiness.py separates readiness blockers, explicit human investigation approval, session-local history and a typed Phase4 consumer. Readiness is draft-only, not submission-ready or global absence. The consumer rechecks live local relationships/template/policy before returning an in-memory packet; no workbook is written. Method may remain UNKNOWN with supported non-distinguishing applicability. See [MapTo design](mapto_design.md), [readiness/template mapping](new_term_readiness.md) and [actual validation](mapto_validation.md).

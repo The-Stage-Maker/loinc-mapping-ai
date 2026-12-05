@@ -9,12 +9,17 @@ def history() -> DecisionHistory:
     return st.session_state['human_decision_history']
 
 
-def render_human_review(report, *, origin='manual_assertion', revision_token='', advisory=None, evidence_binding=''):
+def render_human_review(report, *, origin='manual_assertion', revision_token='', advisory=None, evidence_binding='',related_evidence_fingerprint='',related_evidence_json='',include_mapto=True,assay=None):
     st.subheader(f'Human Mapping Review — {report.profile.mapping_type.title()}')
     store=history()
+    from src.mapto_ui import load_mapto,render_mapto,render_readiness
+    review=load_mapto(report) if include_mapto else None
+    if include_mapto:
+        related_evidence_fingerprint=review.evidence_fingerprint if review else 'MAPTO_UNAVAILABLE'
+        related_evidence_json=review.model_dump_json() if review else ''
     try:
         source=validated_source(report,advisory,origin=origin,revision_token=revision_token) if advisory else None
-        context=context_for(report,origin=origin,source=source,evidence_binding=evidence_binding)
+        context=context_for(report,origin=origin,source=source,evidence_binding=evidence_binding,related_evidence_fingerprint=related_evidence_fingerprint,related_evidence_json=related_evidence_json)
         store.observe(context)
     except ValueError:
         st.error('Decision context failed validation. Reconfirm evidence and compare again.');return
@@ -44,7 +49,7 @@ def render_human_review(report, *, origin='manual_assertion', revision_token='',
     needs=st.text_area('Clarification needs (one per line)',key=key+'_needs')
     confirmed=st.checkbox('I explicitly accept this candidate for this track after reviewing its evidence.',key=key+'_confirmed')
     if outcome==Outcome.CONSIDER_NEW_TERM:
-        st.info('Provisional consideration only. MapTo and new-term readiness checks are not implemented. This is not proof of terminology absence or submission authorization.')
+        st.info('Provisional consideration only. Separate draft readiness requires investigation and explicit confirmation; it is not proof of terminology absence or submission authorization.')
     if not report.shortlist:st.info('No eligible candidate in this pool. Clarify or investigate; missing information alone does not justify a new-term request.')
     if st.button('Record human decision',key=key+'_record'):
         try:
@@ -59,6 +64,9 @@ def render_human_review(report, *, origin='manual_assertion', revision_token='',
         st.text(f'Recorded: {current.request.outcome.value}; {current.state}; '+('provisional' if current.provisional else 'explicit human acceptance')+'. No production assignment or submission.')
     else:st.caption('PENDING_REVIEW — no recorded human decision for this current context.')
     render_history(store,scope=context.scope)
+    if include_mapto:
+        render_mapto(review,origin=origin,evidence_binding=evidence_binding)
+        render_readiness(context,store,review,assay=assay)
 
 
 def render_history(store=None, *, scope=None):

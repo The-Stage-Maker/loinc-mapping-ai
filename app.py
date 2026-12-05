@@ -8,6 +8,7 @@ from src.config import APP_TITLE, APP_SUBTITLE, ATTRIBUTION, DISCLAIMER, load_se
 from src.search_ui import render_search
 from src.setup_checks import check_setup
 from src.human_decision_ui import history,render_history
+from src.mapto_ui import readiness_history
 
 st.set_page_config(page_title=APP_TITLE, layout='wide')
 st.title(APP_TITLE)
@@ -15,12 +16,13 @@ st.caption(APP_SUBTITLE)
 st.warning('Classroom prototype — not a production clinical system. ' + DISCLAIMER)
 st.info('Use public terminology and synthetic examples only. Do not enter patient '
         'information, PHI, or proprietary organizational data.')
-st.write('Phase 3A: Human Mapping Review — offline decision workflow')
+st.write('Phase 3B: Official MapTo Review and Protected Draft Readiness')
 try:
     settings = load_settings()
 except (ValidationError, OSError):
     history().begin_render()
     history().end_render()
+    readiness_history().synchronize(history())
     st.error('Configuration is invalid. Check paths and LOINC_VERSION in .env; see .env.example.')
     st.stop()
 
@@ -79,4 +81,5 @@ with st.expander('About and license', expanded=True):
 
 # Mark decisions stale even when changed/invalid inputs remove the comparison view.
 decision_history.end_render()
+readiness_history().synchronize(decision_history)
 render_history(decision_history)
