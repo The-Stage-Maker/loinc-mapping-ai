@@ -18,7 +18,7 @@ def raw_query(case: RawCase) -> str:
 
 
 def run_offline(case: RawCase, ref: Reference, settings: Settings, condition: str,
-                *, dataset: Inputs, references: References) -> Observation:
+                *, dataset: Inputs, references: References, trace: dict | None = None) -> Observation:
     if dataset.status=='toy':
         if references.status!='toy' or any(not c.case_id.startswith('TOY-') for c in dataset.cases):
             raise ValueError('Toy bypass accepts isolated toy cases only')
@@ -30,8 +30,16 @@ def run_offline(case: RawCase, ref: Reference, settings: Settings, condition: st
     from src.search import search_candidates
     from src.scoring import load_scoring_config, score_pool
     start=perf_counter()
+    if trace is not None:
+        trace.update(case_id=case.case_id,track=ref.track,condition=condition,query=raw_query(case),oracle_input=condition=='C')
     try:
         found=search_candidates(settings,raw_query(case),ref.track)
+        if trace is not None:
+            trace['retrieval']={'query':found.original_query,'normalized_query':found.normalized_query,
+                'strategy':found.strategy,'release':found.loinc_version,'limit':found.limit,
+                'limited':found.limited,'runtime_seconds':found.runtime_seconds,'warnings':found.warnings,
+                'active':[c.model_dump(mode='json') for c in found.active],
+                'inactive':[c.model_dump(mode='json') for c in found.inactive]}
         ranked=[c.loinc_num for c in found.active[:5]]
         escalate=False
         eligible=None
@@ -43,6 +51,7 @@ def run_offline(case: RawCase, ref: Reference, settings: Settings, condition: st
             profile=ComparisonProfile(mapping_type=ref.track,**axes,
                 method_distinguishing=ref.method_applicability,method_context_evidence=ref.method_evidence)
             scored=score_pool(profile,found,load_scoring_config(settings.scoring_config_path))
+            if trace is not None: trace['scoring']=scored.model_dump(mode='json')
             ranked=[c.candidate.loinc_num for c in scored.ranked_active[:5]]
             eligible=[c.candidate.loinc_num for c in scored.shortlist]
             escalate=any(getattr(profile,a).provenance=='unknown' for a in ('component','property','time_aspect','system','scale')) or profile.method_distinguishing=='unknown'
@@ -51,7 +60,8 @@ def run_offline(case: RawCase, ref: Reference, settings: Settings, condition: st
             mode='toy' if dataset.status=='toy' else 'offline',status='completed',
             pool=[c.loinc_num for c in found.candidates],ranked=ranked,eligible_ranked=eligible,semantic_escalation=escalate,investigation_escalation=investigate,
             latency_seconds=perf_counter()-start,input_tokens=0,output_tokens=0)
-    except (ValueError,OSError):
+    except (ValueError,OSError) as exc:
+        if trace is not None: trace['failure']={'exception_type':type(exc).__name__,'message':'Execution failed; no reference fallback'}
         return Observation(case_id=case.case_id,track=ref.track,condition=condition,
             mode='toy' if dataset.status=='toy' else 'offline',status='failed',
             eligible_ranked=[] if condition=='C' else None,failure_withholding=True,latency_seconds=perf_counter()-start,input_tokens=0,output_tokens=0)

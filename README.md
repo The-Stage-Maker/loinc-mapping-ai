@@ -442,15 +442,10 @@ The owner successfully opened the synthetic DRAFT in Apple Numbers and reported 
 Existing implementation verification baseline:673 passing automated tests (not rerun for this documentation update). See the [final owner review record](docs/workbook_validation.md). Phase4 is recommended ready for owner-authorized commit/push, then separately authorized Phase5 independent evaluation. No commit/push or Phase5 implementation was performed.
 
 
-### Independent evaluation status
+### Independent offline evaluation results
 
-Phase5B revision0.2 applies prospective project-owner adjudications to24 fictional scenarios/27 tracks:15 with defensible semantic candidate references,12 without established codes,0 with multiple accepted codes. This is author-verified synthetic evidence with owner adjudication, not independent clinical validation. See [final adjudication/verification](docs/evaluation_final_adjudication.md), [current owner record](docs/evaluation_owner_review.md) and [authoritative protocol](docs/evaluation_protocol.md). Version0.1/history is preserved.
+Phase5C-1 bound committed baseline `4c7e944f0214f4a5d672527f9db4a0e4aede35a8`, froze24 scenarios/27 tracks (15 reference-bearing), and executed B raw lexical and C oracle-profile deterministic scoring. Both retrieved11/15 references. B Top1/Top3=1/15; C discovery Top1/Top3=11/15, eligible Top1/Top3=9/15. C receives structured reference inputs; this is not live extraction performance or a pure reranking-only comparison. All14 controlled safety episodes passed, with no clinical/native Excel validation claim.
 
-Preparation is FREEZE-READY pending owner commit/version binding; raw/reference lifecycle stays candidate. Final evaluation has NOT RUN. The15-attempt API ceiling is exhausted and both live gates remain disabled.
+See [actual offline results](docs/evaluation_offline_results.md), [sanitized aggregates](docs/evaluation_offline_summary.json) and [pre-run execution design](docs/evaluation_execution_design.md). The report links the separately archived frozen manifest and ignored immutable runtime observations. Original candidates/history remain unchanged. Final execution wiring/generated freeze artifacts are not falsely attributed to the bound commit; exact hashes are recorded.
 
-```sh
-.venv/bin/python evaluation/evaluate.py --validate
-.venv/bin/python -m pytest tests/test_evaluation.py -q
-```
-
-Validation checks pinned preparation bytes and official records only. There is no final-execution flag or new live provider. Bind the actual owner commit and separately authorize final freeze/Phase5C before experiments.
+Full suite:735 passing tests; prior715 baseline preserved. No live-model requests were made; both live gates remain disabled and the15-attempt ceiling exhausted. A/D/E and Phase5D remediation require separate authorization. Use the report's read-only frozen verification command; initial execution deliberately refuses overwrite/re-execution in this workspace. Phase5B preparation validation is historical once milestone documents change.

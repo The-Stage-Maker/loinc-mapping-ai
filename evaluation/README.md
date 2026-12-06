@@ -1,3 +1,9 @@
+# Current state — Phase5C-1 frozen and executed
+
+December6,2026: final freeze archived under freezes/3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f/. Candidate artifacts below remain the unchanged Phase5B preparation. Actual initial B/C and14 safety results: ../docs/evaluation_offline_results.md. A/D/E not executed. Initial runtime outputs are write-once/ignored; do not delete or rename them to force a rerun. Frozen integrity verification commands and exact implementation/hash provenance are in the report. No Phase5D remediation authorized.
+
+---
+
 # Evaluation preparation — revision0.2
 
 24 fictional scenarios/27 tracks;15 reference-bearing,12 without established codes,0 multiple-reference tracks. Raw cases and owner-adjudicated annotations remain separate. The owner accepted the prospective multiple-reference coverage deviation; toy multi-reference support remains tested. Original0.1 bytes/review documents and exact amendments are preserved in history/ and adjudication_history.json.

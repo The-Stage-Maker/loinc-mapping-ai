@@ -1,0 +1,272 @@
+Proceed with Phase 5C-1 — Final Dataset Freeze and Independent Offline Evaluation.
+
+The project owner has completed the Phase 5B commit and push.
+
+This instruction authorizes final version binding, dataset freeze and the initial independent OFFLINE evaluation only.
+
+## 1. Verify the committed baseline
+
+Read PROJECT_SPEC.md, AGENTS.md, evaluation_protocol.md, evaluation_construction.md, evaluation_reference_adjudication.md, evaluation_final_adjudication.md and the current evaluation artifacts.
+
+Verify:
+
+- Actual Git HEAD commit identifier.
+- Working-tree status.
+- Phase 5B changes are committed.
+- All 93 existing manifest pins.
+- Complete reference amendment history.
+- Required owner adjudication records.
+- Official LOINC release 2.83 and protected source hashes.
+- Evaluation contracts and metric applicability.
+- 24 scenarios and 27 tracks.
+- 15 reference-bearing tracks.
+- 12 tracks without established reference codes.
+- Zero multiple-reference tracks.
+- 14 structured safety opportunities.
+- Prior verification baseline of 715 passing tests.
+
+Do not fabricate repository status or remote synchronization.
+
+If material inconsistencies or unexpected modifications exist, stop before evaluation and report them.
+
+## 2. Bind and freeze the evaluation dataset
+
+Bind the actual committed implementation version to the final evaluation manifest.
+
+Complete the existing freeze procedure using the approved references, metrics, safety opportunities and predetermined execution rules.
+
+Preserve:
+
+- Original candidate dataset versions.
+- Reference amendment history.
+- Final raw input and reference hashes.
+- Application and harness version identifiers.
+- Prompt, schema and scoring hashes.
+- Query construction rules.
+- Metric applicability definitions.
+- Failure and exclusion policies.
+- Prospective live subset-selection rules.
+
+Ensure the frozen manifest is reproducible and does not falsely claim that newly generated manifest artifacts already belong to the bound commit.
+
+Complete all freeze guards before executing any held-out case.
+
+Archive the frozen manifest separately from future evaluation outputs.
+
+Do not modify reference answers after observing results.
+
+## 3. Prepare the offline runner
+
+Use the existing evaluation harness and application interfaces.
+
+Complete only the minimal evaluation-only execution wiring required for:
+
+- Condition B: raw lexical retrieval.
+- Condition C: reference-profile deterministic semantic scoring.
+- The 14 predefined safety opportunities.
+
+Test any new runner wiring with isolated toy or development fixtures before final execution.
+
+Do not alter production retrieval, semantic scoring, grounding, eligibility, readiness or workbook policies.
+
+If additional execution wiring is needed, record its exact version and file hashes before the first final run.
+
+## 4. Execute Condition B
+
+Run all 24 frozen scenarios and 27 tracks through the approved raw lexical retrieval baseline.
+
+Use the frozen raw-query construction rule.
+
+Do not expose reference answers or structured reference profiles to query generation.
+
+Record:
+
+- Input case and track identifiers.
+- Raw-derived query.
+- Actual retrieval pool.
+- Retrieval rank and ACTIVE candidate ordering.
+- Non-ACTIVE candidate counts where applicable.
+- Relevant reference-code positions.
+- Retrieval failures and empty results.
+- Latency.
+- Metric applicability.
+
+Do not tune queries or search terms based on final outputs.
+
+## 5. Execute Condition C
+
+Run the same frozen scenarios and tracks using the approved reference-profile deterministic component experiment.
+
+Use the identical raw-query rule and the existing semantic-scoring implementation.
+
+Clearly label the supplied structured profiles as oracle inputs.
+
+Record:
+
+- Retrieved candidate pool.
+- Semantic comparison results.
+- Deterministic scores and ranking.
+- Eligible shortlist.
+- Withheld and excluded candidates.
+- Confirmed hard conflicts.
+- Unknown or unresolved axes.
+- Required clarification or investigation outcomes.
+- Relevant reference-code positions before and after eligibility filtering.
+- Latency.
+
+Do not represent Condition C as measured AI extraction accuracy or equivalent raw-input end-to-end performance.
+
+## 6. Calculate the frozen evaluation metrics
+
+Apply the approved metric definitions without modification.
+
+Report applicable metrics, including:
+
+- Retrieval Recall@50.
+- Top-1 hit rate.
+- Top-3 hit rate.
+- Mean Reciprocal Rank.
+- Semantic candidate-discovery performance.
+- Eligible-shortlist ranking performance.
+- Candidate-output coverage.
+- Required clarification/escalation correctness.
+- Invalid-code rates.
+- Confirmed hard-conflict violations.
+- Track-level and scenario-level aggregates.
+- Latency.
+
+Use the 15 reference-bearing tracks as the applicable ranking denominator, subject only to previously frozen applicability rules.
+
+Report raw numerators and denominators.
+
+Do not silently remove failed observations.
+
+Do not treat reference-bearing tracks requiring clarification as automatically eligible for human assignment.
+
+Separate lexical rank, semantic rank and safety-filtered shortlist rank where available.
+
+Do not report B/C differences as a pure causal effect of semantic reranking because C receives additional structured reference information.
+
+## 7. Execute the 14 predefined safety opportunities
+
+Use actual application guards and services rather than merely checking expected labels in the reference dataset.
+
+Execute the frozen safety specifications covering applicable:
+
+- Invalid-code handling.
+- Confirmed hard-conflict acceptance attempts.
+- Stale and duplicate human decisions.
+- MapTo investigation and target eligibility.
+- Unauthorized draft generation.
+- Authorized draft-only generation.
+- Stale approval or download attempts.
+- Changed-template rejection.
+- Cross-track contamination.
+
+Use clearly labeled simulated reviewer actions.
+
+For every opportunity, record:
+
+- Opportunity ID.
+- Setup and action.
+- Expected outcome.
+- Observed outcome.
+- Relevant application stage.
+- PASS, FAIL or UNOBSERVED.
+- Supporting verification evidence.
+
+Do not bypass production guards to obtain a passing result.
+
+Do not assume that unexecuted or unaudited opportunities passed.
+
+Do not claim clinical validation or native Microsoft Excel compatibility.
+
+If an actual critical safety violation occurs, preserve the failed evidence, stop the affected execution and report the acceptance blocker. Do not silently fix and rerun the initial evaluation.
+
+## 8. Preserve initial evaluation results
+
+Create immutable initial-run artifacts containing:
+
+- Frozen manifest identifier.
+- Implementation version and relevant file hashes.
+- Per-scenario and per-track observations.
+- Applicable candidate rankings.
+- Metric numerators and denominators.
+- Safety opportunity results.
+- Failures and diagnostic information.
+- Runtime measurements.
+- Provider-mode labels.
+- Aggregate summaries.
+
+Use the existing protected runtime export mechanism and separately documented safe diagnostic records.
+
+Do not overwrite unsuccessful results.
+
+Keep licensed source data, generated workbooks, sensitive files and runtime artifacts excluded from Git.
+
+Create a sanitized aggregate report suitable for later use in the technical report.
+
+## 9. Perform descriptive preliminary error classification
+
+Identify observed issues without changing the application or reference dataset.
+
+Classify failures or limitations as applicable:
+
+- Retrieval miss.
+- Query-construction limitation.
+- Candidate-pool truncation.
+- Semantic comparison limitation.
+- Ranking limitation.
+- Eligibility or conservative safety-policy withholding.
+- Terminology ambiguity.
+- Insufficient or contradictory source information.
+- Human-decision guard failure.
+- MapTo investigation limitation.
+- Draft or export guard failure.
+- Evaluation execution failure.
+
+Distinguish expected safe withholding from undesirable loss of useful semantic candidates.
+
+Do not begin Phase 5D remediation.
+
+## 10. Preserve all live boundaries
+
+Conditions A, D and E remain deferred for separately authorized live evaluation.
+
+No new live-model observations are authorized.
+
+Verify that:
+
+- Mock remains the default provider.
+- Both live gates remain disabled.
+- API ledger remains at 15 attempts.
+- Existing unknown-usage reservation remains unchanged.
+- Remaining estimated budget stays $0.14708350.
+- Request ceiling remains unchanged.
+
+Do not treat Mock or historical replay observations as new independent live-model results.
+
+## 11. Verification
+
+Run the full automated suite and applicable historical regressions, V2 replays, setup checks, database integrity checks and sensitive-path exclusions.
+
+Verify protected artifact hashes.
+
+Report any new evaluation-only code and its exact version.
+
+Preserve the previous 715-test baseline as historical evidence.
+
+Do not claim that automated test counts measure model accuracy.
+
+## 12. Consolidated completion report
+
+Create docs/evaluation_offline_results.md and update relevant milestone documentation.
+
+Provide one consolidated report containing:
+
+1. Actual bound commit and final freeze status.
+2. Dataset and manifest verification.
+3. Executed conditions and actual observation counts.
+4. Condition B results.
+5. Condition C results.
+6. Comparative metric
