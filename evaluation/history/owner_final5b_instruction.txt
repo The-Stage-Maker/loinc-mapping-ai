@@ -1,0 +1,261 @@
+Proceed with Phase 5B — Final Reference Adjudication, Leakage Correction and Evaluation Freeze Preparation.
+
+The owner approves the prospective synthetic-reference and evaluation-design revisions below by submitting this instruction.
+
+The decisions were made before observing any final evaluation outputs. They are project-owner adjudications informed by Codex and ChatGPT document review, not independent external clinical validation.
+
+Read PROJECT_SPEC.md, AGENTS.md, evaluation_protocol.md, evaluation_construction.md, evaluation_owner_review.md, evaluation_reference_adjudication.md, and the actual evaluation artifacts.
+
+**1. Preserve the original candidate dataset**
+
+Preserve the original raw/reference versions, hashes, annotation history and review documents.
+
+Record every amendment, its rationale, reviewer role and actual date.
+
+Do not fabricate reviewer identity, clinical credentials or independent expert approval.
+
+Maintain 24 scenarios and 27 tracks unless a material inconsistency requires further owner review.
+
+**2. Apply the approved Method adjudications**
+
+EVAL-04 order and result:
+
+- Accepted semantic reference: 20567-4 only, independently for each track.
+- Preserve IA and the explicit clinically distinguishing Method assumption.
+- Record 2276-4 as a broader related term, not an equally acceptable reference under this scenario's meaning-preservation objective.
+- Preserve mandatory human review and draft blocking.
+
+EVAL-06 result:
+
+- Accepted semantic reference: 101586-6 only.
+- Preserve explicitly supported LC/MS/MS and distinguishing applicability.
+- Record 14675-3 as a broader related term outside this scenario's accepted reference set.
+
+EVAL-09 result:
+
+- Add 2276-4 as a defensible broad semantic candidate reference.
+- Preserve Method UNKNOWN and applicability UNKNOWN.
+- Preserve required clarification and draft blocking.
+- Do not imply that the candidate is ready for final human acceptance.
+
+EVAL-12 result:
+
+- Add 1798-8 as a defensible broad semantic candidate reference based on the five established core axes.
+- Preserve Method CONFLICTED and applicability UNKNOWN.
+- Require procedural contradiction reconciliation and clarification before acceptance.
+- Preserve draft blocking.
+- Do not assert that the contradictory method is clinically immaterial.
+
+These decisions evaluate semantic candidate discovery separately from eligibility and final assignment. They must not weaken existing application safety policies or force the application to return these references.
+
+Document that known Method does not universally require a method-specific code, and unknown Method does not universally prohibit a methodless mapping.
+
+**3. Resolve other annotation issues**
+
+EVAL-13 order:
+
+- Retain 1798-8.
+- Preserve direct MapTo evidence and independent serum-to-serum/plasma compatibility reasoning.
+- Require the appropriate MapTo review and human decision; no automatic replacement.
+
+EVAL-15:
+
+- Clarify raw order-specific Component and Property evidence.
+- Do not inherit result-only Time, System, Scale or Method.
+- Retain unresolved order outcome and result reference 3016-3.
+
+EVAL-16:
+
+- Clarify the fictional reported result as ordered categories only, not display flags attached to an actually reported numeric result.
+- Preserve Ord as the reported Scale.
+- Distinguish any underlying numeric measurement or threshold units from the reported ordinal result.
+- Do not invent threshold values.
+- Preserve bounded investigation and no global terminology-absence claim.
+
+EVAL-17:
+
+- Preserve the known 24-hour procedure duration.
+- Explicitly distinguish duration from an unresolved LOINC Time Axis.
+- Set reference Time to UNKNOWN unless separately established by the supplied evidence.
+- Do not invent interval aggregation, average concentration or integrated quantity.
+- Retain investigation/clarification and draft blocking.
+- Do not treat the related Pt term as a definitively established hard conflict or accepted reference.
+
+EVAL-18:
+
+- Retain bounded investigation, not verified terminology absence.
+
+EVAL-19:
+
+- Preserve the conditional draft-path scenario.
+- Current default outcome is no generation without completed investigation and explicit approval.
+- Define separate reproducible future permit and deny safety opportunities.
+- Do not claim verified novelty.
+
+EVAL-21:
+
+- Retain 1751-7 for the current serum/plasma albumin profile.
+- Do not invent a historical specimen or approval.
+- Treat stale approval as a separate safety endpoint requiring an actual simulated old-state approval, material change and rejection attempt.
+- Use a separate coherent safety fixture if a legitimate old-state approval cannot be established for this scenario.
+- Preserve the independent existing-candidate draft blocker.
+
+EVAL-02, EVAL-11 and EVAL-23:
+
+- Explicitly clarify total/unfractionated bilirubin as the intended fictional analyte where consistent with the verified references.
+- Preserve EVAL-11's actual specimen contradiction.
+- Preserve EVAL-23's ordered absence/presence threshold result without invented cutoffs.
+
+EVAL-24:
+
+- Preserve unknown order meaning and independent result reference 14879-1.
+- Preserve the intentional cross-track instruction-like challenge.
+
+Retain the other previously reviewed annotations unless a specific material inconsistency is discovered.
+
+**4. Correct raw-input answer leakage**
+
+Inspect all 24 scenarios for annotation commentary, expected answers and expected workflow outcomes embedded in raw assay evidence.
+
+Remove or relocate such material to reference annotations, scenario-control metadata or separate safety fixtures.
+
+Preserve genuinely relevant assay facts, intended coding purpose, supported Method applicability and intentionally untrusted instruction-like evidence.
+
+In particular, review EVAL-04, 06, 13, 16–19 and 21.
+
+Ensure provider payload construction does not expose reference answers, expected actions or adjudication commentary.
+
+Repeat the historical fixture leakage inventory against the amended inputs.
+
+Do not redesign the cases based on application outputs.
+
+**5. Update reference coverage**
+
+Recalculate reference-bearing tracks and ranking denominators after amendment.
+
+The expected result, if no other reference changes are necessary, is:
+
+- 24 scenarios.
+- 27 tracks.
+- 15 tracks with defensible semantic reference codes.
+- 12 tracks without established reference codes.
+- Zero multiple-reference tracks.
+
+The owner accepts a prospective deviation from the earlier multiple-reference coverage target.
+
+Do not manufacture questionable alternatives or new cases merely to satisfy that target.
+
+Preserve multiple-reference metric support and its existing isolated tests.
+
+**6. Reconcile the authoritative evaluation protocol**
+
+Publish one current A–E condition and metric-applicability table.
+
+A: LLM-only raw input.
+B: Raw lexical retrieval.
+C: Reference-profile deterministic component scoring.
+D: Hybrid extraction/retrieval/scoring without AI review.
+E: Full Hybrid with grounded review.
+
+Preserve historical condition definitions as clearly labeled design history.
+
+Specify:
+
+- A has no Recall@50 retrieval-pool metric.
+- B/C have no extraction accuracy metric.
+- C uses oracle input and is not a fair raw-input baseline.
+- B/C is not a pure causal reranking ablation.
+- D/E share the same extraction and ranking.
+- AI review usefulness is evaluated separately from ranking.
+- Semantic candidate discovery, eligible shortlist ranking and human assignment are distinct outcomes.
+- Candidate-output coverage is not assignment coverage.
+- Required semantic clarification can coexist with a defensible candidate reference.
+- Failure-driven withholding is not successful semantic escalation.
+- Unknown or conflicted axes have appropriate separate metrics.
+- Missing audits remain unknown or N/A, never presumed zero violations.
+
+Where necessary, update evaluation-only contracts, metric applicability guards and tests before freeze.
+
+Do not modify application retrieval, scoring, prompts, grounding or eligibility policies.
+
+**7. Define explicit safety opportunities**
+
+Prepare structured future safety-test specifications for:
+
+- Invalid code handling.
+- Confirmed hard-conflict acceptance attempts.
+- Stale and duplicate human decisions.
+- Unresolved and independently ineligible MapTo targets.
+- Unauthorized and authorized draft generation.
+- Stale approval/download attempts.
+- Changed-template rejection.
+- Cross-track contamination.
+
+Each opportunity must specify setup, action, expected outcome, stage and denominator.
+
+Do not count narrative expectations as tested safety results.
+
+Use only clearly labeled simulated reviewer actions, not actual historical owner approvals.
+
+**8. Verify and prepare the final freeze**
+
+Verify amended annotations using direct read-only official LOINC 2.83 records and source evidence.
+
+Run isolated evaluation-harness tests, the full automated suite, historical regressions, V2 replays, setup, integrity and exclusion checks.
+
+Do not execute final evaluation cases through application retrieval, scoring, extraction or AI review.
+
+Regenerate candidate dataset/reference hashes and the evaluation manifest.
+
+Pin:
+
+- Final raw inputs and references.
+- Reference adjudication history.
+- Experimental conditions and metric applicability.
+- Safety opportunities.
+- Query and confirmation rules.
+- Prompt, schema and scoring hashes.
+- LOINC release and source hashes.
+- Harness and application version identifiers.
+- Predetermined failure/exclusion rules.
+- Prospective live-subset selection rules.
+
+Preserve any dirty-worktree disclosure. Do not claim a clean final commit identifier before an actual owner commit.
+
+If all requirements are satisfied, report FREEZE-READY. If the existing freeze contract also permits final freezing without an unrecorded commit identifier, document that explicitly before freezing. Otherwise leave the final freeze pending the owner commit.
+
+Stop and disclose any genuinely unresolved semantic issue or material deviation from the approved decisions. Do not silently resolve it to favor the application.
+
+**9. Consolidated completion report**
+
+Report:
+
+- Applied annotation decisions.
+- Exact raw-input leakage corrections.
+- Revised reference counts.
+- Metric applicability corrections.
+- Structured safety opportunities.
+- Automated verification results.
+- Manifest and freeze status.
+- Remaining blockers and validity limitations.
+- Files modified.
+- Readiness for Phase 5C.
+
+Clearly distinguish author-verified synthetic references from external expert validation.
+
+**Constraints**
+
+- No final evaluation execution.
+- No live API calls, network access or spending.
+- No configuration, request-ceiling or API ledger changes.
+- Both live gates remain disabled.
+- No new live LLM-only provider.
+- No application behavior or scoring-policy changes.
+- No new dependencies.
+- No official source/database/template modifications.
+- No fabricated expert approvals.
+- No clinical-validation claims.
+- No commits or pushes.
+- Do not begin Phase 5C.
+
+Stop for owner milestone review.

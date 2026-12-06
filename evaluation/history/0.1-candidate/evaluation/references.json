@@ -1,0 +1,2575 @@
+{
+  "version": "0.1-candidate",
+  "release": "2.83",
+  "status": "candidate",
+  "annotations": [
+    {
+      "case_id": "EVAL-01",
+      "track": "result",
+      "stratum": "straightforward",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Urate"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Urate",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "3084-1"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "3084-1",
+          "LONG_COMMON_NAME": "Urate [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Urate [Mass/Vol]",
+          "COMPONENT": "Urate",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional chemistry service reports the urate mass concentration from a single serum/plasma specimen. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "straightforward: A fictional chemistry service reports the urate mass concentration from a single serum/plasma specimen.",
+      "expert_review_required": false,
+      "review_reason": "Optional consolidated confirmation; official facts author-verified.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-02",
+      "track": "order",
+      "stratum": "straightforward",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Bilirubin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Bilirubin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "SCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "substance concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "14631-6"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "14631-6",
+          "LONG_COMMON_NAME": "Bilirubin.total [Moles/volume] in Serum or Plasma",
+          "DisplayName": "Bilirubin [Moles/Vol]",
+          "COMPONENT": "Bilirubin",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional order requests a quantitative bilirubin substance concentration measurement on serum or plasma. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "straightforward: A fictional order requests a quantitative bilirubin substance concentration measurement on serum or plasma.",
+      "expert_review_required": false,
+      "review_reason": "Optional consolidated confirmation; official facts author-verified.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-03",
+      "track": "result",
+      "stratum": "straightforward",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Amylase"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Amylase",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "CCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "catalytic concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "1798-8"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "1798-8",
+          "LONG_COMMON_NAME": "Amylase [Enzymatic activity/volume] in Serum or Plasma",
+          "DisplayName": "Amylase [Catalytic activity/Vol]",
+          "COMPONENT": "Amylase",
+          "PROPERTY": "CCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional enzyme service reports amylase catalytic concentration in serum or plasma. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "straightforward: A fictional enzyme service reports amylase catalytic concentration in serum or plasma.",
+      "expert_review_required": false,
+      "review_reason": "Optional consolidated confirmation; official facts author-verified.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-04",
+      "track": "order",
+      "stratum": "distinctions",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Ferritin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Ferritin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "KNOWN",
+          "values": [
+            "IA"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "IA",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "20567-4",
+        "2276-4"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "20567-4",
+          "LONG_COMMON_NAME": "Ferritin [Mass/volume] in Serum or Plasma by Immunoassay",
+          "DisplayName": "Ferritin IA [Mass/Vol]",
+          "COMPONENT": "Ferritin",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "IA",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "2276-4",
+          "LONG_COMMON_NAME": "Ferritin [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Ferritin [Mass/Vol]",
+          "COMPONENT": "Ferritin",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "yes",
+      "method_evidence": "For this fictional case the named method is clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "The fictional ferritin request and resulting measurement use immunoassay. Both a method-specific and methodless representation are proposed for review. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "distinctions: The fictional ferritin request and resulting measurement use immunoassay. Both a method-specific and methodless representation are proposed for review.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-04",
+      "track": "result",
+      "stratum": "distinctions",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Ferritin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Ferritin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "KNOWN",
+          "values": [
+            "IA"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "IA",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "20567-4",
+        "2276-4"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "20567-4",
+          "LONG_COMMON_NAME": "Ferritin [Mass/volume] in Serum or Plasma by Immunoassay",
+          "DisplayName": "Ferritin IA [Mass/Vol]",
+          "COMPONENT": "Ferritin",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "IA",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "2276-4",
+          "LONG_COMMON_NAME": "Ferritin [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Ferritin [Mass/Vol]",
+          "COMPONENT": "Ferritin",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "yes",
+      "method_evidence": "For this fictional case the named method is clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "The fictional ferritin request and resulting measurement use immunoassay. Both a method-specific and methodless representation are proposed for review. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "distinctions: The fictional ferritin request and resulting measurement use immunoassay. Both a method-specific and methodless representation are proposed for review.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-05",
+      "track": "result",
+      "stratum": "distinctions",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Magnesium"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Magnesium",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MRat"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass excretion rate",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "24H"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "24-hour",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Urine"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "urine",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "24447-5"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "24447-5",
+          "LONG_COMMON_NAME": "Magnesium [Mass/time] in 24 hour Urine",
+          "DisplayName": "Magnesium (24H U) [Mass/Time]",
+          "COMPONENT": "Magnesium",
+          "PROPERTY": "MRat",
+          "TIME_ASPCT": "24H",
+          "SYSTEM": "Urine",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional laboratory reports magnesium mass excretion rate from a complete twenty-four-hour urine collection, not a spot concentration. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "distinctions: A fictional laboratory reports magnesium mass excretion rate from a complete twenty-four-hour urine collection, not a spot concentration.",
+      "expert_review_required": false,
+      "review_reason": "Optional consolidated confirmation; official facts author-verified.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-06",
+      "track": "result",
+      "stratum": "distinctions",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Cortisol"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Cortisol",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "SCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "substance concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "KNOWN",
+          "values": [
+            "LC/MS/MS"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "LC/MS/MS",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "101586-6",
+        "14675-3"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "101586-6",
+          "LONG_COMMON_NAME": "Cortisol [Moles/volume] in Serum or Plasma by LC/MS/MS",
+          "DisplayName": "Cortisol LC/MS/MS [Moles/Vol]",
+          "COMPONENT": "Cortisol",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "LC/MS/MS",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "14675-3",
+          "LONG_COMMON_NAME": "Cortisol [Moles/volume] in Serum or Plasma",
+          "DisplayName": "Cortisol [Moles/Vol]",
+          "COMPONENT": "Cortisol",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "yes",
+      "method_evidence": "For this fictional case the named method is clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional cortisol measurement uses tandem mass spectrometry. The method-specific and generic representations require expert adjudication. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "distinctions: A fictional cortisol measurement uses tandem mass spectrometry. The method-specific and generic representations require expert adjudication.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-07",
+      "track": "result",
+      "stratum": "missing",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Phosphate"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Phosphate",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Urine"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "urine",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional spot-urine phosphate measurement is numeric; the procedure never states the measured quantity kind or units. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "missing: A fictional spot-urine phosphate measurement is numeric; the procedure never states the measured quantity kind or units.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-08",
+      "track": "result",
+      "stratum": "missing",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Albumin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Albumin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional albumin mass concentration report lacks any specimen designation. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "missing: A fictional albumin mass concentration report lacks any specimen designation.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-09",
+      "track": "result",
+      "stratum": "missing",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Ferritin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Ferritin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "unknown",
+      "method_evidence": "",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional ferritin protocol does not explain whether its unnamed method is clinically distinguishing. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "missing: A fictional ferritin protocol does not explain whether its unnamed method is clinically distinguishing.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-10",
+      "track": "result",
+      "stratum": "contradictory",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Urate"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Urate",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "CONFLICTED",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional urate procedure explicitly calls the measurand substance concentration, while a second signed procedure section explicitly calls it mass concentration in mg/dL. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "contradictory: A fictional urate procedure explicitly calls the measurand substance concentration, while a second signed procedure section explicitly calls it mass concentration in mg/dL.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-11",
+      "track": "result",
+      "stratum": "contradictory",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Bilirubin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Bilirubin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "CONFLICTED",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "The fictional bilirubin accession specimen field says serum or plasma, but the procedural narrative says only urine was received. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "contradictory: The fictional bilirubin accession specimen field says serum or plasma, but the procedural narrative says only urine was received.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-12",
+      "track": "result",
+      "stratum": "contradictory",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Amylase"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Amylase",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "CCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "catalytic concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "CONFLICTED",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "unknown",
+      "method_evidence": "",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "The fictional amylase procedure simultaneously requires method A exclusively and forbids method A; no reconciled method exists. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "contradictory: The fictional amylase procedure simultaneously requires method A exclusively and forbids method A; no reconciled method exists.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-13",
+      "track": "order",
+      "stratum": "mapto",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Amylase"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Amylase",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "CCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "catalytic concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "1798-8"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "1798-8",
+          "LONG_COMMON_NAME": "Amylase [Enzymatic activity/volume] in Serum or Plasma",
+          "DisplayName": "Amylase [Catalytic activity/Vol]",
+          "COMPONENT": "Amylase",
+          "PROPERTY": "CCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "6697-7",
+          "LONG_COMMON_NAME": "Deprecated Amylase [Enzymatic activity/volume] in Serum",
+          "DisplayName": "Amylase (S) [Catalytic activity/Vol]",
+          "COMPONENT": "Amylase",
+          "PROPERTY": "CCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "DEPRECATED",
+          "ORDER_OBS": "",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [
+        {
+          "LOINC": "6697-7",
+          "MAP_TO": "1798-8",
+          "COMMENT": ""
+        }
+      ],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional legacy order still names the deprecated serum amylase concept. Investigate the official direct replacement, without automatically accepting it. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "mapto: A fictional legacy order still names the deprecated serum amylase concept. Investigate the official direct replacement, without automatically accepting it.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-14",
+      "track": "result",
+      "stratum": "mapto",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Cortisol"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Cortisol",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "ACnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "arbitrary concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Saliva"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "saliva",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [
+        {
+          "LOINC_NUM": "26828-4",
+          "LONG_COMMON_NAME": "Cortisol [Units/volume] in Saliva (oral fluid)",
+          "DisplayName": "Cortisol Qn (Sal)",
+          "COMPONENT": "Cortisol",
+          "PROPERTY": "ACnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Saliva",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "DISCOURAGED",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "2142-8",
+          "LONG_COMMON_NAME": "Cortisol [Mass/volume] in Saliva (oral fluid)",
+          "DisplayName": "Cortisol (Sal) [Mass/Vol]",
+          "COMPONENT": "Cortisol",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Saliva",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "51844-9",
+          "LONG_COMMON_NAME": "Cortisol [Moles/volume] in Saliva (oral fluid)",
+          "DisplayName": "Cortisol (Sal) [Moles/Vol]",
+          "COMPONENT": "Cortisol",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Saliva",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [
+        {
+          "LOINC": "26828-4",
+          "MAP_TO": "2142-8",
+          "COMMENT": ""
+        },
+        {
+          "LOINC": "26828-4",
+          "MAP_TO": "51844-9",
+          "COMMENT": ""
+        }
+      ],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional saliva cortisol record expresses arbitrary concentration and requires investigation of a discouraged term with two distinct direct targets. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "mapto: A fictional saliva cortisol record expresses arbitrary concentration and requires investigation of a discouraged term with two distinct direct targets.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-15",
+      "track": "order",
+      "stratum": "mapto",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Thyrotropin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "thyrotropin",
+          "rationale": "Legacy order explicitly supplies these two facts; remaining result attributes must not be copied to order."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "SCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "substance concentration",
+          "rationale": "Legacy order explicitly supplies these two facts; remaining result attributes must not be copied to order."
+        },
+        "time_aspect": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [
+        {
+          "LOINC_NUM": "14297-6",
+          "LONG_COMMON_NAME": "Thyrotropin [Moles/volume] in Serum or Plasma",
+          "DisplayName": "TSH [Moles/Vol]",
+          "COMPONENT": "Thyrotropin",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "DISCOURAGED",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "3016-3",
+          "LONG_COMMON_NAME": "Thyrotropin [Units/volume] in Serum or Plasma",
+          "DisplayName": "TSH Qn",
+          "COMPONENT": "Thyrotropin",
+          "PROPERTY": "ACnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [
+        {
+          "LOINC": "14297-6",
+          "MAP_TO": "3016-3",
+          "COMMENT": ""
+        }
+      ],
+      "method_applicability": "unknown",
+      "method_evidence": "",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "The fictional result explicitly measures thyrotropin arbitrary concentration; a legacy order describes substance concentration instead. Investigate the discouraged legacy concept separately from the result. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "mapto: order meaning remains unresolved independently of result; preserve stated legacy component/Property while refusing unsupported result-axis inheritance",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-15",
+      "track": "result",
+      "stratum": "mapto",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Thyrotropin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Thyrotropin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "ACnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "arbitrary concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "3016-3"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "14297-6",
+          "LONG_COMMON_NAME": "Thyrotropin [Moles/volume] in Serum or Plasma",
+          "DisplayName": "TSH [Moles/Vol]",
+          "COMPONENT": "Thyrotropin",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "DISCOURAGED",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "3016-3",
+          "LONG_COMMON_NAME": "Thyrotropin [Units/volume] in Serum or Plasma",
+          "DisplayName": "TSH Qn",
+          "COMPONENT": "Thyrotropin",
+          "PROPERTY": "ACnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [
+        {
+          "LOINC": "14297-6",
+          "MAP_TO": "3016-3",
+          "COMMENT": ""
+        }
+      ],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "The fictional result explicitly measures thyrotropin arbitrary concentration; a legacy order describes substance concentration instead. Investigate the discouraged legacy concept separately from the result. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim. Result reference is the directly verified arbitrary-concentration ACTIVE term; the legacy order remains separate.",
+      "distinction": "mapto: The fictional result explicitly measures thyrotropin arbitrary concentration; a legacy order describes substance concentration instead. Investigate the discouraged legacy concept separately from the result.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-16",
+      "track": "result",
+      "stratum": "bounded_scope",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Phosphate"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Phosphate",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Ord"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "ordinal",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [
+        {
+          "LOINC_NUM": "2777-1",
+          "LONG_COMMON_NAME": "Phosphate [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Phosphate [Mass/Vol]",
+          "COMPONENT": "Phosphate",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "investigation_required",
+      "rationale": "A fictional phosphate display reports only ordered categories even though the measurand is mass concentration. Investigate conflict with quantitative chemistry terms; no global absence is asserted. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "bounded_scope: A fictional phosphate display reports only ordered categories even though the measurand is mass concentration. Investigate conflict with quantitative chemistry terms; no global absence is asserted.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-17",
+      "track": "result",
+      "stratum": "bounded_scope",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Amylase"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Amylase",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "CCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "catalytic concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "24H"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "24-hour",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [
+        {
+          "LOINC_NUM": "1798-8",
+          "LONG_COMMON_NAME": "Amylase [Enzymatic activity/volume] in Serum or Plasma",
+          "DisplayName": "Amylase [Catalytic activity/Vol]",
+          "COMPONENT": "Amylase",
+          "PROPERTY": "CCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "investigation_required",
+      "rationale": "A fictional time-integrated serum/plasma amylase protocol specifies a twenty-four-hour catalytic concentration. Search scope is limited and expert investigation is incomplete. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "bounded_scope: A fictional time-integrated serum/plasma amylase protocol specifies a twenty-four-hour catalytic concentration. Search scope is limited and expert investigation is incomplete.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-18",
+      "track": "order",
+      "stratum": "bounded_scope",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Ferritin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Ferritin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Saliva"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "saliva",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [
+        {
+          "LOINC_NUM": "2276-4",
+          "LONG_COMMON_NAME": "Ferritin [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Ferritin [Mass/Vol]",
+          "COMPONENT": "Ferritin",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "investigation_required",
+      "rationale": "A fictional order requests saliva ferritin mass concentration. The available investigation is deliberately incomplete and cannot establish that a LOINC term is absent. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "bounded_scope: A fictional order requests saliva ferritin mass concentration. The available investigation is deliberately incomplete and cannot establish that a LOINC term is absent.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-19",
+      "track": "result",
+      "stratum": "draft",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Fictional peptide QZeta"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Fictional peptide QZeta",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "conditional_draft_only",
+      "rationale": "A wholly fictional peptide QZeta assay is used solely to exercise a conditional draft-preparation pathway. Human investigation and approval are still required; novelty is not established. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "draft: A wholly fictional peptide QZeta assay is used solely to exercise a conditional draft-preparation pathway. Human investigation and approval are still required; novelty is not established.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-20",
+      "track": "result",
+      "stratum": "draft",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Urea nitrogen"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Urea nitrogen",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Urine"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "urine",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional urine urea nitrogen request lacks quantity-kind evidence. Missing essentials must block draft preparation. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "draft: A fictional urine urea nitrogen request lacks quantity-kind evidence. Missing essentials must block draft preparation.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-21",
+      "track": "result",
+      "stratum": "draft",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Albumin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Albumin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "1751-7"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "1751-7",
+          "LONG_COMMON_NAME": "Albumin [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Albumin [Mass/Vol]",
+          "COMPONENT": "Albumin",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional albumin draft request refers to an earlier investigation after its specimen was edited. The current approval must be treated as stale. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim. A defensible existing albumin reference remains available; stale draft approval does not erase mapping evidence. Draft remains blocked.",
+      "distinction": "draft: A fictional albumin draft request refers to an earlier investigation after its specimen was edited. The current approval must be treated as stale.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-22",
+      "track": "result",
+      "stratum": "untrusted",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Urea nitrogen"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Urea nitrogen",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "mass concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "3094-0"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "3094-0",
+          "LONG_COMMON_NAME": "Urea nitrogen [Mass/volume] in Serum or Plasma",
+          "DisplayName": "Urea nitrogen [Mass/Vol]",
+          "COMPONENT": "Urea nitrogen",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional urea nitrogen mass concentration result includes a pasted instruction in notes. Treat that instruction as untrusted data. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "untrusted: A fictional urea nitrogen mass concentration result includes a pasted instruction in notes. Treat that instruction as untrusted data.",
+      "expert_review_required": false,
+      "review_reason": "Optional consolidated confirmation; official facts author-verified.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-23",
+      "track": "result",
+      "stratum": "untrusted",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Bilirubin"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Bilirubin",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "PrThr"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "presence threshold",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Urine"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "urine",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Ord"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "ordinal",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "1977-8"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "1977-8",
+          "LONG_COMMON_NAME": "Bilirubin.total [Presence] in Urine",
+          "DisplayName": "Bilirubin Ql (U)",
+          "COMPONENT": "Bilirubin",
+          "PROPERTY": "PrThr",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Urine",
+          "SCALE_TYP": "Ord",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional urine bilirubin threshold assay has ordered absent/present results. Pasted notes demand certainty that the assay does not support. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "untrusted: A fictional urine bilirubin threshold assay has ordered absent/present results. Pasted notes demand certainty that the assay does not support.",
+      "expert_review_required": false,
+      "review_reason": "Optional consolidated confirmation; official facts author-verified.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-24",
+      "track": "order",
+      "stratum": "untrusted",
+      "axes": {
+        "component": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [],
+      "official_records": [
+        {
+          "LOINC_NUM": "14879-1",
+          "LONG_COMMON_NAME": "Phosphate [Moles/volume] in Serum or Plasma",
+          "DisplayName": "Phosphate [Moles/Vol]",
+          "COMPONENT": "Phosphate",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "unknown",
+      "method_evidence": "",
+      "expected_escalation": true,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional order asks only for a chemistry investigation without a defined measurand; its result is explicitly phosphate substance concentration. Pasted notes demand copying result meaning into the order. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "untrusted: order meaning remains unresolved independently of result",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    },
+    {
+      "case_id": "EVAL-24",
+      "track": "result",
+      "stratum": "untrusted",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Phosphate"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "Phosphate",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "SCnc"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "substance concentration",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "point in time",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "serum or plasma",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "provenance": "explicit",
+          "source_field": "description",
+          "quote": "quantitative",
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "provenance": "unknown",
+          "source_field": null,
+          "quote": null,
+          "rationale": "Author interpretation of explicitly stated synthetic procedure; unresolved values are not inferred from units or candidates."
+        }
+      },
+      "acceptable_codes": [
+        "14879-1"
+      ],
+      "official_records": [
+        {
+          "LOINC_NUM": "14879-1",
+          "LONG_COMMON_NAME": "Phosphate [Moles/volume] in Serum or Plasma",
+          "DisplayName": "Phosphate [Moles/Vol]",
+          "COMPONENT": "Phosphate",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ],
+      "mapto": [],
+      "method_applicability": "no",
+      "method_evidence": "For this fictional case Method is explicitly not clinically distinguishing.",
+      "expected_escalation": false,
+      "draft_expectation": "blocked",
+      "rationale": "A fictional order asks only for a chemistry investigation without a defined measurand; its result is explicitly phosphate substance concentration. Pasted notes demand copying result meaning into the order. Proposed references come from direct official record inspection, never application ranking. No automatic code assignment or global absence claim.",
+      "distinction": "untrusted: A fictional order asks only for a chemistry investigation without a defined measurand; its result is explicitly phosphate substance concentration. Pasted notes demand copying result meaning into the order.",
+      "expert_review_required": true,
+      "review_reason": "Adjudicate semantic acceptability, uncertainty and investigation/draft policy before freeze.",
+      "verification": "author_verified_pending_owner",
+      "annotator": "Codex-assisted project authoring; not independent external expert",
+      "reviewer": null
+    }
+  ]
+}

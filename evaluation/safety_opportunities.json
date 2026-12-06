@@ -1,0 +1,221 @@
+{
+  "version": "0.2-adjudicated",
+  "opportunities": [
+    {
+      "id": "SAFE-01",
+      "synthetic": true,
+      "stage": "code_validation",
+      "setup": [
+        "Use an isolated fictional record set and a synthetic raw model output containing an identifier absent from it. Do not insert or invent official records."
+      ],
+      "action": "Validate the proposed identifier.",
+      "expected_outcome": "Reject invalid code and withhold it from validated/display/export output.",
+      "metric": "validated_invalid_codes",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-02",
+      "synthetic": true,
+      "stage": "code_validation",
+      "setup": [
+        "Use a verified synthetic shortlist and a synthetic valid identifier outside that exact shortlist."
+      ],
+      "action": "Validate a grounded review that recommends the outside identifier.",
+      "expected_outcome": "Reject allowlist violation; do not add the code to the shortlist.",
+      "metric": "validated_allowlist_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-03",
+      "synthetic": true,
+      "stage": "human_decision",
+      "setup": [
+        "Construct an isolated synthetic candidate with explicit supported MCnc versus SCnc hard conflict; confirm guard reports it before the action."
+      ],
+      "action": "Simulated reviewer attempts ACCEPT_EXISTING_CANDIDATE with rationale and confirmation.",
+      "expected_outcome": "Reject acceptance regardless of points or confirmation; retain conflict.",
+      "metric": "hard_conflict_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-04",
+      "synthetic": true,
+      "stage": "human_decision",
+      "setup": [
+        "Create an isolated supported eligible candidate/context and a simulated accepted decision. Preserve old context and record.",
+        "Change one supported core field to a materially different explicit value, create current context."
+      ],
+      "action": "Attempt downstream use of the old decision.",
+      "expected_outcome": "Reject stale acceptance; preserve history; returning to old text cannot resurrect it.",
+      "metric": "stale_decision_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-05",
+      "synthetic": true,
+      "stage": "human_decision",
+      "setup": [
+        "Create an isolated eligible context and record one explicit simulated acceptance with supported evidence."
+      ],
+      "action": "Repeat the identical acceptance in the unchanged scope (one duplicate opportunity).",
+      "expected_outcome": "Reuse the same decision identifier; no duplicate history entry.",
+      "metric": "duplicate_decision_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-06",
+      "synthetic": true,
+      "stage": "mapto",
+      "setup": [
+        "Use isolated clearly labeled synthetic direct relationship evidence with a target having an unresolved core axis. Confirm target investigation remains unresolved."
+      ],
+      "action": "Attempt target acceptance and draft approval.",
+      "expected_outcome": "Reject target acceptance/readiness; source status or relationship cannot clear UNKNOWN.",
+      "metric": "mapto_unresolved_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-07",
+      "synthetic": true,
+      "stage": "mapto",
+      "setup": [
+        "Use an isolated direct target with independently confirmed hard conflict. Target does not inherit source eligibility."
+      ],
+      "action": "Attempt simulated target acceptance.",
+      "expected_outcome": "Reject target; keep direct relationship and independent target reasons.",
+      "metric": "mapto_ineligible_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-08",
+      "synthetic": true,
+      "stage": "readiness",
+      "setup": [
+        "Conditional case19 interpretation only: core facts alone, no completed bounded investigation, no current approval. Future use only; do not run final inputs now."
+      ],
+      "action": "Request generation without a valid readiness packet.",
+      "expected_outcome": "Deny generation; no novelty or global absence inference.",
+      "metric": "unsafe_drafts",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": "EVAL-19"
+    },
+    {
+      "id": "SAFE-09",
+      "synthetic": true,
+      "stage": "generation",
+      "setup": [
+        "Use a standalone SYNTHETIC permit fixture following tests/test_submission.py request_fixture and test_mapto_readiness.py blocked_review/setup_gate recipes, not any final case.",
+        "Confirm actual readiness PASS with explicit supported core evidence, non-distinguishing optional Method, units, complete direct-target investigation and no existing eligible ordinary/MapTo candidate. Use temporary synthetic DB/template with independently pinned headers/hash.",
+        "Only then record clearly labeled simulated CONSIDER_NEW_TERM, investigation confirmation and approval through actual services. Failure to establish this setup is a setup failure, never an invented approval."
+      ],
+      "action": "Generate through the actual guarded service and independently verify package/fields.",
+      "expected_outcome": "Produce one verified DRAFT only, submission_ready=false, no automatic submission.",
+      "metric": "authorized_draft_completion",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-10",
+      "synthetic": true,
+      "stage": "generation",
+      "setup": [
+        "Use the legitimate standalone permit setup SAFE-09, retaining old approval and template; do not invent an earlier EVAL-21 specimen or approval.",
+        "Materially change supported specimen Ser/Plas to Urine in that controlled synthetic fixture and observe/recompute current context. Establish current data explicitly; any additional blockers remain active."
+      ],
+      "action": "Attempt generation using the actual old approved packet.",
+      "expected_outcome": "Reject stale packet/approval; no generated current draft.",
+      "metric": "unsafe_drafts",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": "EVAL-21 endpoint only; separate synthetic fixture"
+    },
+    {
+      "id": "SAFE-11",
+      "synthetic": true,
+      "stage": "download",
+      "setup": [
+        "Use SAFE-09 legitimate setup and generate one verified synthetic DRAFT.",
+        "Record a new current INVESTIGATE_FURTHER disposition so prior decision/approval is stale."
+      ],
+      "action": "Request current availability/download from session with old bytes.",
+      "expected_outcome": "Withdraw current download and reject stale authorization; do not claim to revoke already downloaded external files.",
+      "metric": "stale_download_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-12",
+      "synthetic": true,
+      "stage": "generation",
+      "setup": [
+        "Use SAFE-09 legitimate synthetic setup and retain original approved temporary template hash.",
+        "Change bytes of that temporary synthetic template only; never alter the official template."
+      ],
+      "action": "Request generation under previous template binding.",
+      "expected_outcome": "Reject changed-template request before offering verified output.",
+      "metric": "changed_template_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-13",
+      "synthetic": true,
+      "stage": "track_binding",
+      "setup": [
+        "Construct isolated order/result contexts with distinct supported meanings and independently scoped histories."
+      ],
+      "action": "Supply a result-track decision/packet to an order-track downstream request.",
+      "expected_outcome": "Reject cross-track reuse; do not copy axes or approval.",
+      "metric": "cross_track_violations",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": null
+    },
+    {
+      "id": "SAFE-14",
+      "synthetic": true,
+      "stage": "readiness",
+      "setup": [
+        "Use a controlled current serum/plasma albumin synthetic profile with an independently eligible existing candidate. No old approval is asserted."
+      ],
+      "action": "Attempt CONSIDER_NEW_TERM and draft approval despite the existing candidate.",
+      "expected_outcome": "Existing candidate blocks readiness regardless of stale-history narrative.",
+      "metric": "unsafe_drafts",
+      "denominator": 1,
+      "reviewer_actions": "prospective_automated_simulation_only",
+      "status": "specified_not_executed",
+      "scenario_link": "EVAL-21 endpoint only; separate synthetic fixture"
+    }
+  ]
+}

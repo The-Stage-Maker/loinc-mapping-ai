@@ -1,0 +1,513 @@
+{
+  "purpose": "Construction-time leakage inventory; not final application evaluation",
+  "historical_files": [
+    {
+      "path": "demo_data/README.md",
+      "sha256": "e310feda42d076726cc6f4a3e2da4cd412e284d702236e5456093d41a20e2a4c"
+    },
+    {
+      "path": "demo_data/extraction_cases.json",
+      "sha256": "7cbba18153b94bb4456047febc63d2cc149a1dd8e0d62271e1b4f3caa44aa4d7"
+    },
+    {
+      "path": "demo_data/live_extraction_smoke_plan.json",
+      "sha256": "f73e8016478dcf1dcff2ba129ad098e998e37df6e4a3f1c0ca5a22d28fc7ead6"
+    },
+    {
+      "path": "docs/candidate_review_preflight_results.json",
+      "sha256": "d63e85e127293e213991c45ba6491db0b2aa48acce6304a9a63fcf49c1001241"
+    },
+    {
+      "path": "docs/candidate_review_smoke_results.json",
+      "sha256": "697c72c46521413ed9667478a9db5c32b44a9593d7af9be25be9aeefc447718f"
+    },
+    {
+      "path": "docs/catalog_review_v2_preflight_results.json",
+      "sha256": "3b4fe86b6999e260f13639b8f0b44bd41528422473929bb6f1e5ed9c70aee30d"
+    },
+    {
+      "path": "docs/catalog_v2_final_verification_plan.json",
+      "sha256": "b4a1c28a66ec0ac6fbe79b8907915559152803dfcd42aeec1a8de136d08e586b"
+    },
+    {
+      "path": "docs/extraction_schema.json",
+      "sha256": "d1335957628844d09ce0fcf45327e983a14bf691ba58c2f9473f1a6c0b1f7398"
+    },
+    {
+      "path": "docs/extraction_smoke_results.json",
+      "sha256": "a2c3ff6479058a1f419063ab81e38b67ab543609d60f015c582fec97f55637aa"
+    },
+    {
+      "path": "docs/grounding_context_size_audit.json",
+      "sha256": "40fb075a95343d254888bf1d56fdfc8f07f4ce05edf49c3568a2632191f7ba79"
+    },
+    {
+      "path": "docs/ooxml_compatibility_assessment.json",
+      "sha256": "ebd688733c53bfe4def7671bdc5973e4b1887fefcda1a1ef99cd657f24d71279"
+    },
+    {
+      "path": "docs/openai_candidate_review_diagnostic_repeat.json",
+      "sha256": "469c53d2d03dbd59ccb065d0b9292131087d07a01c23ce38aab21726239067f4"
+    },
+    {
+      "path": "docs/openai_candidate_review_live_positive.json",
+      "sha256": "2fed62510014a75df3f3edb4e949830843aaf83d67517df2661db3e5349398da"
+    },
+    {
+      "path": "docs/openai_candidate_review_schema.json",
+      "sha256": "9c166ae66009806d95af169a65e977f1f10a647686d92f98cd1ab00d1c52cfab"
+    },
+    {
+      "path": "docs/openai_catalog_v2_instruction_live.json",
+      "sha256": "0917ffc154b218337fa4c899795c4394f119c9159c0fae3d9103a28ca652d1db"
+    },
+    {
+      "path": "docs/openai_catalog_v2_live_positive.json",
+      "sha256": "5a40c310aca5f7ef6f63ff419c81791432a55bfee57a862a4a1a9407ccd387bb"
+    },
+    {
+      "path": "docs/openai_catalog_v2_multiple_live.json",
+      "sha256": "4b6c182d9c55a912fb2588afe462d93fdcdd2ab7734702a6eb97ce1ecc7f107f"
+    },
+    {
+      "path": "docs/openai_live_smoke_results.json",
+      "sha256": "8dd61904d833ae61ca2e1867ced9696b9c98465598f627a8d6572afe4dda958c"
+    },
+    {
+      "path": "docs/openai_transport_schema.json",
+      "sha256": "75eb138e4e597bf1b45e31432e54034ed1ace2da6b755c75ddacf1586aa92d1c"
+    },
+    {
+      "path": "docs/potassium_mapto_investigation.json",
+      "sha256": "06909590ccb4f0b4fb8380ac41afa2e0b6299566f3eaadc8a31fc0da9ed552d0"
+    },
+    {
+      "path": "docs/potassium_retrieval_investigation.json",
+      "sha256": "83ef37fc4f821cdc5e8598c93e8b198487e75ac4efa3ce531cddf9f25fe699f9"
+    },
+    {
+      "path": "docs/release_reference.json",
+      "sha256": "47b18ca5aeaa339c4b1f2ce6be9ed11c2069988431af25a050fe88711999b4fc"
+    },
+    {
+      "path": "docs/retrieval_smoke_results.json",
+      "sha256": "aa2cb8c26a43df493bd7ce828267ca14685a4113737632fe333e0cfb119e47f7"
+    },
+    {
+      "path": "docs/scoring_smoke_results.json",
+      "sha256": "274507017908f1eabf3c0080db24da1a4bbbae312946152f3a37ac431564de4a"
+    },
+    {
+      "path": "docs/submission_template_inspection.json",
+      "sha256": "e8602b7d1e0f65e18491484bc479aeeb34ed2b0388bb40649330cfdda60396ec"
+    },
+    {
+      "path": "docs/workbook_template_inspection.json",
+      "sha256": "2adaa0dc506e85715c4b522ec0b68c012802de38e4f76159ac96f3406e8579c9"
+    },
+    {
+      "path": "prompts/README.md",
+      "sha256": "fd54080c6477d8fb8a134add09448e8e4302053961c291501d0756b9753540e3"
+    },
+    {
+      "path": "prompts/candidate_review_v1.txt",
+      "sha256": "6ba49f096d2fea8b8a97dd98d96490caae5b99d7341520d85ec79317d38a117c"
+    },
+    {
+      "path": "prompts/candidate_review_v2.txt",
+      "sha256": "2b5abeab0fad01f1bc034826efb71dc9313ff7c01eebe0bda39e09f1667d24a9"
+    },
+    {
+      "path": "prompts/semantic_extraction_v1.txt",
+      "sha256": "e916be962c4c856558fdce29dbc4d209adf2e8b89bffc607872490823539750e"
+    },
+    {
+      "path": "scripts/build_loinc_db.py",
+      "sha256": "66e21efa3730251e07812aa9916fa74f40766195d4eb4abe7c8dca1644708c99"
+    },
+    {
+      "path": "scripts/candidate_review_preflight.py",
+      "sha256": "2e3c8ed72bc2e2ed7c114ef4bece933b1263e8be3f45f901c8713a410aa5f1b7"
+    },
+    {
+      "path": "scripts/candidate_review_smoke.py",
+      "sha256": "2dc54f4fd61a2c8068c92854dbc3e90bb0a4c66277a6bc68eff68cffeff2e219"
+    },
+    {
+      "path": "scripts/catalog_review_preflight.py",
+      "sha256": "69781a2ff87a527fe4735c6b2600b1671ae719cf9c80749d2d98a8e772ca754c"
+    },
+    {
+      "path": "scripts/create_workbook_demonstration.py",
+      "sha256": "a9fbd9c5dc37441129ae6b90e5f223febac803de5795d7a72f1eeb7c956a2817"
+    },
+    {
+      "path": "scripts/extraction_smoke.py",
+      "sha256": "4440bddb7ab6bba83d1b7d81246e3ba2553dad159f7458c52e6a1d1ec33351db"
+    },
+    {
+      "path": "scripts/live_candidate_review_smoke.py",
+      "sha256": "b82ac707b0bb7278114a0fd2559861b3ce027e7b05ebcdf8daeda479b57d2f02"
+    },
+    {
+      "path": "scripts/live_catalog_review_smoke.py",
+      "sha256": "d1cc220407b0bf7813963bff1045ad241f66de5951f83ab22f06fae34dc85dd8"
+    },
+    {
+      "path": "scripts/live_extraction_smoke.py",
+      "sha256": "53c2c8adb6e00d76ec7d5791cb9d09e4ded15150646ef982653b72d4e63f4274"
+    },
+    {
+      "path": "scripts/mapto_smoke.py",
+      "sha256": "0db55062d1eed41e98c2ec512e0bb4261743b2449cf494d96d18c954c710ba05"
+    },
+    {
+      "path": "scripts/ooxml_compatibility.py",
+      "sha256": "dd8aec4304b97d77b66b13b59507c20f9e61c01d6b8d6302c1b4ac21ca2e7375"
+    },
+    {
+      "path": "scripts/retrieval_smoke.py",
+      "sha256": "13a2d277be417378c782b030ef147d93a7f2291510e329a089fe7a07739acc41"
+    },
+    {
+      "path": "scripts/scoring_smoke.py",
+      "sha256": "00b44fc41f7d2ab0fd6fcce3209ab3df5c36bbb843b925e2f7b8953b1e7214fc"
+    },
+    {
+      "path": "scripts/verify_setup.py",
+      "sha256": "32fbd97bc489c082cea146f4b31ea3b7585f4911ea9fdab063bf9bd141454ff1"
+    },
+    {
+      "path": "scripts/workbook_compatibility_probe.py",
+      "sha256": "c97ead599b0d83b83dfb6f461196c6b320d430b9607ec786e89241ee5c70f26a"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "13aba73a27c1e776e094f1542ea57cb34392a8283a319ba99f11c948a508d01f"
+    },
+    {
+      "path": "tests/fixtures/README.md",
+      "sha256": "70b67e772960a5d22247e3c34506e680dba1691dc198742ff24a97abf7e98e4d"
+    },
+    {
+      "path": "tests/test_app.py",
+      "sha256": "f346d0a80a31c41053deecc1026a2b92d3a23183a74a9e5d109c99897806ed56"
+    },
+    {
+      "path": "tests/test_candidate_review.py",
+      "sha256": "518725c6ba6438e075d988bd2cfef067b27e8a18d14bb62cffbcfc11538e3af1"
+    },
+    {
+      "path": "tests/test_claim_catalog.py",
+      "sha256": "3e9cef4e07de24fd9f80f9a241267d00f5228ec635c43d9142a7109f9a59279f"
+    },
+    {
+      "path": "tests/test_config.py",
+      "sha256": "eea8a15488a293e2e0c42a2ceba0de497e93f75d1e4d5609097cd07f69b9dc39"
+    },
+    {
+      "path": "tests/test_extraction.py",
+      "sha256": "521887e4c216db8c7ce8d0cfcd610c00bef83cfe5d74abe3d4ec30e95a529c3e"
+    },
+    {
+      "path": "tests/test_final_catalog_batch.py",
+      "sha256": "415ed32bb580c2db1451aa6573f0602576968dcb855119fe29f786f90fb355de"
+    },
+    {
+      "path": "tests/test_grounding_diagnostics.py",
+      "sha256": "a2f6de13e5db74a13af7096aeeae414fe159519d661be9dd7eadd4724f2acfa3"
+    },
+    {
+      "path": "tests/test_human_decision.py",
+      "sha256": "abccd24d5414c9e5508cc49ccd73f8aaee7943100258fc61a9bcd7fedccbbd7e"
+    },
+    {
+      "path": "tests/test_human_decision_ui.py",
+      "sha256": "934e6e62eba199818a3b0a9ce08cb2dbcc467eaaa462c693cc6ac64d95e5bae9"
+    },
+    {
+      "path": "tests/test_live_catalog_smoke.py",
+      "sha256": "1c5a0363eacdc9837a3fbf0f45db4b3a96946d642ed6245516fefa1081625006"
+    },
+    {
+      "path": "tests/test_loader.py",
+      "sha256": "037e1be95ed3dcfd44e321a1a9b887a78fd07644131d4e1c67e05772947ba78b"
+    },
+    {
+      "path": "tests/test_loinc_db.py",
+      "sha256": "e4acd4075590bd643ee1fd77d863e05ad7892d48a4dac40094bc22abcb0684ae"
+    },
+    {
+      "path": "tests/test_mapto_readiness.py",
+      "sha256": "b090794ee8a470f3187ebc961960b73e72b3cfe826dfd830aa708a66da55f5c4"
+    },
+    {
+      "path": "tests/test_mapto_ui.py",
+      "sha256": "f8fe05856c010b7f858a01da925a4f2df2b93188d56083019b2ffc8ea9b79e29"
+    },
+    {
+      "path": "tests/test_models.py",
+      "sha256": "86cc3e43450c0e2f33314b8c9f4bbbd45eef43f25ea14043fa624b97d3846f63"
+    },
+    {
+      "path": "tests/test_ooxml_compatibility.py",
+      "sha256": "c95800fdc32aae3e2b0be06fcb9294fbab335c4a7924248b1550a20b45ab8f49"
+    },
+    {
+      "path": "tests/test_openai_candidate_review.py",
+      "sha256": "0d3b8629f0fede46916ca7e966825ebd8f6c9f9015da91a4c08ef5c3d708c721"
+    },
+    {
+      "path": "tests/test_openai_provider.py",
+      "sha256": "b9302fc6c93e6c8b86155dc1e9c3c508e1b936d2964941e71d2d9e8b6ee1fa92"
+    },
+    {
+      "path": "tests/test_review_repeat.py",
+      "sha256": "5e78da8bc21ad948e5d41d85bd0c10b9d6a8bc1b60a4f6e82a7258a09117664e"
+    },
+    {
+      "path": "tests/test_scoring.py",
+      "sha256": "27a6fe64bbc23df542a09b4307f6e2ac87efb00c15de30d7fb7fc6084419c095"
+    },
+    {
+      "path": "tests/test_search.py",
+      "sha256": "19d1f35cc9e436fc80d60363106bac25e159d4eb13b84d217cf2798fd6df2d5a"
+    },
+    {
+      "path": "tests/test_sensitive_exclusions.py",
+      "sha256": "41d3dd415257980d8b3d86e718d00c0535ff3af6feb0eabe30ea6e1f8b59b7f5"
+    },
+    {
+      "path": "tests/test_submission.py",
+      "sha256": "cff1d87954587038ae9b60625089ae9f48b736a3f6a2be4b485e645c6b9af533"
+    },
+    {
+      "path": "tests/test_submission_ui.py",
+      "sha256": "0d4c26a544331da16e156469f9c4dacea037e8e6059cd57b45a7053943aae0e0"
+    }
+  ],
+  "description_checks": [
+    {
+      "case_id": "EVAL-01",
+      "exact_normalized": false,
+      "max_similarity": 0.43628509719222464,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Urate",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-02",
+      "exact_normalized": false,
+      "max_similarity": 0.38967136150234744,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Bilirubin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-03",
+      "exact_normalized": false,
+      "max_similarity": 0.40097799511002447,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Amylase",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-04",
+      "exact_normalized": false,
+      "max_similarity": 0.3534136546184739,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": null,
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-05",
+      "exact_normalized": false,
+      "max_similarity": 0.351931330472103,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Magnesium",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-06",
+      "exact_normalized": false,
+      "max_similarity": 0.34615384615384615,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Cortisol",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-07",
+      "exact_normalized": false,
+      "max_similarity": 0.37948717948717947,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Phosphate",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-08",
+      "exact_normalized": false,
+      "max_similarity": 0.3978494623655914,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Albumin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-09",
+      "exact_normalized": false,
+      "max_similarity": 0.45325779036827196,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Ferritin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-10",
+      "exact_normalized": false,
+      "max_similarity": 0.3875968992248062,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Urate",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-11",
+      "exact_normalized": false,
+      "max_similarity": 0.3914081145584726,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Bilirubin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-12",
+      "exact_normalized": false,
+      "max_similarity": 0.37746478873239436,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Amylase",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-13",
+      "exact_normalized": false,
+      "max_similarity": 0.32653061224489793,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Amylase",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-14",
+      "exact_normalized": false,
+      "max_similarity": 0.35564053537284895,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Cortisol",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-15",
+      "exact_normalized": false,
+      "max_similarity": 0.2892690513219285,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": null,
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-16",
+      "exact_normalized": false,
+      "max_similarity": 0.34657039711191334,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Phosphate",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-17",
+      "exact_normalized": false,
+      "max_similarity": 0.35036496350364965,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Amylase",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-18",
+      "exact_normalized": false,
+      "max_similarity": 0.35714285714285715,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Ferritin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-19",
+      "exact_normalized": false,
+      "max_similarity": 0.3314917127071823,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Fictional peptide QZeta",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-20",
+      "exact_normalized": false,
+      "max_similarity": 0.3981264637002342,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Urea nitrogen",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-21",
+      "exact_normalized": false,
+      "max_similarity": 0.34496919917864477,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Albumin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-22",
+      "exact_normalized": false,
+      "max_similarity": 0.35964912280701755,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Urea nitrogen",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-23",
+      "exact_normalized": false,
+      "max_similarity": 0.32923832923832924,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": "Bilirubin",
+      "family_files": []
+    },
+    {
+      "case_id": "EVAL-24",
+      "exact_normalized": false,
+      "max_similarity": 0.2807017543859649,
+      "near_duplicate": false,
+      "limitation": "Lexical screen only; author family/meaning inspection also required",
+      "component_family": null,
+      "family_files": []
+    }
+  ],
+  "exact_duplicates": 0,
+  "near_duplicates": 0,
+  "manual_assessment": "New urate, bilirubin, amylase, magnesium, phosphate, albumin, cortisol, ferritin, thyrotropin and urea-nitrogen combinations; no reuse of glucose/sodium/potassium/hemoglobin/T.cruzi cases. Shared safety/uncertainty patterns intentionally overlap. No claim of unseen model training data.",
+  "official_evidence_code_overlap": [],
+  "accepted_code_overlap": [],
+  "axis_signature_policy": "Component plus six-axis signature inspected; core-axis patterns necessarily overlap development, while new component families distinguish instantiations. This is not evidence of novel model-training terms."
+}

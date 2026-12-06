@@ -440,3 +440,17 @@ The owner successfully opened the synthetic DRAFT in Apple Numbers and reported 
 **Programmatic verification PASS; Apple Numbers opening/visible field review PASS; native Microsoft Excel NOT TESTED; overall compatibility PARTIAL; Phase4 milestone CONDITIONALLY ACCEPTED.** Screenshots do not establish full cell contents, all worksheet structures, comments, print layout or native Excel compatibility. The owner accepts this remaining limitation for the educational capstone; it must also be disclosed in the final technical report. No additional manual spreadsheet testing is required for this milestone. This is not clinical validation or approval to submit the DRAFT.
 
 Existing implementation verification baseline:673 passing automated tests (not rerun for this documentation update). See the [final owner review record](docs/workbook_validation.md). Phase4 is recommended ready for owner-authorized commit/push, then separately authorized Phase5 independent evaluation. No commit/push or Phase5 implementation was performed.
+
+
+### Independent evaluation status
+
+Phase5B revision0.2 applies prospective project-owner adjudications to24 fictional scenarios/27 tracks:15 with defensible semantic candidate references,12 without established codes,0 with multiple accepted codes. This is author-verified synthetic evidence with owner adjudication, not independent clinical validation. See [final adjudication/verification](docs/evaluation_final_adjudication.md), [current owner record](docs/evaluation_owner_review.md) and [authoritative protocol](docs/evaluation_protocol.md). Version0.1/history is preserved.
+
+Preparation is FREEZE-READY pending owner commit/version binding; raw/reference lifecycle stays candidate. Final evaluation has NOT RUN. The15-attempt API ceiling is exhausted and both live gates remain disabled.
+
+```sh
+.venv/bin/python evaluation/evaluate.py --validate
+.venv/bin/python -m pytest tests/test_evaluation.py -q
+```
+
+Validation checks pinned preparation bytes and official records only. There is no final-execution flag or new live provider. Bind the actual owner commit and separately authorize final freeze/Phase5C before experiments.

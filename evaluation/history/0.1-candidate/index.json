@@ -1,0 +1,51 @@
+{
+  "version": "0.1-candidate",
+  "preserved_on": "2026-12-05",
+  "status": "historical_unfrozen_before_owner_adjudication",
+  "files": {
+    "evaluation/cases.json": {
+      "sha256": "a8c7151987c1bd87b51fbcd416cbb32442b4e1f9cc9c81ffd223791c6b408f57",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/cases.json"
+    },
+    "evaluation/references.json": {
+      "sha256": "198e07e0c7bfe22a8b4e9cf47ac5d73b33620cdb2cdc6ea5bdeaa2450f7fb3b9",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/references.json"
+    },
+    "evaluation/candidate_manifest.json": {
+      "sha256": "176aa0ec8ad9969f0a4b8729f24ee6282a443176eb2ed76a8bd38fa764e8eaca",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/candidate_manifest.json"
+    },
+    "evaluation/leakage_report.json": {
+      "sha256": "1fb45787df36280b41c3ab72ad3b80829c9a7084d0ff9fb4383729df3ff7089f",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/leakage_report.json"
+    },
+    "evaluation/contracts.py": {
+      "sha256": "57124a4d8886571ed2f21c93072caa7b63f89f6c57271fcfe9848a19c95b56dd",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/contracts.py"
+    },
+    "evaluation/metrics.py": {
+      "sha256": "6e0144048b7ba426333e773fc6f7ca9e5daa52b6dcc1153e9bef8d30fdcd1451",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/metrics.py"
+    },
+    "evaluation/harness.py": {
+      "sha256": "ad4ed774755c351125f6b3e525caa8e2acbb0729ff9317bdbb9141f96d765220",
+      "archived_at": "evaluation/history/0.1-candidate/evaluation/harness.py"
+    },
+    "docs/evaluation_protocol.md": {
+      "sha256": "17a64b7b118cfb423d9b03f19bc0ee07a050e365a25b9a982e30943f5bcf4546",
+      "archived_at": "evaluation/history/0.1-candidate/docs/evaluation_protocol.md"
+    },
+    "docs/evaluation_construction.md": {
+      "sha256": "5d5ee63e32db6d0d011b1c2e0ffc77ae4949350085755d010b37609a92b877db",
+      "archived_at": "evaluation/history/0.1-candidate/docs/evaluation_construction.md"
+    },
+    "docs/evaluation_owner_review.md": {
+      "sha256": "9b45c8f8a677603bbf80bd10b6b79e3ef06b90b1880a21dcf8278577a9f4479f",
+      "archived_at": "evaluation/history/0.1-candidate/docs/evaluation_owner_review.md"
+    },
+    "docs/evaluation_reference_adjudication.md": {
+      "sha256": "3bf2ddf72be92bb69c131ba9e69198603b299970a2e41ffadda7a007ed1817b4",
+      "archived_at": "evaluation/history/0.1-candidate/docs/evaluation_reference_adjudication.md"
+    }
+  }
+}

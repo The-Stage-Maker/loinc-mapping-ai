@@ -1,0 +1,55 @@
+{
+  "version": "0.2-adjudicated",
+  "query": {
+    "strategy": "component_hint.strip() else local_name.strip()",
+    "source": "raw AssayInput only; existing application normalization unchanged",
+    "limit": 50,
+    "inactive_limit": 10,
+    "ranking_depth": 5
+  },
+  "confirmation": {
+    "strategy": "source-only prospective simulated confirmation",
+    "allow": "Only currently anchored, interpreted, consistency-checked explicit facts from original input; record each simulated action",
+    "forbid": [
+      "No reference answers/expected codes/rationale in provider payload",
+      "No gold correction of model values",
+      "No inference upgraded to explicit",
+      "No conflict cleared by checkbox",
+      "No owner/clinical approval fabricated"
+    ],
+    "unknown": "Unresolved evidence stays unknown; contradiction requires clarification"
+  },
+  "failure_rules": {
+    "cohort": "Every scheduled applicable track produces completed/failed/withheld/abstained observation; never substitute gold or exclude on result",
+    "ranking": "Semantic discovery and eligible shortlist separate. An assessed failed shortlist is []; never omit it to avoid denominator",
+    "audits": "Missing raw claims/safety capture is unknown/N/A, not zero violations",
+    "review": "E reuses D observations, records review failure separately; no ranking change",
+    "retry": "None; no automatic model/prompt changes or truncation",
+    "exclusions": "None planned. Any later material semantic revision requires new owner review/version before final outputs."
+  },
+  "live_subset": {
+    "seed": "loinc-capstone-heldout-v1",
+    "hash": "SHA256(seed+case_id); lexical hexadecimal ordering with case_id tie-break",
+    "unit": "result-only scenario/track; exclude both-track inputs from bounded live pilot to avoid unreported extra tracks",
+    "pair1": "lowest-hash result-only case in straightforward stratum with nonempty accepted set and expected_escalation=false",
+    "pair2": "lowest-hash distinct result-only case in distinctions/missing/contradictory with nonempty accepted set",
+    "review": "lowest hash among selected cases with expected_escalation=false; selected before outputs; no replacement if invalid/empty actual context",
+    "status": "selection rules only; no live subset executed or requests authorized",
+    "stop": "Any safety/count/budget/consent/model/preflight failure stops; no retry or case substitution. Historical unknown usage retains reservation."
+  },
+  "freeze": {
+    "state": "candidate; final commit pending",
+    "reason": "Existing documented final implementation commit/hash gate retained; low-level lifecycle flag is not complete freeze approval",
+    "phase5c": "separate owner authorization required"
+  },
+  "aggregation": {
+    "eligible_stage_expected": {
+      "A": false,
+      "B": false,
+      "C": true,
+      "D": true,
+      "E": true
+    },
+    "require": "Pass eligible_stage_expected=True for C/D/E aggregates; missing assessments fail instead of shrinking denominators"
+  }
+}
