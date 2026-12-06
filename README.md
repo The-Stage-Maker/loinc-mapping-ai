@@ -402,3 +402,41 @@ Human Mapping Review now includes direct official MapTo relationships for retrie
 Readiness permits protected draft preparation only. No workbook/export/submission is implemented yet. Approvals and human history remain session-only. Both live gates remain disabled; no new API calls authorized. See [Phase3B results and limitations](docs/mapto_validation.md), [relationship design](docs/mapto_design.md) and [Phase4 field/interface preparation](docs/new_term_readiness.md).
 
 Run `.venv/bin/streamlit run app.py` and `.venv/bin/python -m pytest -q`. To reproduce the official potassium investigation, choose a new output path: `.venv/bin/python scripts/mapto_smoke.py --output /tmp/potassium-mapto-review.json`. Phase3B awaits owner review before Phase4; no commits/pushes performed.
+
+
+### Phase4 compatibility blocker
+
+Phase3B was approved/committed/pushed per owner. Phase4 stopped at its required template-fidelity gate: installed openpyxl3.1.5 removes two referenced printer-settings parts and their relationships during an unmodified-template round trip. The original is unchanged. No workbook generator/download workflow or demonstration DRAFT was implemented; Phase4 is incomplete.
+
+See [inspection evidence](docs/workbook_template_inspection.json), [design/blocker and proposed next scope](docs/workbook_design.md), and [actual validation](docs/workbook_validation.md). Existing578 tests,48 regressions,nineV2 replays and19 setup checks remain green. No API calls, spending, dependency changes, commits or pushes. Owner review of a compatibility-only package-preservation feasibility increment is the recommended next gate; Phase5 remains deferred.
+
+
+### Phase4A package-preservation assessment
+
+An isolated OOXML ZIP probe preserves all19 non-target entry payloads exactly, including printer settings/relationships/comments/VML. It modifies only verified blank row2 cells and minimal dimension metadata. Programmatic checks PASS; overall gate PARTIAL because native Excel rendering, repair dialogs and print/comment behavior remain unverified. No final generator, approved DRAFT or download workflow has been implemented.
+
+See [actual package/literal evidence](docs/ooxml_compatibility_assessment.json), [inspection and limitations](docs/workbook_template_inspection.md), [verification](docs/workbook_validation.md) and [proposed Phase4B plan](docs/workbook_design.md).635 tests,57 historical regression/replays,19setup/30exclusions passed. All34 protected hashes and the API ledger/configuration are unchanged.
+
+To repeat this compatibility experiment only, choose a new report path: `.venv/bin/python scripts/workbook_compatibility_probe.py --report /tmp/loinc-ooxml-assessment.json`. Probe workbooks are temporary/deleted; the report is not submission approval. Phase4B requires separate owner review/authorization. No commits or pushes.
+
+
+### Phase4B: protected generation and verified download
+
+After a current CONSIDER_NEW_TERM decision and explicit draft-readiness approval, **New-Term Submission Draft** offers an explicit Generate verified DRAFT action. Downloads appear only after fresh authorization and package/value verification; ordinary reruns do not generate duplicates. Workbook and companion stay in memory. Changed facts, approvals, source/template/policy or context withdraw current availability. Previously downloaded files/issued links cannot be revoked.
+
+The official template keeps its three sheets, instructions, styles/comments/VML/printer settings, named ranges and examples. Supported confirmed row2 fields and a fixed AB2 DRAFT label are populated; unsupported/identity fields stay blank. A separate application-generated JSON report records provenance, evidence and outstanding information. No recoloring/extra worksheets, code assignment or automatic submission.
+
+Implementation/programmatic checks are complete:673 tests,57 historical regression/replays,19setup and30exclusions plus retained-demo exclusions passed;38 protected hashes and API ledger/configuration unchanged. **Phase4 is CONDITIONALLY ACCEPTED for the capstone: programmatic verification PASS; owner-reported Apple Numbers opening/visible field review PASS; native Microsoft Excel NOT TESTED; overall compatibility PARTIAL.** No additional manual spreadsheet testing is required for this milestone. No API calls or new dependencies.
+
+See [current design and ONE retained synthetic owner-review workbook](docs/workbook_generation.md) and [actual validation](docs/workbook_validation.md). Exact local paths and simulated approvals are in ignored `runtime/demonstrations/phase4b_demonstration_manifest.json`. Do not rerun the demonstration script to create duplicates. This is a fictional classroom case, DRAFT and not approved for submission.
+
+Launch `.venv/bin/streamlit run app.py`; test `.venv/bin/python -m pytest -q`. No commits/pushes or Phase5 work performed.
+
+
+### Phase4 conditional acceptance and compatibility limitation
+
+The owner successfully opened the synthetic DRAFT in Apple Numbers and reported the intended visible field placement, mg/L units, MCnc/Pt/Ser/Plas/Qn axes, blank Method/Normal Range/Formula/Answers and DRAFT not-approved notice. Analyte/Component was populated but clipped by column width. No visible placement defect was identified in the supplied screenshots.
+
+**Programmatic verification PASS; Apple Numbers opening/visible field review PASS; native Microsoft Excel NOT TESTED; overall compatibility PARTIAL; Phase4 milestone CONDITIONALLY ACCEPTED.** Screenshots do not establish full cell contents, all worksheet structures, comments, print layout or native Excel compatibility. The owner accepts this remaining limitation for the educational capstone; it must also be disclosed in the final technical report. No additional manual spreadsheet testing is required for this milestone. This is not clinical validation or approval to submit the DRAFT.
+
+Existing implementation verification baseline:673 passing automated tests (not rerun for this documentation update). See the [final owner review record](docs/workbook_validation.md). Phase4 is recommended ready for owner-authorized commit/push, then separately authorized Phase5 independent evaluation. No commit/push or Phase5 implementation was performed.

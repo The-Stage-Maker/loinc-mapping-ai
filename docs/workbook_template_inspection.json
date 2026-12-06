@@ -1,0 +1,435 @@
+{
+  "purpose": "Read-only official template inventory and disposable openpyxl round-trip compatibility assessment; NOT a verified submission draft",
+  "client_date": "2026-12-05",
+  "template_filename": "LoincLabSubmissionTemplate.xlsx",
+  "template_sha256": "7e13ef990d6dd821dd657625d20fd2f6e43ce76a16dd935f6eadfcf894a63d98",
+  "openpyxl_version": "3.1.5",
+  "worksheets": [
+    {
+      "name": "Submitter Information",
+      "visibility": "visible",
+      "dimensions": "A1:B15",
+      "nonempty_cells": 14,
+      "styled_cells": 30,
+      "style_ids": [
+        4,
+        10,
+        12
+      ],
+      "row_dimensions": 3,
+      "column_dimensions": 3,
+      "formulas": [],
+      "data_validation_count": 0,
+      "conditional_formatting_count": 0,
+      "merged_ranges": [],
+      "sheet_protected": false,
+      "protection_parameters": "<openpyxl.worksheet.protection.SheetProtection object>\nParameters:\nselectLockedCells=False, selectUnlockedCells=False, algorithmName=None, sheet=False, objects=False, insertRows=True, insertHyperlinks=True, autoFilter=True, scenarios=False, formatColumns=True, deleteColumns=True, insertColumns=True, pivotTables=True, deleteRows=True, formatCells=True, saltValue=None, formatRows=True, sort=True, spinCount=None, password=None, hashValue=None",
+      "header_comments": {},
+      "headers": {
+        "A1": "Submitter's contact information"
+      },
+      "freeze_panes": null,
+      "auto_filter": null,
+      "print_area": "",
+      "print_title_rows": null,
+      "print_title_cols": null,
+      "images": 0,
+      "charts": 0,
+      "hyperlinks": []
+    },
+    {
+      "name": "Submission",
+      "visibility": "visible",
+      "dimensions": "A1:AB1",
+      "nonempty_cells": 28,
+      "styled_cells": 28,
+      "style_ids": [
+        5,
+        6,
+        8
+      ],
+      "row_dimensions": 1,
+      "column_dimensions": 27,
+      "formulas": [],
+      "data_validation_count": 0,
+      "conditional_formatting_count": 0,
+      "merged_ranges": [],
+      "sheet_protected": false,
+      "protection_parameters": "<openpyxl.worksheet.protection.SheetProtection object>\nParameters:\nselectLockedCells=False, selectUnlockedCells=False, algorithmName=None, sheet=False, objects=False, insertRows=True, insertHyperlinks=True, autoFilter=True, scenarios=False, formatColumns=True, deleteColumns=True, insertColumns=True, pivotTables=True, deleteRows=True, formatCells=True, saltValue=None, formatRows=True, sort=True, spinCount=None, password=None, hashValue=None",
+      "header_comments": {
+        "B1": "Enter the code that identifies the test battery that includes this test.",
+        "C1": "Enter the name of the battery that is used to order this test.",
+        "E1": "Enter the code that identifies this test in your local system.\n",
+        "F1": "Enter the name of this test in your local system.\n",
+        "H1": "If this is a send out test, enter the \"send out\" labs code for the test in this box. By providing this code, Regenstrief may be able to get additional information about the test from the send out lab's web site.",
+        "I1": "If this is a \"send out\" test, enter the name of the send out lab in this box. e.g. Quest\n",
+        "J1": "Please describe this test in as much detail as possible.",
+        "K1": "Enter the unit of measure for the results of this test. Having the proper unit of measure critical when evaluating requests for new lab terms.",
+        "L1": "Please enter the normal range for this test.",
+        "N1": "Please provide a list of answers that are typically reported for this test. If the list of prossible results is reasonably short, please enter the entire list. If the list is unbounded, e.g. numeric results, enter a reasonable sample of answers. Here are a few examples of what we're looking for:\n\nyes, no\n0, 1+, 2+, 3+, 4+\nClear,Opalescent,Milky\ndetected, not detected, indeterminate,\nQuantity insufficient, Not tested, 5, 6, 7.5",
+        "O1": "Please enter any additional information about the answer list or example answer that might be helpful when evaluating this request.",
+        "P1": "Actual test reports provide important information to the LOINC developers when createing new LOINC codes. Please enter the text of one or more sample reports in this field.",
+        "Q1": "Please provide URLs, citations, or links to any additional information you have about the test. The process for approving submissions includes detailed investigation and analysis. By providing applicable reference information assists in the process and reduces miscommunication.",
+        "R1": "Enter the manufacturer of the instrument/test kit you use to conduct this test.",
+        "S1": "Enter the model name of the test instrument you use to conduct this test.",
+        "T1": "Enter the name of the test kit you use to perform this test. If the test kit does not depend upon the analysis instrument, enter the vender of the test kit rather than of the instrument in the first question.",
+        "AB1": "Please enter any additional information about this test that you think will be helpful when evaluating this submission."
+      },
+      "headers": {
+        "A1": "Reference #",
+        "B1": "Local Battery Code",
+        "C1": "Local Battery Name",
+        "D1": "This is a Battery Term Y/N",
+        "E1": "Local Test Code",
+        "F1": "Local Test Name",
+        "G1": "Existing Loinc For Building a Panel",
+        "H1": "Send out Lab Code",
+        "I1": "Send out Lab Name",
+        "J1": "Test Description",
+        "K1": "Local Units Of Measure",
+        "L1": "Normal Range",
+        "M1": "Formula",
+        "N1": "Answers",
+        "O1": "Answer Comments",
+        "P1": "Example Report",
+        "Q1": "Reference Info",
+        "R1": "Test Instrument Vendor",
+        "S1": "Test Instrument Model",
+        "T1": "Test Reagent Kit",
+        "U1": "Analyte Description",
+        "V1": "Analyte/Component ",
+        "W1": "Property",
+        "X1": "Timing",
+        "Y1": "System/Specimen",
+        "Z1": "Scale",
+        "AA1": "Method",
+        "AB1": "General Comments"
+      },
+      "freeze_panes": "A2",
+      "auto_filter": null,
+      "print_area": "",
+      "print_title_rows": null,
+      "print_title_cols": null,
+      "images": 0,
+      "charts": 0,
+      "hyperlinks": []
+    },
+    {
+      "name": "Example Submission",
+      "visibility": "visible",
+      "dimensions": "A1:AB7",
+      "nonempty_cells": 138,
+      "styled_cells": 138,
+      "style_ids": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "row_dimensions": 7,
+      "column_dimensions": 14,
+      "formulas": [],
+      "data_validation_count": 0,
+      "conditional_formatting_count": 0,
+      "merged_ranges": [],
+      "sheet_protected": false,
+      "protection_parameters": "<openpyxl.worksheet.protection.SheetProtection object>\nParameters:\nselectLockedCells=False, selectUnlockedCells=False, algorithmName=None, sheet=False, objects=False, insertRows=True, insertHyperlinks=True, autoFilter=True, scenarios=False, formatColumns=True, deleteColumns=True, insertColumns=True, pivotTables=True, deleteRows=True, formatCells=True, saltValue=None, formatRows=True, sort=True, spinCount=None, password=None, hashValue=None",
+      "header_comments": {
+        "B1": "Enter the code that identifies the test battery that includes this test.",
+        "C1": "Enter the name of the battery that is used to order this test.",
+        "E1": "Enter the code that identifies this test in your local system.\n",
+        "F1": "Enter the name of this test in your local system.\n",
+        "H1": "If this is a send out test, enter the \"send out\" labs code for the test in this box. By providing this code, Regenstrief may be able to get additional information about the test from the send out lab's web site.",
+        "I1": "If this is a \"send out\" test, enter the name of the send out lab in this box. e.g. Quest\n",
+        "J1": "Please describe this test in as much detail as possible.",
+        "K1": "Enter the unit of measure for the results of this test. Having the proper unit of measure critical when evaluating requests for new lab terms.",
+        "L1": "Please enter the normal range for this test.",
+        "N1": "Please provide a list of answers that are typically reported for this test. If the list of prossible results is reasonably short, please enter the entire list. If the list is unbounded, e.g. numeric results, enter a reasonable sample of answers. Here are a few examples of what we're looking for:\n\nyes, no\n0, 1+, 2+, 3+, 4+\nClear,Opalescent,Milky\ndetected, not detected, indeterminate,\nQuantity insufficient, Not tested, 5, 6, 7.5",
+        "O1": "Please enter any additional information about the answer list or example answer that might be helpful when evaluating this request.",
+        "P1": "Actual test reports provide important information to the LOINC developers when createing new LOINC codes. Please enter the text of one or more sample reports in this field.",
+        "Q1": "Please provide URLs, citations, or links to any additional information you have about the test. The process for approving submissions includes detailed investigation and analysis. By providing applicable reference information assists in the process and reduces miscommunication.",
+        "R1": "Enter the manufacturer of the instrument/test kit you use to conduct this test.",
+        "S1": "Enter the model name of the test instrument you use to conduct this test.",
+        "T1": "Enter the name of the test kit you use to perform this test. If the test kit does not depend upon the analysis instrument, enter the vender of the test kit rather than of the instrument in the first question.",
+        "AB1": "Please enter any additional information about this test that you think will be helpful when evaluating this submission."
+      },
+      "headers": {
+        "A1": "Reference #",
+        "B1": "Local Battery Code",
+        "C1": "Local Battery Name",
+        "D1": "This is a Battery Term Y/N",
+        "E1": "Local Test Code",
+        "F1": "Local Test Name",
+        "G1": "Existing Loinc For Building a Panel",
+        "H1": "Send out Lab Code",
+        "I1": "Send out Lab Name",
+        "J1": "Test Description",
+        "K1": "Local Units Of Measure",
+        "L1": "Normal Range",
+        "M1": "Formula",
+        "N1": "Answers",
+        "O1": "Answer Comments",
+        "P1": "Example Report",
+        "Q1": "Reference Info",
+        "R1": "Test Instrument Vendor",
+        "S1": "Test Instrument Model",
+        "T1": "Test Reagent Kit",
+        "U1": "Analyte Description",
+        "V1": "Analyte/Component ",
+        "W1": "Property",
+        "X1": "Timing",
+        "Y1": "System/Specimen",
+        "Z1": "Scale",
+        "AA1": "Method",
+        "AB1": "General Comments"
+      },
+      "freeze_panes": null,
+      "auto_filter": null,
+      "print_area": "",
+      "print_title_rows": null,
+      "print_title_cols": null,
+      "images": 0,
+      "charts": 0,
+      "hyperlinks": []
+    }
+  ],
+  "named_ranges": {
+    "SubmitterDetailedProjectDescription": "'Submitter Information'!$B$15",
+    "SubmitterEmail": "'Submitter Information'!$B$4",
+    "SubmitterName": "'Submitter Information'!$B$2",
+    "SubmitterOrganization": "'Submitter Information'!$B$5",
+    "SubmitterOrganizationAddress": "'Submitter Information'!$B$6",
+    "SubmitterOrganizationCity": "'Submitter Information'!$B$7",
+    "SubmitterOrganizationCountry": "'Submitter Information'!$B$9",
+    "SubmitterOrganizationPostalCode": "'Submitter Information'!$B$10",
+    "SubmitterOrganizationStateProvince": "'Submitter Information'!$B$8",
+    "SubmitterOrganizationURL": "'Submitter Information'!$B$11",
+    "SubmitterPhone": "'Submitter Information'!$B$3",
+    "SubmitterSourceCareOrganization": "'Submitter Information'!$B$14"
+  },
+  "ooxml_parts": [
+    "[Content_Types].xml",
+    "_rels/.rels",
+    "docProps/app.xml",
+    "docProps/core.xml",
+    "xl/_rels/workbook.xml.rels",
+    "xl/comments1.xml",
+    "xl/comments2.xml",
+    "xl/drawings/vmlDrawing1.vml",
+    "xl/drawings/vmlDrawing2.vml",
+    "xl/printerSettings/printerSettings1.bin",
+    "xl/printerSettings/printerSettings2.bin",
+    "xl/sharedStrings.xml",
+    "xl/styles.xml",
+    "xl/theme/theme1.xml",
+    "xl/workbook.xml",
+    "xl/worksheets/_rels/sheet2.xml.rels",
+    "xl/worksheets/_rels/sheet3.xml.rels",
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml"
+  ],
+  "special_parts": [
+    "xl/comments1.xml",
+    "xl/comments2.xml",
+    "xl/drawings/vmlDrawing1.vml",
+    "xl/drawings/vmlDrawing2.vml",
+    "xl/printerSettings/printerSettings1.bin",
+    "xl/printerSettings/printerSettings2.bin"
+  ],
+  "original_relationships": {
+    "_rels/.rels": [
+      {
+        "Id": "rId3",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties",
+        "Target": "docProps/app.xml"
+      },
+      {
+        "Id": "rId2",
+        "Type": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties",
+        "Target": "docProps/core.xml"
+      },
+      {
+        "Id": "rId1",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument",
+        "Target": "xl/workbook.xml"
+      }
+    ],
+    "xl/_rels/workbook.xml.rels": [
+      {
+        "Id": "rId3",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+        "Target": "worksheets/sheet3.xml"
+      },
+      {
+        "Id": "rId2",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+        "Target": "worksheets/sheet2.xml"
+      },
+      {
+        "Id": "rId1",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+        "Target": "worksheets/sheet1.xml"
+      },
+      {
+        "Id": "rId6",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/sharedStrings",
+        "Target": "sharedStrings.xml"
+      },
+      {
+        "Id": "rId5",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles",
+        "Target": "styles.xml"
+      },
+      {
+        "Id": "rId4",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme",
+        "Target": "theme/theme1.xml"
+      }
+    ],
+    "xl/worksheets/_rels/sheet2.xml.rels": [
+      {
+        "Id": "rId3",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments",
+        "Target": "../comments1.xml"
+      },
+      {
+        "Id": "rId2",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/vmlDrawing",
+        "Target": "../drawings/vmlDrawing1.vml"
+      },
+      {
+        "Id": "rId1",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings",
+        "Target": "../printerSettings/printerSettings1.bin"
+      }
+    ],
+    "xl/worksheets/_rels/sheet3.xml.rels": [
+      {
+        "Id": "rId3",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments",
+        "Target": "../comments2.xml"
+      },
+      {
+        "Id": "rId2",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/vmlDrawing",
+        "Target": "../drawings/vmlDrawing2.vml"
+      },
+      {
+        "Id": "rId1",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings",
+        "Target": "../printerSettings/printerSettings2.bin"
+      }
+    ]
+  },
+  "macros_present": false,
+  "external_link_parts": [],
+  "external_relationships": [],
+  "roundtrip": {
+    "load_save_warnings": [],
+    "removed_parts": [
+      "xl/comments1.xml",
+      "xl/comments2.xml",
+      "xl/drawings/vmlDrawing1.vml",
+      "xl/drawings/vmlDrawing2.vml",
+      "xl/printerSettings/printerSettings1.bin",
+      "xl/printerSettings/printerSettings2.bin",
+      "xl/sharedStrings.xml"
+    ],
+    "added_parts": [
+      "xl/comments/comment1.xml",
+      "xl/comments/comment2.xml",
+      "xl/drawings/commentsDrawing1.vml",
+      "xl/drawings/commentsDrawing2.vml"
+    ],
+    "changed_parts": [
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "docProps/app.xml",
+      "docProps/core.xml",
+      "xl/_rels/workbook.xml.rels",
+      "xl/styles.xml",
+      "xl/workbook.xml",
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet3.xml.rels",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet3.xml"
+    ],
+    "relationships_after": {
+      "_rels/.rels": [
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument",
+          "Target": "xl/workbook.xml",
+          "Id": "rId1"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties",
+          "Target": "docProps/core.xml",
+          "Id": "rId2"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties",
+          "Target": "docProps/app.xml",
+          "Id": "rId3"
+        }
+      ],
+      "xl/_rels/workbook.xml.rels": [
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+          "Target": "/xl/worksheets/sheet1.xml",
+          "Id": "rId1"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+          "Target": "/xl/worksheets/sheet2.xml",
+          "Id": "rId2"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet",
+          "Target": "/xl/worksheets/sheet3.xml",
+          "Id": "rId3"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles",
+          "Target": "styles.xml",
+          "Id": "rId4"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme",
+          "Target": "theme/theme1.xml",
+          "Id": "rId5"
+        }
+      ],
+      "xl/worksheets/_rels/sheet2.xml.rels": [
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments",
+          "Target": "/xl/comments/comment1.xml",
+          "Id": "comments"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/vmlDrawing",
+          "Target": "/xl/drawings/commentsDrawing1.vml",
+          "Id": "anysvml"
+        }
+      ],
+      "xl/worksheets/_rels/sheet3.xml.rels": [
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments",
+          "Target": "/xl/comments/comment2.xml",
+          "Id": "comments"
+        },
+        {
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/vmlDrawing",
+          "Target": "/xl/drawings/commentsDrawing2.vml",
+          "Id": "anysvml"
+        }
+      ]
+    },
+    "printer_settings_preserved": false,
+    "release_gate": "BLOCKED",
+    "finding": "Both referenced printerSettings binary parts and their relationships are dropped. Comment and VML parts rewritten. Do not use probe as an application draft."
+  },
+  "source_unchanged": true,
+  "implemented_generation": false
+}

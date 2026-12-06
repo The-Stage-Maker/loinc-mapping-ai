@@ -379,3 +379,31 @@ See [human decision design](human_decision_design.md) and [actual validation](hu
 Read-only src/mapto.py validates local release/manifest, loads direct rows for relevant non-ACTIVE sources and independently scores a separate bounded target pool through unchanged services. Raw fields, comments and full official records remain intact; no chains/equivalence or automatic replacement. Parent and target human decisions bind relationship snapshots; targets use a separate human-review scope.
 
 src/draft_readiness.py separates readiness blockers, explicit human investigation approval, session-local history and a typed Phase4 consumer. Readiness is draft-only, not submission-ready or global absence. The consumer rechecks live local relationships/template/policy before returning an in-memory packet; no workbook is written. Method may remain UNKNOWN with supported non-distinguishing applicability. See [MapTo design](mapto_design.md), [readiness/template mapping](new_term_readiness.md) and [actual validation](mapto_validation.md).
+
+
+## Phase4 — stopped at template compatibility gate
+
+The actual template uses referenced binary printer configuration and legacy comment/VML parts. Installed openpyxl3.1.5 removes both referenced printer-settings parts/relationships on an unmodified save. The owner explicitly required stopping on important feature loss. No generator, download UI or preservation exception was implemented. Application/guard/rule architecture remains unchanged.
+
+See [actual inventory](workbook_template_inspection.json), [blocked design and next feasibility scope](workbook_design.md), and [validation](workbook_validation.md). A possible standard-library OOXML package-preserving method is only a future proposal requiring scoped review and compatibility proof, not an approved or implemented replacement.
+
+
+## Phase4A — isolated package-preserving feasibility probe
+
+The owner authorized an experimental ZIP/XML assessment after the openpyxl fidelity failure. Two scripts plus synthetic tests operate outside src/app: resolve target via OPC relationships, verify header allowlist/hash, parse bounded XML without DTD/entities, patch exact worksheet byte spans and copy all other entry payloads unchanged. Candidate openpyxl use is read-back only. Literal values are explicit inline strings, with encoded/raw-reader/logical-text distinctions and unsupported-input rejection.
+
+Programmatic evidence passes; overall gate PARTIAL due unverified native Excel behavior. No readiness integration, production writer, provenance exporter or download UI was added. Original failure JSON remains unchanged. See [inspection](workbook_template_inspection.md), [evidence](ooxml_compatibility_assessment.json) and [Phase4B proposal](workbook_design.md).
+
+
+## Phase4B — guarded package-preserving export
+
+Promoted the Phase4A core to src/ooxml.py, retaining script compatibility defaults. src/submission.py is the sole application generation/availability service: fresh readiness packet, exact supplied-packet comparison, pinned template/header policy, literal row2 edits, independent ZIP/XML/readback verification, companion provenance and post-processing/current-download authorization. Safe filenames and immutable in-memory per-scope materials prevent duplicate actions and stale presentation. Only one explicitly authorized synthetic demonstration is persisted in canonical ignored runtime/demonstrations; no source write or automatic submission.
+
+ProfileProvenance extends decision context with trusted controller extraction-origin/prompt/source/confirmation bindings, distinct from candidate-review provider. UI adapters pass it after existing evidence confirmation, invalidating material changes. A discovered lifecycle bug was fixed: old stale readiness records no longer invalidate a newer current approval; criteria remain unchanged.
+
+Latest owner scope prioritizes exact official formatting: separate labeled JSON provenance/missing-information report instead of recoloring or nonofficial worksheets. Fixed AB2 General Comments carries only deterministic DRAFT safety metadata. Sources, example sheet, print/comments/style/name parts remain preserved. Native Excel remains unverified; overall gate PARTIAL. See [current design](workbook_generation.md) and [validation](workbook_validation.md).
+
+
+## Phase4 milestone acceptance — documentation only
+
+Owner conditionally accepted the educational capstone milestone after Apple Numbers opening/visible field reviewPASS. Existing programmatic verification remainsPASS (673-test baseline); native Microsoft ExcelNOT TESTED and overall compatibilityPARTIAL. No further manual spreadsheet testing required for this milestone. Screenshots do not verify complete contents, structures, comments, print layout or Excel behavior. This accepted limitation must be disclosed in README/final report; it does not alter generation, readiness, verification or submission policies. See workbook_validation.md for the owner record.

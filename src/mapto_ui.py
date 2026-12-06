@@ -75,5 +75,9 @@ def render_readiness(context,history,review,*,assay=None):
             st.success('Human-approved protected draft readiness recorded; no workbook created or request submitted.')
         current=next((r for r in reversed(store.records) if r.scope==context.scope and r.state=='current'),None)
         st.caption('Current readiness: '+('human-approved for protected draft preparation only' if current else 'not approved for draft preparation')+'. No exhaustive terminology-absence claim or submission approval.')
+        from src.submission_ui import render_submission
+        from src.submission import DraftRequest
+        if review is not None and template is not None:
+            render_submission(DraftRequest(load_settings(),context,history,store,review,facts,template,confirmation))
     except ValueError:
         store.invalidate(context.scope);st.error('Readiness evidence is invalid or stale. Revisit the current confirmed context.')

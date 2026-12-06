@@ -18,6 +18,7 @@ from src.models import AssayInput, AssaySemanticProfile, EvidenceItem, MethodApp
 from src.scoring import load_scoring_config, score_pool
 from src.scoring_models import AXES
 from src.scoring_ui import render_scoring_report
+from src.human_decision import ProfileProvenance
 from src.search import search_candidates
 from src.search_ui import _render_result
 
@@ -159,7 +160,7 @@ def _review_track(settings: Settings,snapshot: ExtractionSnapshot,original: Assa
         saved=st.session_state.get(prefix+'_results')
         if saved and saved[0]==signature and database_ready:
             _render_result(saved[1])
-            render_scoring_report(saved[2],clarification_required=bool(saved[3]),profile_origin='extraction_review',revision_token=fingerprint([repr(saved[0]),fingerprint(assay)]),evidence_binding=fingerprint([assay.model_dump(mode='json'),repr(reviewed)]),draft_assay=assay)
+            render_scoring_report(saved[2],clarification_required=bool(saved[3]),profile_origin='extraction_review',revision_token=fingerprint([repr(saved[0]),fingerprint(assay)]),evidence_binding=fingerprint([assay.model_dump(mode='json'),repr(reviewed)]),draft_assay=assay,profile_provenance=ProfileProvenance(kind='reviewed_live_extraction' if snapshot.mode=='live' else 'reviewed_mock_extraction',provider=snapshot.provider_name,prompt_version=snapshot.prompt_version,input_fingerprint=reviewed.input_digest,extraction_fingerprint=reviewed.extraction_digest,confirmation_references=dict(reviewed.confirmations)))
         elif saved:
             st.session_state.pop(prefix+'_results',None)
             st.info('Query, reviewed evidence, configuration or database changed; search/compare again.')

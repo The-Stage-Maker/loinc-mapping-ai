@@ -9,7 +9,7 @@ def history() -> DecisionHistory:
     return st.session_state['human_decision_history']
 
 
-def render_human_review(report, *, origin='manual_assertion', revision_token='', advisory=None, evidence_binding='',related_evidence_fingerprint='',related_evidence_json='',include_mapto=True,assay=None):
+def render_human_review(report, *, origin='manual_assertion', revision_token='', advisory=None, evidence_binding='',related_evidence_fingerprint='',related_evidence_json='',include_mapto=True,assay=None,profile_provenance=None):
     st.subheader(f'Human Mapping Review — {report.profile.mapping_type.title()}')
     store=history()
     from src.mapto_ui import load_mapto,render_mapto,render_readiness
@@ -19,7 +19,7 @@ def render_human_review(report, *, origin='manual_assertion', revision_token='',
         related_evidence_json=review.model_dump_json() if review else ''
     try:
         source=validated_source(report,advisory,origin=origin,revision_token=revision_token) if advisory else None
-        context=context_for(report,origin=origin,source=source,evidence_binding=evidence_binding,related_evidence_fingerprint=related_evidence_fingerprint,related_evidence_json=related_evidence_json)
+        context=context_for(report,origin=origin,source=source,evidence_binding=evidence_binding,related_evidence_fingerprint=related_evidence_fingerprint,related_evidence_json=related_evidence_json,profile_provenance=profile_provenance)
         store.observe(context)
     except ValueError:
         st.error('Decision context failed validation. Reconfirm evidence and compare again.');return

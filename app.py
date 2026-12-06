@@ -9,6 +9,7 @@ from src.search_ui import render_search
 from src.setup_checks import check_setup
 from src.human_decision_ui import history,render_history
 from src.mapto_ui import readiness_history
+from src.submission_ui import draft_session
 
 st.set_page_config(page_title=APP_TITLE, layout='wide')
 st.title(APP_TITLE)
@@ -16,13 +17,14 @@ st.caption(APP_SUBTITLE)
 st.warning('Classroom prototype — not a production clinical system. ' + DISCLAIMER)
 st.info('Use public terminology and synthetic examples only. Do not enter patient '
         'information, PHI, or proprietary organizational data.')
-st.write('Phase 3B: Official MapTo Review and Protected Draft Readiness')
+st.write('Phase 4B: Protected DRAFT Generation and Verified Download')
 try:
     settings = load_settings()
 except (ValidationError, OSError):
     history().begin_render()
     history().end_render()
     readiness_history().synchronize(history())
+    draft_session().synchronize(history(),readiness_history())
     st.error('Configuration is invalid. Check paths and LOINC_VERSION in .env; see .env.example.')
     st.stop()
 
@@ -82,4 +84,5 @@ with st.expander('About and license', expanded=True):
 # Mark decisions stale even when changed/invalid inputs remove the comparison view.
 decision_history.end_render()
 readiness_history().synchronize(decision_history)
+draft_session().synchronize(decision_history,readiness_history())
 render_history(decision_history)

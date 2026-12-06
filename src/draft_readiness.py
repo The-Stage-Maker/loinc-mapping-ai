@@ -191,6 +191,7 @@ class ReadinessHistory:
 
     def synchronize(self,history: DecisionHistory):
         for r in self.records:
+            if r.state!='current':continue
             context=history.contexts.get(r.scope)
             current=history.current(context) if context else None
             if not current or current.decision_id!=r.decision_id:self.invalidate(r.scope)

@@ -53,6 +53,25 @@ class DecisionInput(Contract):
         return self
 
 
+class ProfileProvenance(Contract):
+    kind: Literal['manual','reviewed_mock_extraction','reviewed_live_extraction'] = 'manual'
+    provider: str = ''
+    prompt_version: str = ''
+    input_fingerprint: str = ''
+    extraction_fingerprint: str = ''
+    confirmation_references: dict[str,str] = Field(default_factory=dict)
+
+    @model_validator(mode='after')
+    def extraction_bindings(self):
+        import re
+        if set(self.confirmation_references)-{'component','property','time_aspect','system','scale','method','method_applicability'}:
+            raise ValueError('Unexpected confirmation axis.')
+        if self.kind!='manual' and (not self.provider or not self.prompt_version or
+            not all(re.fullmatch(r'[a-f0-9]{64}',v) for v in [self.input_fingerprint,self.extraction_fingerprint,*self.confirmation_references.values()])):
+            raise ValueError('Reviewed extraction provenance requires bound source fingerprints.')
+        return self
+
+
 class DecisionContext(Contract):
     scope: str
     track: Track
@@ -61,6 +80,7 @@ class DecisionContext(Contract):
     source: ReviewSource
     related_evidence_fingerprint: str = ''
     related_evidence_json: str = ''
+    profile_provenance: ProfileProvenance | None = None
 
 
 class HumanDecision(Contract):
@@ -117,16 +137,17 @@ def checked_report(report: ScoringReport) -> ScoringReport:
 
 
 def context_for(report: ScoringReport, *, origin='manual_assertion', source: ReviewSource | None = None,
-                evidence_binding='', related_evidence_fingerprint='',related_evidence_json='') -> DecisionContext:
+                evidence_binding='', related_evidence_fingerprint='',related_evidence_json='',profile_provenance: ProfileProvenance | None=None) -> DecisionContext:
     fresh = checked_report(report)
     source = source or ReviewSource()
     scope = origin + ':' + fresh.profile.mapping_type
     digest = fingerprint([fresh.model_dump(mode='json'), origin, source.model_dump(), evidence_binding])
     if related_evidence_json and fingerprint(json.loads(related_evidence_json))!=related_evidence_fingerprint:
         raise ValueError('Related evidence snapshot differs from its fingerprint.')
+    if profile_provenance:digest=fingerprint([digest,profile_provenance.model_dump()])
     if related_evidence_fingerprint:digest=fingerprint([digest,related_evidence_fingerprint])
     return DecisionContext(scope=scope, track=fresh.profile.mapping_type, context_fingerprint=digest,
-                           report_json=fresh.model_dump_json(), source=source, related_evidence_fingerprint=related_evidence_fingerprint,related_evidence_json=related_evidence_json)
+                           report_json=fresh.model_dump_json(), source=source, related_evidence_fingerprint=related_evidence_fingerprint,related_evidence_json=related_evidence_json,profile_provenance=profile_provenance)
 
 
 def validated_source(report, result, *, origin, revision_token) -> ReviewSource:

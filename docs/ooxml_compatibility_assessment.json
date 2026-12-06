@@ -1,0 +1,391 @@
+{
+  "gate": "PASS",
+  "target_part": "xl/worksheets/sheet2.xml",
+  "authorized_cells": [
+    "F2",
+    "J2",
+    "K2",
+    "N2"
+  ],
+  "dimension_before": "A1:AB1",
+  "dimension_after": "A1:AB2",
+  "entry_hashes": [
+    {
+      "entry": "[Content_Types].xml",
+      "before": "b5daf7b8299bab76fde873c9ad89261170cc0d68882031a8407c260e6f45d94d",
+      "after": "b5daf7b8299bab76fde873c9ad89261170cc0d68882031a8407c260e6f45d94d",
+      "unchanged": true
+    },
+    {
+      "entry": "_rels/.rels",
+      "before": "73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497",
+      "after": "73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/_rels/workbook.xml.rels",
+      "before": "24612fb23445b0b316a33b6bfc513e887916020d875f6b64b7a48f56a21e5fb2",
+      "after": "24612fb23445b0b316a33b6bfc513e887916020d875f6b64b7a48f56a21e5fb2",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/workbook.xml",
+      "before": "8a7879f4710a23d89834c0081df21c0e34ee8b96050f7a08c0d3a84062c3d73f",
+      "after": "8a7879f4710a23d89834c0081df21c0e34ee8b96050f7a08c0d3a84062c3d73f",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/theme/theme1.xml",
+      "before": "ea7678093691b7c2abe37d2fef425965934a555414fcf9c0a176d986ae578d87",
+      "after": "ea7678093691b7c2abe37d2fef425965934a555414fcf9c0a176d986ae578d87",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/worksheets/sheet3.xml",
+      "before": "5e4a533058ccd06e64a5fac2848aed931ab35eb50bfbc159537487959b33e9d1",
+      "after": "5e4a533058ccd06e64a5fac2848aed931ab35eb50bfbc159537487959b33e9d1",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/worksheets/sheet2.xml",
+      "before": "4c30ececf313c2edbec9e801bfc41e404225ac3e0004da94e1e6e278db180977",
+      "after": "5f11d0ed37d9480e4f93fc028c8541636f120203e684f4a83f17e50463070161",
+      "unchanged": false
+    },
+    {
+      "entry": "xl/worksheets/_rels/sheet2.xml.rels",
+      "before": "cca81194ab374be0b475b5cec173b4b73e97c49b278d7f3c5de3e64b5721c3d6",
+      "after": "cca81194ab374be0b475b5cec173b4b73e97c49b278d7f3c5de3e64b5721c3d6",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/worksheets/_rels/sheet3.xml.rels",
+      "before": "4789594b6bb99400a2b3d4896e74740b9daae9d65a99c0c05b3e61b08efa0094",
+      "after": "4789594b6bb99400a2b3d4896e74740b9daae9d65a99c0c05b3e61b08efa0094",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/worksheets/sheet1.xml",
+      "before": "a918011e0f50239cb7a82e8c0781d1867c13eea6911eddcaffe466b87379fd67",
+      "after": "a918011e0f50239cb7a82e8c0781d1867c13eea6911eddcaffe466b87379fd67",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/drawings/vmlDrawing2.vml",
+      "before": "67b39e5489320d10924ae3397555c64b94c852601ff8406a7b33b1a8ec8a9727",
+      "after": "67b39e5489320d10924ae3397555c64b94c852601ff8406a7b33b1a8ec8a9727",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/styles.xml",
+      "before": "8ce33b0dfadbe2efae737341b13185d450a1b809af0013d9efd35121d05549eb",
+      "after": "8ce33b0dfadbe2efae737341b13185d450a1b809af0013d9efd35121d05549eb",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/sharedStrings.xml",
+      "before": "b461b6d48f0b0b1d131a3e17ccef03e3e1c26a6840ff701c1f5814ce821f3089",
+      "after": "b461b6d48f0b0b1d131a3e17ccef03e3e1c26a6840ff701c1f5814ce821f3089",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/drawings/vmlDrawing1.vml",
+      "before": "a2af49ee24393ea717e99031b76f529a61459929d389c638fab127d393c68fd6",
+      "after": "a2af49ee24393ea717e99031b76f529a61459929d389c638fab127d393c68fd6",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/comments1.xml",
+      "before": "6777738936c04f15900fde6aa106f8560e30907aefc9ae20dc4a621faf3f85d9",
+      "after": "6777738936c04f15900fde6aa106f8560e30907aefc9ae20dc4a621faf3f85d9",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/printerSettings/printerSettings1.bin",
+      "before": "625539d51ea223bd4ef1f3bdc47869fe1761935daf80d3cab09e146d4d3447cd",
+      "after": "625539d51ea223bd4ef1f3bdc47869fe1761935daf80d3cab09e146d4d3447cd",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/printerSettings/printerSettings2.bin",
+      "before": "4feaed8e9d9bc862b0c7a8b72f5bd0d8e125310d68c93da5475ff416eae9349c",
+      "after": "4feaed8e9d9bc862b0c7a8b72f5bd0d8e125310d68c93da5475ff416eae9349c",
+      "unchanged": true
+    },
+    {
+      "entry": "docProps/core.xml",
+      "before": "70ec3bd5bde63ac58598185604da0a12403a17559fe0c5afe1de3461a9501996",
+      "after": "70ec3bd5bde63ac58598185604da0a12403a17559fe0c5afe1de3461a9501996",
+      "unchanged": true
+    },
+    {
+      "entry": "xl/comments2.xml",
+      "before": "6777738936c04f15900fde6aa106f8560e30907aefc9ae20dc4a621faf3f85d9",
+      "after": "6777738936c04f15900fde6aa106f8560e30907aefc9ae20dc4a621faf3f85d9",
+      "unchanged": true
+    },
+    {
+      "entry": "docProps/app.xml",
+      "before": "fe3a45ba1c8d4c5b9424e733a450accc28fdb33164f79871f3b4ace42e6409ee",
+      "after": "fe3a45ba1c8d4c5b9424e733a450accc28fdb33164f79871f3b4ace42e6409ee",
+      "unchanged": true
+    }
+  ],
+  "inventory_identical": true,
+  "zip_crc": "PASS",
+  "xml_well_formed": "PASS",
+  "all_non_target_bytes_identical": true,
+  "target_structural_comparison": "PASS",
+  "unrelated_target_xml_bytes_identical": true,
+  "openpyxl_readback": "PASS",
+  "cells": {
+    "F2": {
+      "input": "Synthetic compatibility probe \u2014 NOT a submission",
+      "openpyxl_raw": "Synthetic compatibility probe \u2014 NOT a submission",
+      "logical_value": "Synthetic compatibility probe \u2014 NOT a submission",
+      "type": "s",
+      "style_id": 0,
+      "has_formula": false
+    },
+    "J2": {
+      "input": "  Synthetic \u03b1 & <\u03b2>\nLiteral text  ",
+      "openpyxl_raw": "  Synthetic \u03b1 & <\u03b2>\nLiteral text  ",
+      "logical_value": "  Synthetic \u03b1 & <\u03b2>\nLiteral text  ",
+      "type": "s",
+      "style_id": 0,
+      "has_formula": false
+    },
+    "K2": {
+      "input": "=SYNTHETIC()",
+      "openpyxl_raw": "=SYNTHETIC()",
+      "logical_value": "=SYNTHETIC()",
+      "type": "s",
+      "style_id": 0,
+      "has_formula": false
+    },
+    "N2": {
+      "input": "Synthetic literal _x0041_ and _x005F_",
+      "openpyxl_raw": "Synthetic literal _x005F_x0041_ and _x005F_x005F_",
+      "logical_value": "Synthetic literal _x0041_ and _x005F_",
+      "type": "s",
+      "style_id": 0,
+      "has_formula": false
+    }
+  },
+  "native_excel_verified": false,
+  "zip_binary_identity_claimed": false,
+  "purpose": "Phase4A compatibility experiment only; no approved submission DRAFT/generator/UI",
+  "patch_spans": [
+    {
+      "start": 548,
+      "end": 554,
+      "new_bytes": 6
+    },
+    {
+      "start": 3667,
+      "end": 3667,
+      "new_bytes": 434
+    }
+  ],
+  "template_sha256": "7e13ef990d6dd821dd657625d20fd2f6e43ce76a16dd935f6eadfcf894a63d98",
+  "original_unchanged": true,
+  "literal_cases": [
+    {
+      "case": "ordinary",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "Synthetic ordinary compatibility text",
+        "openpyxl_raw": "Synthetic ordinary compatibility text",
+        "logical_value": "Synthetic ordinary compatibility text",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "unicode",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "Synthetic \u03b1 \u03b2 \u65e5\u672c\u8a9e \ud83e\uddea",
+        "openpyxl_raw": "Synthetic \u03b1 \u03b2 \u65e5\u672c\u8a9e \ud83e\uddea",
+        "logical_value": "Synthetic \u03b1 \u03b2 \u65e5\u672c\u8a9e \ud83e\uddea",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "whitespace",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "  Synthetic leading and trailing whitespace  ",
+        "openpyxl_raw": "  Synthetic leading and trailing whitespace  ",
+        "logical_value": "  Synthetic leading and trailing whitespace  ",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "multiline",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "Synthetic first line\nsecond line\r\nthird line",
+        "openpyxl_raw": "Synthetic first line\nsecond line_x000D_\nthird line",
+        "logical_value": "Synthetic first line\nsecond line\r\nthird line",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "xml_sensitive",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "Synthetic <tag> & \"quotes\" and apostrophe'",
+        "openpyxl_raw": "Synthetic <tag> & \"quotes\" and apostrophe'",
+        "logical_value": "Synthetic <tag> & \"quotes\" and apostrophe'",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "equals",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "=1+1",
+        "openpyxl_raw": "=1+1",
+        "logical_value": "=1+1",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "plus",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "+SYNTHETIC",
+        "openpyxl_raw": "+SYNTHETIC",
+        "logical_value": "+SYNTHETIC",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "minus",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "-SYNTHETIC",
+        "openpyxl_raw": "-SYNTHETIC",
+        "logical_value": "-SYNTHETIC",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "at",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "@SYNTHETIC",
+        "openpyxl_raw": "@SYNTHETIC",
+        "logical_value": "@SYNTHETIC",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "leading_tab",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "\t=1+1",
+        "openpyxl_raw": "\t=1+1",
+        "logical_value": "\t=1+1",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "leading_space",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "  +SYNTHETIC",
+        "openpyxl_raw": "  +SYNTHETIC",
+        "logical_value": "  +SYNTHETIC",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "ooxml_literal",
+      "synthetic": true,
+      "result": "PASS",
+      "cell": {
+        "input": "Synthetic _x0041_ _x005F_ _x0000_ _x005F_x0041_",
+        "openpyxl_raw": "Synthetic _x005F_x0041_ _x005F_x005F_ _x005F_x0000_ _x005F_x005F_x0041_",
+        "logical_value": "Synthetic _x0041_ _x005F_ _x0000_ _x005F_x0041_",
+        "type": "s",
+        "style_id": 0,
+        "has_formula": false
+      }
+    },
+    {
+      "case": "nul",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    },
+    {
+      "case": "control",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    },
+    {
+      "case": "c1",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    },
+    {
+      "case": "surrogate",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    },
+    {
+      "case": "noncharacter",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    },
+    {
+      "case": "length",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    },
+    {
+      "case": "utf16_length",
+      "synthetic": true,
+      "result": "SAFE_REJECTION"
+    }
+  ],
+  "temporary_probe_deleted": true,
+  "programmatic_gate": "PASS",
+  "native_excel_gate": "NOT_VERIFIED",
+  "overall_gate": "PARTIAL",
+  "remaining_uncertainty": "No native Excel rendering, repair-dialog, comment-display or print-layout verification.",
+  "openpyxl_note": "3.1.5 does not decode ST_Xstring escape sequences in inline cells; raw encoded read-back and independent single-pass logical decoding both checked."
+}

@@ -2,7 +2,7 @@
 
 ## Scope and authority
 - Read `PROJECT_SPEC.md` in full before changing the project. Read `docs/implementation_plan.md` for milestones, decisions, and acceptance gates.
-- Follow the user's latest explicit scope. Phase 3B offline direct MapTo review and protected new-term draft readiness are implemented; stop for owner review before Phase4. No external/API calls, spending, ledger/config/limit changes, new dependencies, official source/template/database writes, workbook generation, commits or pushes. Preserve fifteen attempts, both false live gates, Mock default and all historical results.
+- Follow the user's latest explicit scope. Phase4 is CONDITIONALLY ACCEPTED for the educational capstone: programmatic PASS (existing673-test baseline), owner-reported Apple Numbers opening/visible review PASS, native Microsoft Excel NOT TESTED, overall compatibility PARTIAL. No additional manual spreadsheet testing is required for this milestone. Disclose the accepted native Excel limitation in README/final report; preserve all historical evidence/artifacts/policies/API settings/ledger. Documentation update only; recommend owner-authorized Phase4 commit/push then separately scoped Phase5. No commits/pushes, API calls/spending/installations or Phase5 implementation authorized here.
 - Work in this existing repository, `The-Stage-Maker/loinc-mapping-ai`. Do not initialize another repository or create a nested project root. Keep the repository name; the approved product title is AI-Assisted LOINC Mapping System, with subtitle Evidence-Grounded Candidate Discovery, Semantic Review, and New-Term Request Preparation.
 - Do not install packages, commit, or push without explicit user approval. Do not overwrite user changes. Explain significant architectural changes before implementing them.
 - Do not modify or copy originals in `../loinc-source-files/` until authorized. Read-only inspection is allowed. Never overwrite the submission template.
@@ -104,3 +104,24 @@
 - Score the deduplicated target pool independently with unchanged policies and confirmed track. Eligible MapTo targets require the same human-decision service, rationale and confirmation in a separate scope; no source score/eligibility inheritance. Bind decisions to detached relationship evidence.
 - Readiness distinguishes missing essentials, known eligible candidates, unresolved investigation/relationships, human review and template blockers. Missing information alone is not no-match. Keep optional Method UNKNOWN when supported; do not upgrade inferred values.
 - Phase4 must consume ReadinessHistory.for_draft with current settings/history/context/facts: recheck approval, relationships, template and policy. A packet permits protected draft preparation only; no submission approval, exhaustive search or clinical validation claim. Session history is local and non-durable.
+
+
+## Workbook preservation gate
+- Read docs/workbook_template_inspection.json, docs/workbook_design.md and docs/workbook_validation.md. Current openpyxl load/save drops two referenced printerSettings parts/relationships and rewrites comments/VML. Owner explicitly required stopping on important feature loss; no fidelity exception was granted.
+- Do not offer the temporary compatibility probe as a verified DRAFT. No app export was implemented. Any new writing-method proposal must first demonstrate package/relationship/printer/comment/style/example preservation and receive separately scoped authorization before resuming.
+- Future generation must use a fresh guarded readiness packet, literal-safe cell handling, independent verification and context-bound download invalidation. These safeguards are requirements, not already completed Phase4 features. No automatic submission.
+
+
+## Phase4A experimental OOXML probe
+- scripts/ooxml_compatibility.py is now a compatibility wrapper over the promoted src/ooxml.py core; the fixed-synthetic probe remains an experiment, not an authorized export service. App generation must use src/submission.py and the fresh guard. Native Excel compatibility is not established by package readback.
+- Preserve every non-target ZIP payload byte and unrelated worksheet byte; identify parts via relationships and cells via verified headers. Pin template hash, bound packages/XML/coordinates, reject unsupported protected/signed/encrypted/external/executable structures, and never overwrite populated cells/formulas.
+- Candidate outputs are ZIP copies with surgical inline-string cell patches, never openpyxl saves. Keep explicit ST_Xstring encoding/raw-reader/logical-value distinctions; reject invalid controls/lengths without silent edits. No formula evaluation or automatic submission.
+- Original workbook_template_inspection.json remains immutable historical failure evidence. New evidence is docs/ooxml_compatibility_assessment.json; no probe is an approved DRAFT or downloadable app artifact. Native Excel rendering/repair/comment/print behavior remains unverified. The historical Phase4A review gate was superseded by approved Phase4B implementation and conditional Phase4 acceptance; see workbook_validation.md.
+
+
+## Protected generation and download maintenance
+- Read docs/workbook_generation.md. Pin the inspected template hash; verify header mapping and only row2 F/J/K/N/V/W/X/Y/Z/AA plus fixed deterministic AB2 safety text. No clinical narrative, identity, code or unsupported field invention. Preserve all non-target payloads and unrelated worksheet bytes; never save candidates through openpyxl.
+- Authorize freshly through ReadinessHistory.for_draft, reject supplied-packet inequality, independently verify outputs, recheck current authorization after processing/before download presentation. No UI/model/score/empty-pool bypass. Keep submission_ready=false.
+- Preserve separate manual/Mock/live extraction provenance and confirmation bindings; never equate candidate-review provider with extraction origin. Inferred and unknown facts stay labeled. Companion JSON is application-generated, not part of the official template; formatting is not changed to convey provenance.
+- Session cache generation is explicit and deduplicated per approved packet/track. Changes withdraw current downloads; externally retained files/previously issued download links cannot be revoked. No production authentication/clinical validation claim.
+- Retain the ONE ignored runtime/demonstrations Phase4B workbook/companion/manifest; do not regenerate duplicates or delete them. Phase4 is conditionally accepted after the owner Numbers review; no further manual spreadsheet tests required. Native Excel remains NOT TESTED and compatibility PARTIAL; do not claim PASS without evidence. No Phase5 until separate authorization.
