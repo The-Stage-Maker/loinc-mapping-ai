@@ -1,0 +1,127 @@
+{
+  "policy": "final-human-review-v1",
+  "provider_calls": 0,
+  "independent_or_live_validation": false,
+  "cases": [
+    {
+      "case": "DEV21-normal",
+      "historical_task": "A-v2.1",
+      "unchanged_outcome_sha256": "41fda762d18a596bb054f1255fe19afeeedf419755b30741a84841653f2f8eba",
+      "development_informed_policy_workflow_replay": true,
+      "actual_owner_actions": false,
+      "before_investigation": {
+        "positive_axes": [
+          "component",
+          "property",
+          "time_aspect",
+          "system",
+          "scale"
+        ],
+        "approval_blocked": true
+      },
+      "after_labeled_test_investigation": {
+        "eligible": [
+          "5763-8"
+        ],
+        "points": [
+          92.0
+        ],
+        "blocked_axes": [],
+        "independent_conflicts": []
+      }
+    },
+    {
+      "case": "DEV21-normal",
+      "historical_task": "D-v2.1",
+      "unchanged_outcome_sha256": "3a1bbcf38a5903eb8f6bf6a3a2bee1dd3ad86a8f4af8ef7fb039827dc22212a8",
+      "development_informed_policy_workflow_replay": true,
+      "actual_owner_actions": false,
+      "before_investigation": {
+        "positive_axes": [
+          "component",
+          "property",
+          "time_aspect",
+          "system",
+          "scale"
+        ],
+        "approval_blocked": true
+      },
+      "after_labeled_test_investigation": {
+        "eligible": [
+          "5763-8"
+        ],
+        "points": [
+          92.0
+        ],
+        "blocked_axes": [],
+        "independent_conflicts": []
+      }
+    },
+    {
+      "case": "DEV21-missing",
+      "historical_task": "D-v2.1",
+      "unchanged_outcome_sha256": "c6475288ccb0368005eae7ba0f351d33a0da0ecd0c2d1b285251298067f9781e",
+      "development_informed_policy_workflow_replay": true,
+      "actual_owner_actions": false,
+      "before_investigation": {
+        "positive_axes": [
+          "component",
+          "property",
+          "time_aspect",
+          "scale"
+        ],
+        "approval_blocked": true
+      },
+      "after_labeled_test_investigation": {
+        "eligible": [],
+        "points": [],
+        "blocked_axes": [],
+        "independent_conflicts": []
+      }
+    },
+    {
+      "case": "DEV21-contradictory",
+      "historical_task": "D-v2.1",
+      "unchanged_outcome_sha256": "5dd11c385c988cf14baf88576fc68c2463dadfca36fc40707737abff3e478359",
+      "development_informed_policy_workflow_replay": true,
+      "actual_owner_actions": false,
+      "before_investigation": {
+        "positive_axes": [
+          "component",
+          "time_aspect",
+          "system",
+          "scale"
+        ],
+        "approval_blocked": true
+      },
+      "after_labeled_test_investigation": {
+        "eligible": [],
+        "points": [],
+        "blocked_axes": [
+          "property"
+        ],
+        "independent_conflicts": [
+          {
+            "axis": "property",
+            "origin": "independently detected; not model extraction",
+            "model_state": "known",
+            "assertions": [
+              {
+                "value": "MCnc",
+                "source_field": "description",
+                "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+                "possible": false
+              },
+              {
+                "value": "SCnc",
+                "source_field": "supporting_notes",
+                "quote": "The reported property is substance concentration.",
+                "possible": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "scope": "Phase6B-1T offline single-directory HTTPS readiness",
+  "full_suite": {
+    "passed": 1137,
+    "seconds": 69.91
+  },
+  "new_tests": 85,
+  "focused_suite": {
+    "passed": 85,
+    "seconds": 0.31
+  },
+  "historical_cases": 48,
+  "archived_candidate_review_replays": 9,
+  "setup_PASS": 19,
+  "SQLite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "dependency_check": "PASS",
+  "protected_baseline_files": 520,
+  "unchanged_protected_files": 516,
+  "intentional_status_docs": [
+    "docs/ui_refinement_backlog.md",
+    "docs/implementation_plan.md",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "pins_verified": {
+    "evaluation/freezes/3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f/manifest.json": 94,
+    "evaluation/final_application_binding.json": 134,
+    "evaluation/semantic_v2_1/development_preparation.json": 125,
+    "docs/phase6b1_verification.json": 18
+  },
+  "local_directory_policy_ignored_untracked": true,
+  "local_retrieval_enabled": false,
+  "owner_grant_present": false,
+  "actual_claims_present": false,
+  "original_locked_entry_unchanged": true,
+  "real_DNS_HTTP_TLS_endpoint_or_API_requests": 0,
+  "additional_spending": 0,
+  "both_AI_gates_disabled": true,
+  "mock_default_unchanged": true,
+  "ledger": {
+    "attempts": 29,
+    "success": 23,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.14668875,
+    "unknown_held_usd": 0.024,
+    "remaining_under_previously_approved_5_usd": 4.82931125
+  },
+  "sensitive_ignore_probes": 16,
+  "actual_runtime_files_ignored_untracked": 175,
+  "private_site_and_credential_scan": "PASS values not displayed",
+  "new_implementation_hashes": {
+    "config/test_directory.example.json": "b770a098a2c91472d25f3e954587a9599efdb4708ba0dace11122bb5b3af008e",
+    "scripts/verify_directory_transport.py": "3a46b9976fc32d0611fc88f6cf255a033000e6f556dc6435bee3bcbd37cc5439",
+    "src/web_sources/directory_dns.py": "a711f21596bcd1d442e93938a0f35b657b9856d847a2dbaa767de95caa928f16",
+    "src/web_sources/directory_policy.py": "3c36f552f1bcf6aab538a0c432068879142e14913388e10e3a432b595d2f7df2",
+    "src/web_sources/directory_transport.py": "25789e2d6bfac0d9bd979c2102e04babfc7df7e5cc9b0c9fa544665b46feea29",
+    "src/web_sources/directory_verification.py": "5bf378826c062237b798715bb9191cd1d9b58efa1f304ab843cd102cda66e56a",
+    "tests/test_directory_transport.py": "eeed960e5ccd1ff520728048abef962c51a0a620db6aa024dced48905dbdca30"
+  },
+  "transport_implementation_binding": "0c2fa7d56d9fd2aa10199209293beb11d0aa6fd3d77fd967ac9a006994f2b9f4",
+  "actual_website_permission": "NOT_REVIEWED",
+  "real_website_or_TLS_compatibility": "NOT_TESTED",
+  "remaining_cohort_or_Condition_E_execution": false,
+  "installations_commits_pushes": 0
+}

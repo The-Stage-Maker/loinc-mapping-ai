@@ -1,0 +1,56 @@
+[
+  {
+    "case_id": "DEV21-normal",
+    "input": {
+      "local_name": "Synthetic Zinc normal",
+      "mapping_type": "result",
+      "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+      "component_hint": "Zinc",
+      "specimen": "serum or plasma",
+      "units": "mg/L",
+      "result_format": "quantitative",
+      "collection_timing": "point in time",
+      "method": null,
+      "instrument": null,
+      "reagent_kit": null,
+      "typical_answers": [],
+      "supporting_notes": null
+    }
+  },
+  {
+    "case_id": "DEV21-missing",
+    "input": {
+      "local_name": "Synthetic Zinc missing",
+      "mapping_type": "result",
+      "description": "Zinc mass concentration, point in time, quantitative.",
+      "component_hint": "Zinc",
+      "specimen": null,
+      "units": null,
+      "result_format": "quantitative",
+      "collection_timing": "point in time",
+      "method": null,
+      "instrument": null,
+      "reagent_kit": null,
+      "typical_answers": [],
+      "supporting_notes": null
+    }
+  },
+  {
+    "case_id": "DEV21-contradictory",
+    "input": {
+      "local_name": "Synthetic Zinc contradictory",
+      "mapping_type": "result",
+      "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+      "component_hint": "Zinc",
+      "specimen": "serum or plasma",
+      "units": null,
+      "result_format": "quantitative",
+      "collection_timing": "point in time",
+      "method": null,
+      "instrument": null,
+      "reagent_kit": null,
+      "typical_answers": [],
+      "supporting_notes": "The reported property is substance concentration."
+    }
+  }
+]

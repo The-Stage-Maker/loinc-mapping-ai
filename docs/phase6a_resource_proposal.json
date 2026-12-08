@@ -1,0 +1,43 @@
+{
+  "version": "final-app-resource-proposal-v1",
+  "status": "PROSPECTIVE_NOT_AUTHORIZED",
+  "provider_calls": 0,
+  "source": "Synthetic normal engineering fixture with AUTOMATED TEST confirmations/investigations only; no owner approval",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "reasoning": "low",
+  "proposed_limits": {
+    "extraction_input": 16000,
+    "extraction_output": 8000,
+    "review_input": 45000,
+    "review_output": 8000,
+    "cumulative_estimated_budget": 5
+  },
+  "actual_serialized_bounds": {
+    "normal_extraction": 11228,
+    "normal_catalog_review_current_output4000": 21070,
+    "normal_catalog_review_proposed_output8000": 21070
+  },
+  "wire_flags": {
+    "store": false,
+    "tools": [],
+    "background": false,
+    "retries": 0
+  },
+  "maximum_reservations": {
+    "extraction": 0.048,
+    "catalog_review": 0.06975,
+    "two_call_demo": 0.11775
+  },
+  "historical_accounted_usd": 0.17068875,
+  "worst_case_after_two_demo_reservations_usd": 0.28843875,
+  "remaining_under5_after_worst_case_demo_usd": 4.71156125,
+  "proposed_attempts": {
+    "base": 29,
+    "maximum_new": 2,
+    "prospective_cumulative_ceiling": 31
+  },
+  "active_settings_unchanged": true,
+  "closed_grants_not_reusable": true,
+  "review_settings_blocker": "Legacy review_settings downcasts to15-request/.25/4000-output settings; a separately approved versioned scoped adapter is needed, not silent expansion.",
+  "approval_required": "Exact current input/component/prompt/schema/version/hash and first extraction fingerprint; then actual eligible human-reviewed catalog context fingerprint and deliberate separate review transfer consent. No second call without supported eligible context; no retry/substitution/probes."
+}

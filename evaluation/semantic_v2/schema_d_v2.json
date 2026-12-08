@@ -1,0 +1,433 @@
+{
+  "$defs": {
+    "Absence": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "absence",
+          "title": "Kind",
+          "type": "string"
+        },
+        "track": {
+          "enum": [
+            "order",
+            "result"
+          ],
+          "title": "Track",
+          "type": "string"
+        },
+        "source_field": {
+          "enum": [
+            "local_name",
+            "description",
+            "component_hint",
+            "specimen",
+            "units",
+            "result_format",
+            "collection_timing",
+            "method",
+            "instrument",
+            "reagent_kit",
+            "typical_answers",
+            "supporting_notes"
+          ],
+          "title": "Source Field",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "track",
+        "source_field"
+      ],
+      "title": "Absence",
+      "type": "object"
+    },
+    "Conflicted": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "const": "conflicted",
+          "title": "State",
+          "type": "string"
+        },
+        "value": {
+          "const": null,
+          "title": "Value",
+          "type": "null"
+        },
+        "provenance": {
+          "const": "unknown",
+          "title": "Provenance",
+          "type": "string"
+        },
+        "assertions": {
+          "items": {
+            "$ref": "#/$defs/Known"
+          },
+          "maxItems": 4,
+          "minItems": 2,
+          "title": "Assertions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "state",
+        "value",
+        "provenance",
+        "assertions"
+      ],
+      "title": "Conflicted",
+      "type": "object"
+    },
+    "Known": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "const": "known",
+          "title": "State",
+          "type": "string"
+        },
+        "value": {
+          "minLength": 1,
+          "title": "Value",
+          "type": "string"
+        },
+        "provenance": {
+          "enum": [
+            "explicit",
+            "inferred"
+          ],
+          "title": "Provenance",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Quote"
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rationale"
+        }
+      },
+      "required": [
+        "state",
+        "value",
+        "provenance",
+        "evidence",
+        "rationale"
+      ],
+      "title": "Known",
+      "type": "object"
+    },
+    "Notice": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified",
+            "do_not_infer_method",
+            "unresolved_value",
+            "eligibility_uncertainty",
+            "material_contradiction",
+            "unclassified",
+            "global_integrity"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "axis": {
+          "anyOf": [
+            {
+              "enum": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "type": "string"
+            },
+            {
+              "const": "all",
+              "type": "string"
+            }
+          ],
+          "title": "Axis"
+        },
+        "proposed_severity": {
+          "enum": [
+            "informational",
+            "advisory",
+            "blocking"
+          ],
+          "title": "Proposed Severity",
+          "type": "string"
+        },
+        "stage": {
+          "enum": [
+            "extraction",
+            "review",
+            "eligibility"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "detail": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Detail"
+        }
+      },
+      "required": [
+        "code",
+        "axis",
+        "proposed_severity",
+        "stage",
+        "detail"
+      ],
+      "title": "Notice",
+      "type": "object"
+    },
+    "Profile": {
+      "additionalProperties": false,
+      "properties": {
+        "track": {
+          "enum": [
+            "order",
+            "result"
+          ],
+          "title": "Track",
+          "type": "string"
+        },
+        "readings": {
+          "items": {
+            "$ref": "#/$defs/Reading"
+          },
+          "maxItems": 7,
+          "minItems": 7,
+          "title": "Readings",
+          "type": "array"
+        },
+        "notices": {
+          "items": {
+            "$ref": "#/$defs/Notice"
+          },
+          "maxItems": 16,
+          "title": "Notices",
+          "type": "array"
+        }
+      },
+      "required": [
+        "track",
+        "readings",
+        "notices"
+      ],
+      "title": "Profile",
+      "type": "object"
+    },
+    "Quote": {
+      "additionalProperties": false,
+      "properties": {
+        "track": {
+          "enum": [
+            "order",
+            "result"
+          ],
+          "title": "Track",
+          "type": "string"
+        },
+        "source_field": {
+          "enum": [
+            "local_name",
+            "description",
+            "component_hint",
+            "specimen",
+            "units",
+            "result_format",
+            "collection_timing",
+            "method",
+            "instrument",
+            "reagent_kit",
+            "typical_answers",
+            "supporting_notes"
+          ],
+          "title": "Source Field",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "item_index": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Item Index"
+        }
+      },
+      "required": [
+        "track",
+        "source_field",
+        "text",
+        "item_index"
+      ],
+      "title": "Quote",
+      "type": "object"
+    },
+    "Reading": {
+      "additionalProperties": false,
+      "properties": {
+        "axis": {
+          "enum": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "title": "Axis",
+          "type": "string"
+        },
+        "meaning": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Known"
+            },
+            {
+              "$ref": "#/$defs/Unknown"
+            },
+            {
+              "$ref": "#/$defs/Conflicted"
+            }
+          ],
+          "title": "Meaning"
+        }
+      },
+      "required": [
+        "axis",
+        "meaning"
+      ],
+      "title": "Reading",
+      "type": "object"
+    },
+    "Uncertainty": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "uncertainty",
+          "title": "Kind",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Quote"
+        }
+      },
+      "required": [
+        "kind",
+        "evidence"
+      ],
+      "title": "Uncertainty",
+      "type": "object"
+    },
+    "Unknown": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "const": "unknown",
+          "title": "State",
+          "type": "string"
+        },
+        "value": {
+          "const": null,
+          "title": "Value",
+          "type": "null"
+        },
+        "provenance": {
+          "const": "unknown",
+          "title": "Provenance",
+          "type": "string"
+        },
+        "explanation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Absence"
+            },
+            {
+              "$ref": "#/$defs/Uncertainty"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Explanation"
+        }
+      },
+      "required": [
+        "state",
+        "value",
+        "provenance",
+        "explanation"
+      ],
+      "title": "Unknown",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "component_version": {
+      "const": "semantic-extraction-v2.0",
+      "title": "Component Version",
+      "type": "string"
+    },
+    "mapping_type": {
+      "enum": [
+        "order",
+        "result",
+        "both"
+      ],
+      "title": "Mapping Type",
+      "type": "string"
+    },
+    "profiles": {
+      "items": {
+        "$ref": "#/$defs/Profile"
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "title": "Profiles",
+      "type": "array"
+    }
+  },
+  "required": [
+    "component_version",
+    "mapping_type",
+    "profiles"
+  ],
+  "title": "Response",
+  "type": "object"
+}

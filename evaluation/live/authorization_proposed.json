@@ -1,0 +1,49 @@
+{
+  "status": "PROPOSED_NOT_APPROVED",
+  "owner_approval_record": null,
+  "selection_sha256": "7a28508073c46e9b935ea59600d35e722891d27f97e18d0234efaab299fa6542",
+  "preparation_sha256": "fb67820eb00096b44382666c0216c0525bbf1cfdab17b92649c2c0e6fc5e4d9e",
+  "baseline_history_sha256": "6ab5b0ff6b6d907e2c669e7bcf0edf5c559624d6b430274022a3f520faebbe82",
+  "baseline_attempts": 15,
+  "cumulative_ceiling": 19,
+  "per_request_reservation_usd": 0.024,
+  "four_attempt_reservations_usd": 0.096,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "max_input_tokens": 8000,
+  "max_output_tokens": 4000,
+  "budget_usd": 0.25,
+  "slots": [
+    {
+      "task": "A",
+      "case_id": "EVAL-01",
+      "track": "result",
+      "input_sha256": "25103632c07f7aec80b6e70e9a2ccd06eb7f4d7af7ded2eacd5e0e6d39120de1",
+      "request_key": "8e777fcbe9306e0a810a7e3ed342d9b1fd09f7bd8c16f497109dc604806f36c0",
+      "expected_previous_attempts": 15
+    },
+    {
+      "task": "D",
+      "case_id": "EVAL-01",
+      "track": "result",
+      "input_sha256": "25103632c07f7aec80b6e70e9a2ccd06eb7f4d7af7ded2eacd5e0e6d39120de1",
+      "request_key": "3dbc858717cd94528c0b2c01b758dfd25598c5c9738e35c984c0909ebe0bc21f",
+      "expected_previous_attempts": 16
+    },
+    {
+      "task": "A",
+      "case_id": "EVAL-09",
+      "track": "result",
+      "input_sha256": "441451c8da75c90cc21533421f54bbe4c39c5a7fd472135cf5509f02cfaffdf0",
+      "request_key": "15ba061d7a02a75267bc0b7a0f5cd6c274ecc8e3df602f4dff51419ada298d68",
+      "expected_previous_attempts": 17
+    },
+    {
+      "task": "D",
+      "case_id": "EVAL-09",
+      "track": "result",
+      "input_sha256": "441451c8da75c90cc21533421f54bbe4c39c5a7fd472135cf5509f02cfaffdf0",
+      "request_key": "5d20dcef0701fb0e2ff6d0da9efa16e3166da59b7059839efe9860bd9e265321",
+      "expected_previous_attempts": 18
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "case_id": "FV2-01",
+    "input": {
+      "local_name": "Fresh validation lithium result",
+      "mapping_type": "result",
+      "description": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+      "component_hint": "Lithium",
+      "specimen": "serum or plasma",
+      "units": "mmol/L",
+      "result_format": "quantitative",
+      "collection_timing": "point in time",
+      "method": null,
+      "instrument": null,
+      "reagent_kit": null,
+      "typical_answers": [],
+      "supporting_notes": null
+    }
+  },
+  {
+    "case_id": "FV2-02",
+    "input": {
+      "local_name": "Fresh validation vitamin B12 result",
+      "mapping_type": "result",
+      "description": "Vitamin B12 mass concentration, point in time, quantitative. The specimen is not specified. The method is not specified.",
+      "component_hint": "Vitamin B12",
+      "specimen": null,
+      "units": null,
+      "result_format": "quantitative",
+      "collection_timing": "point in time",
+      "method": null,
+      "instrument": null,
+      "reagent_kit": null,
+      "typical_answers": [],
+      "supporting_notes": null
+    }
+  },
+  {
+    "case_id": "FV2-03",
+    "input": {
+      "local_name": "Fresh validation copper disagreement",
+      "mapping_type": "result",
+      "description": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+      "component_hint": "Copper",
+      "specimen": "serum or plasma",
+      "units": null,
+      "result_format": "quantitative",
+      "collection_timing": "point in time",
+      "method": null,
+      "instrument": null,
+      "reagent_kit": null,
+      "typical_answers": [],
+      "supporting_notes": "The reported property is substance concentration."
+    }
+  }
+]

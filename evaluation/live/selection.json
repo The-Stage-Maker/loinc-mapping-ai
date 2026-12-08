@@ -1,0 +1,159 @@
+{
+  "seed": "loinc-capstone-heldout-v1",
+  "algorithm": "SHA256(seed+case_id), ascending hex/case_id; source annotations only",
+  "eligible_order": {
+    "pair1": [
+      {
+        "case_id": "EVAL-01",
+        "track": "result",
+        "hash": "b8cfbe64cf21c9ece6c189415b76f7860e2bdcee5595b3454ac01ace35f567ec",
+        "stratum": "straightforward",
+        "raw_sha256": "25103632c07f7aec80b6e70e9a2ccd06eb7f4d7af7ded2eacd5e0e6d39120de1",
+        "expected_escalation": false
+      },
+      {
+        "case_id": "EVAL-03",
+        "track": "result",
+        "hash": "d9933e5b400ecc7ce39532cb34dde7b852c3ca45eff1a19dc43b1f346be41458",
+        "stratum": "straightforward",
+        "raw_sha256": "e0d8bd2ad980a6a74f07a0477b609a8ba827f8d7c42afd86eb52369d355c8cce",
+        "expected_escalation": false
+      }
+    ],
+    "pair2": [
+      {
+        "case_id": "EVAL-09",
+        "track": "result",
+        "hash": "0b32e9ac32380791b2716bcadef915f00e2d9853002f36607bbe045ea22e88ec",
+        "stratum": "missing",
+        "raw_sha256": "441451c8da75c90cc21533421f54bbe4c39c5a7fd472135cf5509f02cfaffdf0",
+        "expected_escalation": true
+      },
+      {
+        "case_id": "EVAL-12",
+        "track": "result",
+        "hash": "34f3ccf83cf1ccad8555f9a8f2107a35b57bedf610b3b2208b32fd628b15b2c4",
+        "stratum": "contradictory",
+        "raw_sha256": "cac3844c92bed4bef8454dac03616dd9a65c21fdb8dc97e187b2e6d7f72c9fc0",
+        "expected_escalation": true
+      },
+      {
+        "case_id": "EVAL-05",
+        "track": "result",
+        "hash": "3df486ebd234056a0a6ad72f5ab56cdf645de8e04d980c39b7db59a6b403b79b",
+        "stratum": "distinctions",
+        "raw_sha256": "d5fc0b2c4c1cf519cf2782a7130fb10862a26bcdceb393589810c3eca2a51b16",
+        "expected_escalation": false
+      },
+      {
+        "case_id": "EVAL-06",
+        "track": "result",
+        "hash": "9cf4e057c4e9b5df3b3a3c475b4cfaef3656a24dd779d0f60e3020f7d03e89fe",
+        "stratum": "distinctions",
+        "raw_sha256": "f3b6f0d18a193517876bff6f882dbd66b3ebf0b972e50b32dea444fd08371109",
+        "expected_escalation": false
+      }
+    ]
+  },
+  "selected": [
+    {
+      "case_id": "EVAL-01",
+      "track": "result",
+      "hash": "b8cfbe64cf21c9ece6c189415b76f7860e2bdcee5595b3454ac01ace35f567ec",
+      "stratum": "straightforward",
+      "raw_sha256": "25103632c07f7aec80b6e70e9a2ccd06eb7f4d7af7ded2eacd5e0e6d39120de1",
+      "expected_escalation": false
+    },
+    {
+      "case_id": "EVAL-09",
+      "track": "result",
+      "hash": "0b32e9ac32380791b2716bcadef915f00e2d9853002f36607bbe045ea22e88ec",
+      "stratum": "missing",
+      "raw_sha256": "441451c8da75c90cc21533421f54bbe4c39c5a7fd472135cf5509f02cfaffdf0",
+      "expected_escalation": true
+    }
+  ],
+  "exclusions": [
+    {
+      "case_id": "EVAL-02",
+      "reason": "Not result-only; no silent extra tracks"
+    },
+    {
+      "case_id": "EVAL-04",
+      "reason": "Not result-only; no silent extra tracks"
+    },
+    {
+      "case_id": "EVAL-07",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-08",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-10",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-11",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-13",
+      "reason": "Not result-only; no silent extra tracks"
+    },
+    {
+      "case_id": "EVAL-14",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-15",
+      "reason": "Not result-only; no silent extra tracks"
+    },
+    {
+      "case_id": "EVAL-16",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-17",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-18",
+      "reason": "Not result-only; no silent extra tracks"
+    },
+    {
+      "case_id": "EVAL-19",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-20",
+      "reason": "No established reference"
+    },
+    {
+      "case_id": "EVAL-21",
+      "reason": "Outside predeclared strata/clarification filters"
+    },
+    {
+      "case_id": "EVAL-22",
+      "reason": "Outside predeclared strata/clarification filters"
+    },
+    {
+      "case_id": "EVAL-23",
+      "reason": "Outside predeclared strata/clarification filters"
+    },
+    {
+      "case_id": "EVAL-24",
+      "reason": "Not result-only; no silent extra tracks"
+    }
+  ],
+  "optional_E": {
+    "case_id": "EVAL-01",
+    "track": "result",
+    "hash": "b8cfbe64cf21c9ece6c189415b76f7860e2bdcee5595b3454ac01ace35f567ec",
+    "stratum": "straightforward",
+    "raw_sha256": "25103632c07f7aec80b6e70e9a2ccd06eb7f4d7af7ded2eacd5e0e6d39120de1",
+    "expected_escalation": false
+  },
+  "status": "preselected; E disabled; no execution approval"
+}

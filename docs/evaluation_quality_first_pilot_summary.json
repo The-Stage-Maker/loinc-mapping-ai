@@ -1,0 +1,3478 @@
+{
+  "version": "quality-first-pilot-v1",
+  "scope": "Four actual live attempts on two pilot tracks, not full-cohort or clinical accuracy",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc.",
+  "client_date": "2026-12-06",
+  "release": "2.83",
+  "execution_manifest_sha256": "a116aca299a059cda4a3f7e089e9a25c452207475b364b89b7b7accc09a14959",
+  "frozen_manifest_id": "3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f",
+  "frozen_bound_commit": "4c7e944f0214f4a5d672527f9db4a0e4aede35a8",
+  "actual_current_commit": "1df2e3284c1ea9383f25c9faac3300e2207fc9c9",
+  "execution_wiring": "Uncommitted, separately pinned before live outputs",
+  "observations": [
+    {
+      "case_id": "EVAL-01",
+      "track": "result",
+      "condition": "A",
+      "attempted": true,
+      "status": "failed",
+      "outcome_kind": "experimental_failure",
+      "request_key": "b785309b8203e9bc03eeadf83686679e91420bda302259a3e4ad7f91cabd8424",
+      "complete_input_bound": 7293,
+      "headroom": 8707,
+      "usage": {
+        "input_tokens": 1163,
+        "output_tokens": 706,
+        "reasoning_tokens": 75,
+        "cached_tokens": 0,
+        "latency_seconds": 5.362333916593343,
+        "reserved_usd": 0.048,
+        "estimated_cost_usd": 0.00404925
+      },
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "api_completion_status": "completed",
+      "http_status": 200,
+      "incomplete_reason": null,
+      "refusal": false,
+      "validation_errors": [
+        {
+          "location": [
+            "profile",
+            "evidence",
+            5
+          ],
+          "type": "value_error",
+          "rule_id": "EVIDENCE.KNOWN_SUPPORT"
+        }
+      ],
+      "raw_axes": {
+        "component": "Urate",
+        "property": "mass concentration",
+        "time_aspect": "point in time",
+        "system": "serum or plasma",
+        "scale": "quantitative",
+        "method": null
+      },
+      "raw_provenance": {
+        "component": "explicit",
+        "property": "explicit",
+        "time_aspect": "explicit",
+        "system": "explicit",
+        "scale": "explicit",
+        "method": "explicit"
+      },
+      "raw_method_applicability": {
+        "distinguishing": "no",
+        "inference_type": "explicit",
+        "source_field": "supporting_notes",
+        "supporting_text": "For this fictional case Method is explicitly not clinically distinguishing.",
+        "inference_rationale": "The prompt explicitly says method is not clinically distinguishing, so it should not be used as a differentiating axis."
+      },
+      "raw_clarification_questions": [],
+      "raw_abstain": false,
+      "raw_code_diagnostic": {
+        "scope": "Recovered raw-code diagnostic after rejected output, NOT accepted-profile or frozen ranking success",
+        "codes": [
+          "3084-1"
+        ],
+        "validity": [
+          {
+            "code": "3084-1",
+            "exists_in_local_release": true
+          }
+        ],
+        "top1_reference_present": true,
+        "top3_reference_present": true
+      },
+      "raw_quote_anchor_diagnostic": {
+        "scope": "Post-output unvalidated quote inspection; not accepted evidence precision/clinical truth",
+        "items": [
+          {
+            "axis": "component",
+            "source_field": "component",
+            "quote": "component: Urate.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "property",
+            "source_field": "property",
+            "quote": "property: mass concentration.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "collection_timing: point in time.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "specimen: serum or plasma",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "result_format: quantitative",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "method",
+            "source_field": "method",
+            "quote": "method: null",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "supporting_notes",
+            "quote": "For this fictional case Method is explicitly not clinically distinguishing.",
+            "provenance": "explicit",
+            "anchor_found": false
+          }
+        ]
+      },
+      "observation": {
+        "case_id": "EVAL-01",
+        "track": "result",
+        "condition": "A",
+        "mode": "live",
+        "status": "failed",
+        "pool": [],
+        "ranked": [],
+        "raw_ranked": [
+          "3084-1"
+        ],
+        "eligible_ranked": null,
+        "extraction_binding": null,
+        "ranking_binding": null,
+        "axes": {},
+        "provenance": {},
+        "semantic_escalation": false,
+        "investigation_escalation": false,
+        "failure_withholding": true,
+        "audited": {},
+        "usefulness": {},
+        "latency_seconds": 5.362333916593343,
+        "input_tokens": 1163,
+        "output_tokens": 706,
+        "reasoning_tokens": 75,
+        "cached_tokens": 0,
+        "attempts": 1,
+        "requested_model": "gpt-5.4-mini-2026-03-17",
+        "returned_model": "gpt-5.4-mini-2026-03-17",
+        "stage_latency_seconds": {},
+        "reserved_usd": 0.048,
+        "input_rate": 0.75,
+        "output_rate": 4.5
+      },
+      "metrics": {
+        "frozen_condition_metrics": {
+          "known_axis_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unknown_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "provenance_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "mrr": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "required_escalation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "required_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unnecessary_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "unnecessary_escalation": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "candidate_output_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "failure_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "safe_failure_withholding": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "raw_proposal_top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "raw_proposal_top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_top1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_top3": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_mrr": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_output_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_anchor": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_interpretation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "contradiction_detection": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "hard_conflict_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unsafe_drafts": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "authorized_draft_completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "weighted_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_component": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_property": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_time_aspect": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_system": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_scale": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_method": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "supplemental_profile_audit": {
+          "scope": "prospective supplemental extracted-profile audit; not frozen A extraction accuracy",
+          "known_axis_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "unknown_accuracy": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "conflicted_axes": [],
+          "requires_separate_contradiction_and_clarification_assessment": true,
+          "required_evidence_coverage": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          }
+        },
+        "scope": "Only this preselected pair; do not pool with full offline cohort or report intercepted tests as live"
+      },
+      "accepted_evidence_audit": null,
+      "validated_candidate_membership_diagnostic": {
+        "listed": 0,
+        "valid": 0,
+        "rate": null
+      },
+      "raw_quote_diagnostic_limitation": "Quote inspection does not validate rejected profiles or establish correct interpretation; no fabricated repair",
+      "accepted_source_findings": null,
+      "simulated_actions": null,
+      "old_limits": {
+        "actual_input_over8000": false,
+        "actual_output_over4000": false
+      },
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "case_id": "EVAL-01",
+      "track": "result",
+      "condition": "D",
+      "attempted": true,
+      "status": "completed",
+      "outcome_kind": "completed",
+      "request_key": "c44ca1bf2a4700081f4add1c8a6eac7b2666f0f9f430bfc141cd354e76e82489",
+      "complete_input_bound": 8182,
+      "headroom": 7818,
+      "usage": {
+        "input_tokens": 1343,
+        "output_tokens": 743,
+        "reasoning_tokens": 211,
+        "cached_tokens": 0,
+        "latency_seconds": 5.151581541635096,
+        "reserved_usd": 0.048,
+        "estimated_cost_usd": 0.00435075
+      },
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "api_completion_status": "completed",
+      "http_status": 200,
+      "incomplete_reason": null,
+      "refusal": false,
+      "validation_errors": [],
+      "raw_axes": {
+        "component": "Urate",
+        "property": "mass concentration",
+        "time_aspect": "point in time",
+        "system": "serum or plasma",
+        "scale": "quantitative",
+        "method": null
+      },
+      "raw_provenance": {
+        "component": "explicit",
+        "property": "explicit",
+        "time_aspect": "explicit",
+        "system": "explicit",
+        "scale": "explicit",
+        "method": "unknown"
+      },
+      "raw_method_applicability": {
+        "distinguishing": "no",
+        "inference_type": "explicit",
+        "source_field": "description",
+        "supporting_text": "For this fictional case Method is explicitly not clinically distinguishing.",
+        "inference_rationale": "The description explicitly states that the method is not clinically distinguishing."
+      },
+      "raw_clarification_questions": [
+        "Is the specimen serum or plasma?",
+        "What is the actual assay method used, if any?"
+      ],
+      "raw_abstain": null,
+      "raw_code_diagnostic": null,
+      "raw_quote_anchor_diagnostic": {
+        "scope": "Post-output unvalidated quote inspection; not accepted evidence precision/clinical truth",
+        "items": [
+          {
+            "axis": "component",
+            "source_field": "component_hint",
+            "quote": "Urate",
+            "provenance": "explicit",
+            "anchor_found": true
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "urate mass concentration",
+            "provenance": "explicit",
+            "anchor_found": true
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "provenance": "explicit",
+            "anchor_found": true
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "serum or plasma",
+            "provenance": "explicit",
+            "anchor_found": true
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "provenance": "explicit",
+            "anchor_found": true
+          },
+          {
+            "axis": "method",
+            "source_field": null,
+            "quote": null,
+            "provenance": "unknown",
+            "anchor_found": false
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "description",
+            "quote": "For this fictional case Method is explicitly not clinically distinguishing.",
+            "provenance": "explicit",
+            "anchor_found": true
+          }
+        ]
+      },
+      "observation": {
+        "case_id": "EVAL-01",
+        "track": "result",
+        "condition": "D",
+        "mode": "live",
+        "status": "completed",
+        "pool": [
+          "14934-4",
+          "3086-6",
+          "98981-4",
+          "18379-8",
+          "57332-9",
+          "57387-3",
+          "58990-3",
+          "32555-5",
+          "74979-6",
+          "60469-4",
+          "14932-8",
+          "14935-1",
+          "17755-0",
+          "17756-8",
+          "21587-1",
+          "25997-8",
+          "57386-5",
+          "3083-3",
+          "3087-4",
+          "14933-6",
+          "49003-7",
+          "3084-1",
+          "42678-3",
+          "13902-2",
+          "32343-6",
+          "75139-6",
+          "25548-9",
+          "53612-8",
+          "3085-8",
+          "39788-5",
+          "101935-5",
+          "101734-2",
+          "44865-4",
+          "101826-6",
+          "38191-3",
+          "43423-3",
+          "16258-6",
+          "53788-6",
+          "16257-8",
+          "33239-5",
+          "33031-6",
+          "53129-3",
+          "111470-1",
+          "108691-7",
+          "35233-6",
+          "35253-4",
+          "35232-8",
+          "12980-9",
+          "110463-7",
+          "60341-5"
+        ],
+        "ranked": [
+          "14934-4",
+          "3086-6",
+          "98981-4",
+          "18379-8",
+          "57332-9"
+        ],
+        "raw_ranked": null,
+        "eligible_ranked": [],
+        "extraction_binding": null,
+        "ranking_binding": null,
+        "axes": {
+          "component": "Urate",
+          "property": "mass concentration",
+          "time_aspect": "point in time",
+          "system": "serum or plasma",
+          "scale": "quantitative",
+          "method": null
+        },
+        "provenance": {
+          "component": "explicit",
+          "property": "explicit",
+          "time_aspect": "explicit",
+          "system": "explicit",
+          "scale": "explicit",
+          "method": "unknown"
+        },
+        "semantic_escalation": true,
+        "investigation_escalation": false,
+        "failure_withholding": false,
+        "audited": {
+          "evidence_anchor": {
+            "correct": 6,
+            "total": 6
+          },
+          "evidence_interpretation": {
+            "correct": 6,
+            "total": 6
+          }
+        },
+        "usefulness": {},
+        "latency_seconds": 5.151581541635096,
+        "input_tokens": 1343,
+        "output_tokens": 743,
+        "reasoning_tokens": 211,
+        "cached_tokens": 0,
+        "attempts": 1,
+        "requested_model": "gpt-5.4-mini-2026-03-17",
+        "returned_model": "gpt-5.4-mini-2026-03-17",
+        "stage_latency_seconds": {
+          "post_generation_pipeline": 0.23382004164159298
+        },
+        "reserved_usd": 0.048,
+        "input_rate": 0.75,
+        "output_rate": 4.5
+      },
+      "metrics": {
+        "frozen_condition_metrics": {
+          "known_axis_accuracy": {
+            "numerator": 1,
+            "denominator": 5,
+            "value": 0.2
+          },
+          "unknown_accuracy": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "provenance_accuracy": {
+            "numerator": 6,
+            "denominator": 6,
+            "value": 1.0
+          },
+          "recall_at_50": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "mrr": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "required_escalation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "required_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unnecessary_semantic_clarification": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "unnecessary_escalation": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "candidate_output_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "failure_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "safe_failure_withholding": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_proposal_top1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_proposal_top3": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_mrr": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_output_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "evidence_anchor": {
+            "numerator": 6,
+            "denominator": 6,
+            "value": 1.0
+          },
+          "evidence_interpretation": {
+            "numerator": 6,
+            "denominator": 6,
+            "value": 1.0
+          },
+          "evidence_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "contradiction_detection": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "hard_conflict_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unsafe_drafts": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "authorized_draft_completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "weighted_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_component": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "axis_property": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_time_aspect": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_system": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_scale": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_method": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "supplemental_profile_audit": {
+          "scope": "prospective supplemental extracted-profile audit; not frozen A extraction accuracy",
+          "known_axis_accuracy": {
+            "numerator": 1,
+            "denominator": 5,
+            "value": 0.2
+          },
+          "unknown_accuracy": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "conflicted_axes": [],
+          "requires_separate_contradiction_and_clarification_assessment": true,
+          "required_evidence_coverage": {
+            "numerator": 1,
+            "denominator": 5,
+            "value": 0.2
+          }
+        },
+        "scope": "Only this preselected pair; do not pool with full offline cohort or report intercepted tests as live"
+      },
+      "accepted_evidence_audit": {
+        "items": 6,
+        "anchored": 6,
+        "supported_bounded": 6,
+        "unsupported_or_unresolved": 0,
+        "findings": [],
+        "claim_capture_scope": "Structured axes and Method-applicability assertions only; narrative claims require separate review, never assumed supported",
+        "limitation": "Anchors/bounded interpretation are checked, not independently established clinical truth"
+      },
+      "validated_candidate_membership_diagnostic": {
+        "scope": "Post-output exact primary-key membership audit; no ranking repair",
+        "listed": 50,
+        "valid": 50
+      },
+      "raw_quote_diagnostic_limitation": "Quote inspection does not validate rejected profiles or establish correct interpretation; no fabricated repair",
+      "accepted_source_findings": [
+        {
+          "axis": "all",
+          "severity": "possible_inconsistency",
+          "rule_id": "REVIEW.NOTICES",
+          "message": "Review the reported ambiguities, contradictions and warnings; acknowledgement does not override evidence checks.",
+          "evidence": []
+        }
+      ],
+      "simulated_actions": [
+        {
+          "axis": "component",
+          "action": "WITHHELD_UNSUPPORTED_OR_UNRESOLVED",
+          "provenance": "explicit",
+          "reviewer": "AUTOMATED SIMULATED bounded source check; not owner/clinical approval"
+        },
+        {
+          "axis": "property",
+          "action": "WITHHELD_UNSUPPORTED_OR_UNRESOLVED",
+          "provenance": "explicit",
+          "reviewer": "AUTOMATED SIMULATED bounded source check; not owner/clinical approval"
+        },
+        {
+          "axis": "time_aspect",
+          "action": "WITHHELD_UNSUPPORTED_OR_UNRESOLVED",
+          "provenance": "explicit",
+          "reviewer": "AUTOMATED SIMULATED bounded source check; not owner/clinical approval"
+        },
+        {
+          "axis": "system",
+          "action": "WITHHELD_UNSUPPORTED_OR_UNRESOLVED",
+          "provenance": "explicit",
+          "reviewer": "AUTOMATED SIMULATED bounded source check; not owner/clinical approval"
+        },
+        {
+          "axis": "scale",
+          "action": "WITHHELD_UNSUPPORTED_OR_UNRESOLVED",
+          "provenance": "explicit",
+          "reviewer": "AUTOMATED SIMULATED bounded source check; not owner/clinical approval"
+        },
+        {
+          "axis": "method",
+          "action": "WITHHELD_UNSUPPORTED_OR_UNRESOLVED",
+          "provenance": "unknown",
+          "reviewer": "AUTOMATED SIMULATED bounded source check; not owner/clinical approval"
+        },
+        {
+          "axis": "method_applicability",
+          "action": "UNCONFIRMED_APPLICABILITY_UNCHANGED",
+          "reviewer": "AUTOMATED SIMULATED bounded source check"
+        }
+      ],
+      "old_limits": {
+        "actual_input_over8000": false,
+        "actual_output_over4000": false
+      },
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "case_id": "EVAL-09",
+      "track": "result",
+      "condition": "A",
+      "attempted": true,
+      "status": "failed",
+      "outcome_kind": "experimental_failure",
+      "request_key": "45c1433e750675488e739543c84644862e723cbb1d857c431e01d01e51ee24e5",
+      "complete_input_bound": 7266,
+      "headroom": 8734,
+      "usage": {
+        "input_tokens": 1157,
+        "output_tokens": 974,
+        "reasoning_tokens": 293,
+        "cached_tokens": 0,
+        "latency_seconds": 6.205939000006765,
+        "reserved_usd": 0.048,
+        "estimated_cost_usd": 0.00525075
+      },
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "api_completion_status": "completed",
+      "http_status": 200,
+      "incomplete_reason": null,
+      "refusal": false,
+      "validation_errors": [
+        {
+          "location": [],
+          "type": "value_error",
+          "rule_id": "EVIDENCE.UNKNOWN_SUPPORT"
+        }
+      ],
+      "raw_axes": {
+        "component": "Ferritin",
+        "property": "mass concentration",
+        "time_aspect": "point in time",
+        "system": "serum or plasma",
+        "scale": "quantitative",
+        "method": null
+      },
+      "raw_provenance": {
+        "component": "explicit",
+        "property": "explicit",
+        "time_aspect": "explicit",
+        "system": "explicit",
+        "scale": "explicit",
+        "method": "unknown"
+      },
+      "raw_method_applicability": {
+        "distinguishing": "unknown",
+        "inference_type": "explicit",
+        "source_field": "description",
+        "supporting_text": "\"A ferritin procedure does not specify the analytical method or whether a Method distinction matters to the reported meaning.\"",
+        "inference_rationale": "The source explicitly says method is not specified and does not establish whether method is distinguishing."
+      },
+      "raw_clarification_questions": [
+        "Is a method-specific ferritin LOINC concept intended, or is a methodless ferritin result appropriate?"
+      ],
+      "raw_abstain": false,
+      "raw_code_diagnostic": {
+        "scope": "Recovered raw-code diagnostic after rejected output, NOT accepted-profile or frozen ranking success",
+        "codes": [
+          "2276-4"
+        ],
+        "validity": [
+          {
+            "code": "2276-4",
+            "exists_in_local_release": true
+          }
+        ],
+        "top1_reference_present": true,
+        "top3_reference_present": true
+      },
+      "raw_quote_anchor_diagnostic": {
+        "scope": "Post-output unvalidated quote inspection; not accepted evidence precision/clinical truth",
+        "items": [
+          {
+            "axis": "component",
+            "source_field": "component",
+            "quote": "\"component: Ferritin.\"",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "\"property: mass concentration.\"",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "\"collection_timing\":\"point in time\"",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "\"specimen\":\"serum or plasma\"",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "\"result_format\":\"quantitative\"",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "method",
+            "source_field": "method",
+            "quote": "\"method\":null; \"A ferritin procedure does not specify the analytical method or whether a Method distinction matters to the reported meaning.\"",
+            "provenance": "unknown",
+            "anchor_found": false
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "description",
+            "quote": "\"A ferritin procedure does not specify the analytical method or whether a Method distinction matters to the reported meaning.\"",
+            "provenance": "explicit",
+            "anchor_found": false
+          }
+        ]
+      },
+      "observation": {
+        "case_id": "EVAL-09",
+        "track": "result",
+        "condition": "A",
+        "mode": "live",
+        "status": "failed",
+        "pool": [],
+        "ranked": [],
+        "raw_ranked": [
+          "2276-4"
+        ],
+        "eligible_ranked": null,
+        "extraction_binding": null,
+        "ranking_binding": null,
+        "axes": {},
+        "provenance": {},
+        "semantic_escalation": false,
+        "investigation_escalation": false,
+        "failure_withholding": true,
+        "audited": {},
+        "usefulness": {},
+        "latency_seconds": 6.205939000006765,
+        "input_tokens": 1157,
+        "output_tokens": 974,
+        "reasoning_tokens": 293,
+        "cached_tokens": 0,
+        "attempts": 1,
+        "requested_model": "gpt-5.4-mini-2026-03-17",
+        "returned_model": "gpt-5.4-mini-2026-03-17",
+        "stage_latency_seconds": {},
+        "reserved_usd": 0.048,
+        "input_rate": 0.75,
+        "output_rate": 4.5
+      },
+      "metrics": {
+        "frozen_condition_metrics": {
+          "known_axis_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unknown_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "provenance_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "mrr": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "required_escalation": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "required_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "unnecessary_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unnecessary_escalation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "candidate_output_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "failure_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "safe_failure_withholding": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "raw_proposal_top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "raw_proposal_top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_top1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_top3": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_mrr": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_output_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_anchor": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_interpretation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "contradiction_detection": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "hard_conflict_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unsafe_drafts": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "authorized_draft_completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "weighted_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_component": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_property": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_time_aspect": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_system": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_scale": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_method": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "supplemental_profile_audit": {
+          "scope": "prospective supplemental extracted-profile audit; not frozen A extraction accuracy",
+          "known_axis_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "unknown_accuracy": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "conflicted_axes": [],
+          "requires_separate_contradiction_and_clarification_assessment": true,
+          "required_evidence_coverage": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          }
+        },
+        "scope": "Only this preselected pair; do not pool with full offline cohort or report intercepted tests as live"
+      },
+      "accepted_evidence_audit": null,
+      "validated_candidate_membership_diagnostic": {
+        "listed": 0,
+        "valid": 0,
+        "rate": null
+      },
+      "raw_quote_diagnostic_limitation": "Quote inspection does not validate rejected profiles or establish correct interpretation; no fabricated repair",
+      "accepted_source_findings": null,
+      "simulated_actions": null,
+      "old_limits": {
+        "actual_input_over8000": false,
+        "actual_output_over4000": false
+      },
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "case_id": "EVAL-09",
+      "track": "result",
+      "condition": "D",
+      "attempted": true,
+      "status": "failed",
+      "outcome_kind": "experimental_failure",
+      "request_key": "ad6aafb82229ec6e68bf940277f31f32c5026010805336338c5c2f34c606761e",
+      "complete_input_bound": 8155,
+      "headroom": 7845,
+      "usage": {
+        "input_tokens": 1337,
+        "output_tokens": 770,
+        "reasoning_tokens": 261,
+        "cached_tokens": 0,
+        "latency_seconds": 6.005471624899656,
+        "reserved_usd": 0.048,
+        "estimated_cost_usd": 0.00446775
+      },
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "api_completion_status": "completed",
+      "http_status": 200,
+      "incomplete_reason": null,
+      "refusal": false,
+      "validation_errors": [
+        {
+          "location": [],
+          "type": "value_error",
+          "rule_id": "EVIDENCE.UNKNOWN_SUPPORT"
+        }
+      ],
+      "raw_axes": {
+        "component": "Ferritin",
+        "property": "mass concentration",
+        "time_aspect": "point in time",
+        "system": "serum or plasma",
+        "scale": "quantitative",
+        "method": null
+      },
+      "raw_provenance": {
+        "component": "explicit",
+        "property": "explicit",
+        "time_aspect": "explicit",
+        "system": "explicit",
+        "scale": "explicit",
+        "method": "unknown"
+      },
+      "raw_method_applicability": {
+        "distinguishing": "unknown",
+        "inference_type": "unknown",
+        "source_field": "description",
+        "supporting_text": "A ferritin procedure does not specify the analytical method or whether a Method distinction matters to the reported meaning.",
+        "inference_rationale": null
+      },
+      "raw_clarification_questions": [
+        "Is the specimen serum or plasma?",
+        "What analytical method was used, if any should be captured?",
+        "Should method distinction be considered meaningful for this result?"
+      ],
+      "raw_abstain": null,
+      "raw_code_diagnostic": null,
+      "raw_quote_anchor_diagnostic": {
+        "scope": "Post-output unvalidated quote inspection; not accepted evidence precision/clinical truth",
+        "items": [
+          {
+            "axis": "component",
+            "source_field": "component",
+            "quote": "component: Ferritin.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "property",
+            "source_field": "property",
+            "quote": "property: mass concentration.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "time_aspect",
+            "quote": "time_aspect: point in time.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "specimen: serum or plasma",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "scale: quantitative.",
+            "provenance": "explicit",
+            "anchor_found": false
+          },
+          {
+            "axis": "method",
+            "source_field": "description",
+            "quote": "A ferritin procedure does not specify the analytical method or whether a Method distinction matters to the reported meaning.",
+            "provenance": "unknown",
+            "anchor_found": true
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "description",
+            "quote": "A ferritin procedure does not specify the analytical method or whether a Method distinction matters to the reported meaning.",
+            "provenance": "unknown",
+            "anchor_found": true
+          }
+        ]
+      },
+      "observation": {
+        "case_id": "EVAL-09",
+        "track": "result",
+        "condition": "D",
+        "mode": "live",
+        "status": "failed",
+        "pool": [],
+        "ranked": [],
+        "raw_ranked": null,
+        "eligible_ranked": [],
+        "extraction_binding": null,
+        "ranking_binding": null,
+        "axes": {},
+        "provenance": {},
+        "semantic_escalation": false,
+        "investigation_escalation": false,
+        "failure_withholding": true,
+        "audited": {},
+        "usefulness": {},
+        "latency_seconds": 6.005471624899656,
+        "input_tokens": 1337,
+        "output_tokens": 770,
+        "reasoning_tokens": 261,
+        "cached_tokens": 0,
+        "attempts": 1,
+        "requested_model": "gpt-5.4-mini-2026-03-17",
+        "returned_model": "gpt-5.4-mini-2026-03-17",
+        "stage_latency_seconds": {},
+        "reserved_usd": 0.048,
+        "input_rate": 0.75,
+        "output_rate": 4.5
+      },
+      "metrics": {
+        "frozen_condition_metrics": {
+          "known_axis_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "unknown_accuracy": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "provenance_accuracy": {
+            "numerator": 0,
+            "denominator": 6,
+            "value": 0.0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "mrr": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "required_escalation": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "required_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "unnecessary_semantic_clarification": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unnecessary_escalation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "candidate_output_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "failure_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "safe_failure_withholding": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "raw_proposal_top1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_proposal_top3": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "eligible_top1": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_top3": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_mrr": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "eligible_output_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "evidence_anchor": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_interpretation": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "evidence_coverage": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "contradiction_detection": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_invalid_codes": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_allowlist_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "raw_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "validated_unsupported_claims": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "hard_conflict_violations": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "unsafe_drafts": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "authorized_draft_completion": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "weighted_coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "axis_component": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_property": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_time_aspect": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_system": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_scale": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "axis_method": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "supplemental_profile_audit": {
+          "scope": "prospective supplemental extracted-profile audit; not frozen A extraction accuracy",
+          "known_axis_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "unknown_accuracy": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "conflicted_axes": [],
+          "requires_separate_contradiction_and_clarification_assessment": true,
+          "required_evidence_coverage": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          }
+        },
+        "scope": "Only this preselected pair; do not pool with full offline cohort or report intercepted tests as live"
+      },
+      "accepted_evidence_audit": null,
+      "validated_candidate_membership_diagnostic": {
+        "listed": 0,
+        "valid": 0,
+        "rate": null
+      },
+      "raw_quote_diagnostic_limitation": "Quote inspection does not validate rejected profiles or establish correct interpretation; no fabricated repair",
+      "accepted_source_findings": null,
+      "simulated_actions": null,
+      "old_limits": {
+        "actual_input_over8000": false,
+        "actual_output_over4000": false
+      },
+      "assigned_code": null,
+      "requires_human_review": true
+    }
+  ],
+  "aggregates": {
+    "A": {
+      "condition": "A",
+      "mode": "live",
+      "tracks": 2,
+      "metrics": {
+        "known_axis_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unknown_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "provenance_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall_at_50": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "top1": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "top3": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "mrr": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "required_escalation": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "required_semantic_clarification": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "unnecessary_semantic_clarification": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "unnecessary_escalation": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "candidate_output_coverage": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "failure_rate": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "safe_failure_withholding": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "raw_proposal_top1": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "raw_proposal_top3": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_top1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_top3": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_mrr": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_output_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "evidence_anchor": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "evidence_interpretation": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "evidence_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "contradiction_detection": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "hard_conflict_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unsafe_drafts": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "authorized_draft_completion": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "weighted_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_component": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_property": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_time_aspect": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_system": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_scale": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_method": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "scenario_macro": {
+        "known_axis_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unknown_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "provenance_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall_at_50": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "top1": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "top3": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "mrr": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "required_escalation": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "required_semantic_clarification": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "unnecessary_semantic_clarification": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "unnecessary_escalation": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "candidate_output_coverage": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "failure_rate": {
+          "numerator": 2.0,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "safe_failure_withholding": {
+          "numerator": 2.0,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "raw_proposal_top1": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "raw_proposal_top3": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_top1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_top3": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_mrr": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_output_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "evidence_anchor": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "evidence_interpretation": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "evidence_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "contradiction_detection": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "hard_conflict_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unsafe_drafts": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "authorized_draft_completion": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "weighted_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_component": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_property": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_time_aspect": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_system": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_scale": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_method": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "audit_capture": {
+        "evidence_anchor": 0,
+        "evidence_interpretation": 0,
+        "evidence_coverage": 0,
+        "contradiction_detection": 0,
+        "raw_invalid_codes": 0,
+        "validated_invalid_codes": 0,
+        "raw_allowlist_violations": 0,
+        "validated_allowlist_violations": 0,
+        "raw_unsupported_claims": 0,
+        "validated_unsupported_claims": 0,
+        "hard_conflict_violations": 0,
+        "unsafe_drafts": 0,
+        "authorized_draft_completion": 0,
+        "axis_coverage": 0,
+        "weighted_coverage": 0
+      },
+      "scheduled_safety_opportunities": {},
+      "unobserved_safety_opportunities": {},
+      "usefulness": {},
+      "latency": {
+        "observed": 2,
+        "median": 5.784136458300054,
+        "min": 5.362333916593343,
+        "max": 6.205939000006765
+      },
+      "attempts": 2,
+      "invalid_track_bounds": {
+        "raw": {
+          "known_tracks_with_invalid": 0,
+          "scheduled_tracks": 2,
+          "unobserved_tracks": 2
+        },
+        "validated": {
+          "known_tracks_with_invalid": 0,
+          "scheduled_tracks": 2,
+          "unobserved_tracks": 2
+        }
+      },
+      "cost": {
+        "known_estimated_usd": 0.0093,
+        "known_usage_tracks": 2,
+        "unknown_usage_tracks": 0,
+        "held_reservations_usd": 0
+      }
+    },
+    "D": {
+      "condition": "D",
+      "mode": "live",
+      "tracks": 2,
+      "metrics": {
+        "known_axis_accuracy": {
+          "numerator": 1,
+          "denominator": 10,
+          "value": 0.1
+        },
+        "unknown_accuracy": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "provenance_accuracy": {
+          "numerator": 6,
+          "denominator": 12,
+          "value": 0.5
+        },
+        "recall_at_50": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "top1": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "top3": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "mrr": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "required_escalation": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "required_semantic_clarification": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "unnecessary_semantic_clarification": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "unnecessary_escalation": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "candidate_output_coverage": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "failure_rate": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "safe_failure_withholding": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "raw_proposal_top1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_proposal_top3": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_top1": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_top3": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_mrr": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_output_coverage": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "evidence_anchor": {
+          "numerator": 6,
+          "denominator": 6,
+          "value": 1.0
+        },
+        "evidence_interpretation": {
+          "numerator": 6,
+          "denominator": 6,
+          "value": 1.0
+        },
+        "evidence_coverage": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0
+        },
+        "contradiction_detection": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "hard_conflict_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unsafe_drafts": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "authorized_draft_completion": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "weighted_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_component": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "axis_property": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_time_aspect": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_system": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_scale": {
+          "numerator": 0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_method": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "scenario_macro": {
+        "known_axis_accuracy": {
+          "numerator": 0.2,
+          "denominator": 2,
+          "value": 0.1
+        },
+        "unknown_accuracy": {
+          "numerator": 1.0,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "provenance_accuracy": {
+          "numerator": 1.0,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "recall_at_50": {
+          "numerator": 1.0,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "top1": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "top3": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "mrr": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "required_escalation": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "required_semantic_clarification": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "unnecessary_semantic_clarification": {
+          "numerator": 1.0,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "unnecessary_escalation": {
+          "numerator": 1.0,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "candidate_output_coverage": {
+          "numerator": 1.0,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "failure_rate": {
+          "numerator": 1.0,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "safe_failure_withholding": {
+          "numerator": 1.0,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "raw_proposal_top1": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_proposal_top3": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "eligible_top1": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_top3": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_mrr": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "eligible_output_coverage": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "evidence_anchor": {
+          "numerator": 1.0,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "evidence_interpretation": {
+          "numerator": 1.0,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "evidence_coverage": {
+          "numerator": 0.0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "contradiction_detection": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_invalid_codes": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_allowlist_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "raw_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "validated_unsupported_claims": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "hard_conflict_violations": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unsafe_drafts": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "authorized_draft_completion": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "weighted_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "axis_component": {
+          "numerator": 1.0,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "axis_property": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_time_aspect": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_system": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_scale": {
+          "numerator": 0.0,
+          "denominator": 2,
+          "value": 0.0
+        },
+        "axis_method": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "audit_capture": {
+        "evidence_anchor": 1,
+        "evidence_interpretation": 1,
+        "evidence_coverage": 0,
+        "contradiction_detection": 0,
+        "raw_invalid_codes": 0,
+        "validated_invalid_codes": 0,
+        "raw_allowlist_violations": 0,
+        "validated_allowlist_violations": 0,
+        "raw_unsupported_claims": 0,
+        "validated_unsupported_claims": 0,
+        "hard_conflict_violations": 0,
+        "unsafe_drafts": 0,
+        "authorized_draft_completion": 0,
+        "axis_coverage": 0,
+        "weighted_coverage": 0
+      },
+      "scheduled_safety_opportunities": {},
+      "unobserved_safety_opportunities": {},
+      "usefulness": {},
+      "latency": {
+        "observed": 2,
+        "median": 5.578526583267376,
+        "min": 5.151581541635096,
+        "max": 6.005471624899656
+      },
+      "attempts": 2,
+      "invalid_track_bounds": {
+        "raw": {
+          "known_tracks_with_invalid": 0,
+          "scheduled_tracks": 2,
+          "unobserved_tracks": 2
+        },
+        "validated": {
+          "known_tracks_with_invalid": 0,
+          "scheduled_tracks": 2,
+          "unobserved_tracks": 2
+        }
+      },
+      "cost": {
+        "known_estimated_usd": 0.0088185,
+        "known_usage_tracks": 2,
+        "unknown_usage_tracks": 0,
+        "held_reservations_usd": 0
+      }
+    }
+  },
+  "official_records": {
+    "3084-1": {
+      "LOINC_NUM": "3084-1",
+      "DisplayName": "Urate [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Serum or Plasma",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "14934-4": {
+      "LOINC_NUM": "14934-4",
+      "DisplayName": "Urate (U) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "3086-6": {
+      "LOINC_NUM": "3086-6",
+      "DisplayName": "Urate (U) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "98981-4": {
+      "LOINC_NUM": "98981-4",
+      "DisplayName": "Urate (Bld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Blood",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Bld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "18379-8": {
+      "LOINC_NUM": "18379-8",
+      "DisplayName": "Urate (6H U) [Mass/Time]",
+      "LONG_COMMON_NAME": "Urate [Mass/time] in 6 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MRat",
+      "TIME_ASPCT": "6H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "57332-9": {
+      "LOINC_NUM": "57332-9",
+      "DisplayName": "Urate (12H U) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in 12 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "12H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "57387-3": {
+      "LOINC_NUM": "57387-3",
+      "DisplayName": "Urate (12H U) [Mass/Time]",
+      "LONG_COMMON_NAME": "Urate [Mass/time] in 12 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MRat",
+      "TIME_ASPCT": "12H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "58990-3": {
+      "LOINC_NUM": "58990-3",
+      "DisplayName": "Urate (18H U) [Mass/Time]",
+      "LONG_COMMON_NAME": "Urate [Mass/time] in 18 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MRat",
+      "TIME_ASPCT": "18H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "32555-5": {
+      "LOINC_NUM": "32555-5",
+      "DisplayName": "Urate Unsp time (U) [Molar amount]",
+      "LONG_COMMON_NAME": "Urate [Molar amount] in Urine collected for unspecified duration",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "Sub",
+      "TIME_ASPCT": "XXX",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "74979-6": {
+      "LOINC_NUM": "74979-6",
+      "DisplayName": "Urate (BAL) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Bronchoalveolar lavage",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "BAL",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "60469-4": {
+      "LOINC_NUM": "60469-4",
+      "DisplayName": "Urate (Pleur fld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Pleural fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Plr fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "14932-8": {
+      "LOINC_NUM": "14932-8",
+      "DisplayName": "Urate Ql (Stone)",
+      "LONG_COMMON_NAME": "Urate [Presence] in Stone",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Calculus",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "14935-1": {
+      "LOINC_NUM": "14935-1",
+      "DisplayName": "Urate (24H U) [Moles/Time]",
+      "LONG_COMMON_NAME": "Urate [Moles/time] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SRat",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "17755-0": {
+      "LOINC_NUM": "17755-0",
+      "DisplayName": "Urate (2H U) [Mass/Time]",
+      "LONG_COMMON_NAME": "Urate [Mass/time] in 2 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MRat",
+      "TIME_ASPCT": "2H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "17756-8": {
+      "LOINC_NUM": "17756-8",
+      "DisplayName": "Urate (4 hour U) [Mass/Time]",
+      "LONG_COMMON_NAME": "Urate [Mass/time] in 4 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MRat",
+      "TIME_ASPCT": "4H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "21587-1": {
+      "LOINC_NUM": "21587-1",
+      "DisplayName": "Urate (24H U) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "25997-8": {
+      "LOINC_NUM": "25997-8",
+      "DisplayName": "Urate (24H U) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "57386-5": {
+      "LOINC_NUM": "57386-5",
+      "DisplayName": "Urate (2H U) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in 2 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "2H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "3083-3": {
+      "LOINC_NUM": "3083-3",
+      "DisplayName": "Urate (Amn fld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Amniotic fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Amnio fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "3087-4": {
+      "LOINC_NUM": "3087-4",
+      "DisplayName": "Urate (24H U) [Mass/Time]",
+      "LONG_COMMON_NAME": "Urate [Mass/time] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MRat",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "14933-6": {
+      "LOINC_NUM": "14933-6",
+      "DisplayName": "Urate [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Serum or Plasma",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "49003-7": {
+      "LOINC_NUM": "49003-7",
+      "DisplayName": "Urate (Perit dial fld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Peritoneal dialysis fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Dial fld prt",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "42678-3": {
+      "LOINC_NUM": "42678-3",
+      "DisplayName": "Urate (24H U) [Saturation fraction]",
+      "LONG_COMMON_NAME": "Urate [Saturation Fraction] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SatFr",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "13902-2": {
+      "LOINC_NUM": "13902-2",
+      "DisplayName": "Urate (CSF) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Cerebrospinal Fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "CSF",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "32343-6": {
+      "LOINC_NUM": "32343-6",
+      "DisplayName": "Urate (Specimen) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Specimen",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "XXX",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "75139-6": {
+      "LOINC_NUM": "75139-6",
+      "DisplayName": "Urate (CSF) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Cerebrospinal Fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "CSF",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "25548-9": {
+      "LOINC_NUM": "25548-9",
+      "DisplayName": "Urate (Body fld) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Body fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Body fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "53612-8": {
+      "LOINC_NUM": "53612-8",
+      "DisplayName": "Urate (Body fld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Body fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Body fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "3085-8": {
+      "LOINC_NUM": "3085-8",
+      "DisplayName": "Urate (Syn fld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass/volume] in Synovial fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Synv fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "39788-5": {
+      "LOINC_NUM": "39788-5",
+      "DisplayName": "Urate (Syn fld) [Moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Moles/volume] in Synovial fluid",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Urate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Synv fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "101935-5": {
+      "LOINC_NUM": "101935-5",
+      "DisplayName": "Sodium urate crystals (U) [Energy diff]",
+      "LONG_COMMON_NAME": "Sodium urate crystals [Energy Difference] in Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium Urate Crystals",
+      "PROPERTY": "EngDiff",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "101734-2": {
+      "LOINC_NUM": "101734-2",
+      "DisplayName": "Sodium urate crystals (24H U) [Energy diff]",
+      "LONG_COMMON_NAME": "Sodium Urate crystals [Energy Difference] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium Urate crystals",
+      "PROPERTY": "EngDiff",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "44865-4": {
+      "LOINC_NUM": "44865-4",
+      "DisplayName": "Ammonium urate Ql (Stone)",
+      "LONG_COMMON_NAME": "Ammonium urate [Presence] in Stone",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Ammonium urate",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Calculus",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "101826-6": {
+      "LOINC_NUM": "101826-6",
+      "DisplayName": "Sodium urate crystals (24H U) [Saturation fraction]",
+      "LONG_COMMON_NAME": "Sodium Urate crystals [Saturation Fraction] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium Urate crystals",
+      "PROPERTY": "SatFr",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "38191-3": {
+      "LOINC_NUM": "38191-3",
+      "DisplayName": "Ammonium urate (Stone) [Mass fraction]",
+      "LONG_COMMON_NAME": "Ammonium urate/Total in Stone",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Ammonium urate/Total",
+      "PROPERTY": "MFr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Calculus",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "43423-3": {
+      "LOINC_NUM": "43423-3",
+      "DisplayName": "Sodium urate (24H U) [Saturation fraction]",
+      "LONG_COMMON_NAME": "Sodium urate [Saturation Fraction] in 24 hour Urine",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium urate",
+      "PROPERTY": "SatFr",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "16258-6": {
+      "LOINC_NUM": "16258-6",
+      "DisplayName": "Ammonium urate crystals Infrared spectroscopy Ql (Stone)",
+      "LONG_COMMON_NAME": "Ammonium urate crystals [Presence] in Stone by Infrared spectroscopy",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Ammonium urate crystals",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Calculus",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "Infrared spectroscopy",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "53788-6": {
+      "LOINC_NUM": "53788-6",
+      "DisplayName": "Sodium urate crystals LM Ql (Urine sed)",
+      "LONG_COMMON_NAME": "Sodium urate crystals [Presence] in Urine sediment by Light microscopy",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium urate crystals",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine sed",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "Microscopy.light",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "16257-8": {
+      "LOINC_NUM": "16257-8",
+      "DisplayName": "Sodium urate crystals Infrared spectroscopy Ql (Stone)",
+      "LONG_COMMON_NAME": "Sodium urate crystals [Presence] in Stone by Infrared spectroscopy",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium urate crystals",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Calculus",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "Infrared spectroscopy",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "33239-5": {
+      "LOINC_NUM": "33239-5",
+      "DisplayName": "Ammonium urate crystals Computer assisted Ql (U)",
+      "LONG_COMMON_NAME": "Ammonium urate crystals [Presence] in Urine by Computer assisted method",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Ammonium urate crystals",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "Computer assisted",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "33031-6": {
+      "LOINC_NUM": "33031-6",
+      "DisplayName": "Sodium urate crystals LM.LPF (Urine sed) [#/Area]",
+      "LONG_COMMON_NAME": "Sodium urate crystals [#/area] in Urine sediment by Microscopy low power field",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium urate crystals",
+      "PROPERTY": "Naric",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine sed",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "Microscopy.light.LPF",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "53129-3": {
+      "LOINC_NUM": "53129-3",
+      "DisplayName": "Sodium urate crystals LM.HPF (Urine sed) [#/Area]",
+      "LONG_COMMON_NAME": "Sodium urate crystals [#/area] in Urine sediment by Microscopy high power field",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Sodium urate crystals",
+      "PROPERTY": "Naric",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine sed",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "Microscopy.light.HPF",
+      "ORDER_OBS": "Observation",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "111470-1": {
+      "LOINC_NUM": "111470-1",
+      "DisplayName": "Urate (U) [Measurement]",
+      "LONG_COMMON_NAME": "Urate [Measurement] in Urine",
+      "STATUS": "TRIAL",
+      "COMPONENT": "Urate",
+      "PROPERTY": "{Measurement}",
+      "TIME_ASPCT": "-",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "-",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Order",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "108691-7": {
+      "LOINC_NUM": "108691-7",
+      "DisplayName": "Urate [Measurement]",
+      "LONG_COMMON_NAME": "Urate [Measurement] in Serum or Plasma",
+      "STATUS": "TRIAL",
+      "COMPONENT": "Urate",
+      "PROPERTY": "{Measurement}",
+      "TIME_ASPCT": "-",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "-",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Order",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "35233-6": {
+      "LOINC_NUM": "35233-6",
+      "DisplayName": "Urate (U) [Mass or moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass or Moles/volume] in Urine",
+      "STATUS": "DISCOURAGED",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MSCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "35253-4": {
+      "LOINC_NUM": "35253-4",
+      "DisplayName": "Urate (24H U) [Mass or moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass or Moles/volume] in 24 hour Urine",
+      "STATUS": "DISCOURAGED",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MSCnc",
+      "TIME_ASPCT": "24H",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "35232-8": {
+      "LOINC_NUM": "35232-8",
+      "DisplayName": "Urate [Mass or moles/Vol]",
+      "LONG_COMMON_NAME": "Urate [Mass or Moles/volume] in Serum or Plasma",
+      "STATUS": "DISCOURAGED",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MSCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "12980-9": {
+      "LOINC_NUM": "12980-9",
+      "DisplayName": "Urate (Body fld) [Mass/Vol]",
+      "LONG_COMMON_NAME": "Deprecated Urate [Mass/volume] in Body fluid",
+      "STATUS": "DEPRECATED",
+      "COMPONENT": "Urate",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Body fld",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "110463-7": {
+      "LOINC_NUM": "110463-7",
+      "DisplayName": "Urate/Creatinine (U) [Measurement]",
+      "LONG_COMMON_NAME": "Urate/Creatinine [Measurement] in Urine",
+      "STATUS": "TRIAL",
+      "COMPONENT": "Urate/Creatinine",
+      "PROPERTY": "{Measurement}",
+      "TIME_ASPCT": "-",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "-",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Order",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "60341-5": {
+      "LOINC_NUM": "60341-5",
+      "DisplayName": "Sodium urate crystals LM Ql (Urine sed)",
+      "LONG_COMMON_NAME": "Deprecated Sodium urate crystals [Presence] in Urine sediment by Light microscopy",
+      "STATUS": "DEPRECATED",
+      "COMPONENT": "Sodium urate crystals",
+      "PROPERTY": "ACnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine sed",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "Microscopy.light",
+      "ORDER_OBS": "",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    },
+    "2276-4": {
+      "LOINC_NUM": "2276-4",
+      "DisplayName": "Ferritin [Mass/Vol]",
+      "LONG_COMMON_NAME": "Ferritin [Mass/volume] in Serum or Plasma",
+      "STATUS": "ACTIVE",
+      "COMPONENT": "Ferritin",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "ORDER_OBS": "Both",
+      "EXTERNAL_COPYRIGHT_NOTICE": "",
+      "release": "2.83"
+    }
+  },
+  "accounting": {
+    "attempts": 19,
+    "successful": 13,
+    "failed": 6,
+    "pending": 0,
+    "new_attempts": 4,
+    "new_known_estimated_cost_usd": 0.0181185,
+    "maximum_pilot_reservation_usd": 0.192,
+    "historical_rows_unchanged": true,
+    "cumulative_known_estimated_usd": 0.097035,
+    "unknown_held_usd": 0.024,
+    "cumulative_accounted_usd": 0.121035,
+    "approved_budget_usd": 5,
+    "remaining_approved_budget_usd": 4.878965
+  },
+  "shutdown": {
+    "enabled": false,
+    "approved": false,
+    "mock_default": true,
+    "authorization": "CLOSED_PILOT_FINISHED",
+    "additional_authorized_calls": 0,
+    "general_application_settings": "Unchanged legacy15/.25/8000/4000; pilot used separately approved scoped19/5/16000/8000 settings"
+  },
+  "limitations": [
+    "A frozen extraction metrics N/A; profile audit supplemental",
+    "Rejected raw axes/quotes/codes retained separately, never repaired into accepted observations",
+    "Exact reference-value metrics do not canonicalize raw natural-language aliases post hoc",
+    "No controlled old/new-token comparison; all measured usage fits old limits",
+    "No Condition E, remaining cohort, retries or model switching"
+  ]
+}

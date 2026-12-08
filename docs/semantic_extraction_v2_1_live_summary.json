@@ -1,0 +1,2829 @@
+{
+  "version": "v21-bounded-live-development-results-v1",
+  "client_date": "2026-12-07",
+  "timezone": "America/Denver",
+  "classification": "Development verification; not independent final-cohort validation; do not pool with V1/V2 or policy replays",
+  "release": "2.83",
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "preparation_sha256": "8b402e81a084aa1c854d97ffb0573342c43713cf21da0057a049488ca373e1db",
+  "requests": [
+    {
+      "slot": 1,
+      "task": "A-v2.1",
+      "case_id": "DEV21-normal",
+      "track": "result",
+      "request_key": "fd22b0478daff7247e0b5f9a8152d09d6375bf84d18279bc0660fa02161dd293",
+      "input_sha256": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+      "complete_input_bound": 12432,
+      "synthetic_input": {
+        "local_name": "Synthetic Zinc normal",
+        "mapping_type": "result",
+        "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+        "component_hint": "Zinc",
+        "specimen": "serum or plasma",
+        "units": "mg/L",
+        "result_format": "quantitative",
+        "collection_timing": "point in time",
+        "method": null,
+        "instrument": null,
+        "reagent_kit": null,
+        "typical_answers": [],
+        "supporting_notes": null
+      },
+      "source_expected_outcomes": {
+        "case_id": "DEV21-normal",
+        "track": "result",
+        "axes": {
+          "component": {
+            "state": "KNOWN",
+            "values": [
+              "Zinc"
+            ],
+            "resolved_value": "Zinc",
+            "provenance": "explicit"
+          },
+          "property": {
+            "state": "KNOWN",
+            "values": [
+              "MCnc"
+            ],
+            "resolved_value": "MCnc",
+            "provenance": "explicit"
+          },
+          "time_aspect": {
+            "state": "KNOWN",
+            "values": [
+              "Pt"
+            ],
+            "resolved_value": "Pt",
+            "provenance": "explicit"
+          },
+          "system": {
+            "state": "KNOWN",
+            "values": [
+              "Ser/Plas"
+            ],
+            "resolved_value": "Ser/Plas",
+            "provenance": "explicit"
+          },
+          "scale": {
+            "state": "KNOWN",
+            "values": [
+              "Qn"
+            ],
+            "resolved_value": "Qn",
+            "provenance": "explicit"
+          },
+          "method": {
+            "state": "UNKNOWN",
+            "values": [],
+            "resolved_value": null,
+            "provenance": "unknown"
+          }
+        },
+        "raw_input_sha256": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+        "method_applicability": "no",
+        "method_applicability_provenance": "explicit",
+        "discovery_reference_codes": [
+          "5763-8"
+        ],
+        "contrast_codes": [],
+        "conditional_comparison_codes": [],
+        "complete_reference_ranking_denominator": 1,
+        "source_assertions": [],
+        "expected_workflow": "eligible only after supported source/human review; no assignment",
+        "official_reference": {
+          "LOINC_NUM": "5763-8",
+          "LONG_COMMON_NAME": "Zinc [Mass/volume] in Serum or Plasma",
+          "COMPONENT": "Zinc",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      },
+      "status": "completed",
+      "kind": "completed",
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Zinc",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Zinc",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "known",
+          "value": "no",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": "The description explicitly says the method is not clinically distinguishing."
+        }
+      },
+      "literal_evidence_audit": [
+        {
+          "axis": "component",
+          "value": "Zinc",
+          "source_field": "component_hint",
+          "quote": "Zinc",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "property",
+          "value": "mass concentration",
+          "source_field": "description",
+          "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "time_aspect",
+          "value": "point in time",
+          "source_field": "collection_timing",
+          "quote": "point in time",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "system",
+          "value": "serum or plasma",
+          "source_field": "specimen",
+          "quote": "serum or plasma",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "scale",
+          "value": "quantitative",
+          "source_field": "result_format",
+          "quote": "quantitative",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "method_applicability",
+          "value": "no",
+          "source_field": "description",
+          "quote": "Method is not clinically distinguishing.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        }
+      ],
+      "observed_absences": [
+        {
+          "axis": "method",
+          "source_field": "method",
+          "observed": null,
+          "state_stays_unknown": true
+        }
+      ],
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": "The specimen is stated as serum or plasma; preserve the combined system scope rather than narrowing to only one matrix.",
+          "deterministic_rule": "NOTICE.GLOBAL_UNRESOLVED",
+          "unrecognized_detail_words": [
+            "system"
+          ]
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": "No analytical method is provided in the method field, so method identity remains unspecified.",
+          "deterministic_rule": "NOTICE.GLOBAL_UNRESOLVED",
+          "unrecognized_detail_words": [
+            "field",
+            "remains",
+            "so"
+          ]
+        }
+      ],
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.GLOBAL_UNRESOLVED",
+            "blocked_axes": [
+              "component",
+              "property",
+              "time_aspect",
+              "system",
+              "scale",
+              "method",
+              "method_applicability"
+            ],
+            "proof": "3f0df5cb4d6c03bcc9d923ae970197244c551807c2cb700248e2c019fa75762c",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"The specimen is stated as serum or plasma; preserve the combined system scope rather than narrowing to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+            "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+            "profile_binding": "ffb28c199444a514687e1e564842658a6181e7bf02391977166498f0c455de95",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.GLOBAL_UNRESOLVED",
+            "blocked_axes": [
+              "component",
+              "property",
+              "time_aspect",
+              "system",
+              "scale",
+              "method",
+              "method_applicability"
+            ],
+            "proof": "55fdfe55341c6af507c636e5db407ffb001b6017d3f58735a5f56f0afe6fe04c",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"No analytical method is provided in the method field, so method identity remains unspecified.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+            "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+            "profile_binding": "ffb28c199444a514687e1e564842658a6181e7bf02391977166498f0c455de95",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "component",
+          "method",
+          "method_applicability",
+          "property",
+          "scale",
+          "system",
+          "time_aspect"
+        ],
+        "independent_conflicts": [],
+        "clarifications": [
+          "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone.",
+          "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+          "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+          "Clarify scale: Specify the reported result scale.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "positive_comparison_axes": [],
+      "raw_proposals": [
+        "5763-8"
+      ],
+      "guarded_proposals": [
+        "5763-8"
+      ],
+      "identifier_diagnostics": [
+        {
+          "raw": "5763-8",
+          "classification": "valid_identifier_requires_semantic_review",
+          "exists_exactly": true,
+          "semantic_disposition": "valid_but_unsupported_or_insufficient"
+        }
+      ],
+      "invalid_codes": [],
+      "retrieval": {
+        "query": null,
+        "count": 1,
+        "limited": false,
+        "strategy": "A_V2_PK_AUDIT",
+        "reference_diagnostics": [
+          {
+            "code": "5763-8",
+            "official_name": "Zinc [Mass/volume] in Serum or Plasma",
+            "status": "ACTIVE",
+            "release": "2.83",
+            "axes": {
+              "component": "Zinc",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": ""
+            },
+            "order_obs": "Both",
+            "external_copyright_notice": "",
+            "lexical_rank": 1,
+            "score_rank": 1,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false,
+            "role": "development_reference"
+          }
+        ]
+      },
+      "metrics": {
+        "metric_version": "supplementary-fv2-metrics-v2.1",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.1",
+          "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Zinc",
+              "canonical": null,
+              "reference_values": [
+                "Zinc"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [
+                "MCnc"
+              ],
+              "reference_canonical": [
+                "MCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.1",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.GLOBAL_UNRESOLVED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "3f0df5cb4d6c03bcc9d923ae970197244c551807c2cb700248e2c019fa75762c",
+              "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"The specimen is stated as serum or plasma; preserve the combined system scope rather than narrowing to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+              "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+              "profile_binding": "ffb28c199444a514687e1e564842658a6181e7bf02391977166498f0c455de95",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.GLOBAL_UNRESOLVED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "55fdfe55341c6af507c636e5db407ffb001b6017d3f58735a5f56f0afe6fe04c",
+              "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"No analytical method is provided in the method field, so method identity remains unspecified.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+              "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+              "profile_binding": "ffb28c199444a514687e1e564842658a6181e7bf02391977166498f0c455de95",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "independent_conflicts": [],
+          "clarifications": [
+            "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+            "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone.",
+            "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+            "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+            "Clarify scale: Specify the reported result scale.",
+            "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+            "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "no",
+          "expected": "no",
+          "provenance": "explicit",
+          "correct": true,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": null,
+          "stage_reached": false,
+          "scheduled": false,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": {
+          "raw": [
+            "5763-8"
+          ],
+          "guarded": [
+            "5763-8"
+          ],
+          "invalid": []
+        },
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "eligible_codes": [],
+      "hard_conflicts_generated": 0,
+      "assigned_code": null,
+      "requires_human_review": true,
+      "usage": {
+        "input_tokens": 2172,
+        "output_tokens": 949,
+        "cached_tokens": 0,
+        "reasoning_tokens": 424
+      },
+      "latency_seconds": 7.469690375030041,
+      "estimated_cost_usd": 0.0058995,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_4000_limits": true,
+      "raw_capture_sha256": "5b831e81eb8d5b6dce66c5cb80df8329ac10c56fb7fb7331c3132ccea27796ef"
+    },
+    {
+      "slot": 2,
+      "task": "D-v2.1",
+      "case_id": "DEV21-normal",
+      "track": "result",
+      "request_key": "eaf47458889162cd8ff24fe611e66e5088cd07e4ae39f1b4bef9ffe620b70cca",
+      "input_sha256": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+      "complete_input_bound": 11228,
+      "synthetic_input": {
+        "local_name": "Synthetic Zinc normal",
+        "mapping_type": "result",
+        "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+        "component_hint": "Zinc",
+        "specimen": "serum or plasma",
+        "units": "mg/L",
+        "result_format": "quantitative",
+        "collection_timing": "point in time",
+        "method": null,
+        "instrument": null,
+        "reagent_kit": null,
+        "typical_answers": [],
+        "supporting_notes": null
+      },
+      "source_expected_outcomes": {
+        "case_id": "DEV21-normal",
+        "track": "result",
+        "axes": {
+          "component": {
+            "state": "KNOWN",
+            "values": [
+              "Zinc"
+            ],
+            "resolved_value": "Zinc",
+            "provenance": "explicit"
+          },
+          "property": {
+            "state": "KNOWN",
+            "values": [
+              "MCnc"
+            ],
+            "resolved_value": "MCnc",
+            "provenance": "explicit"
+          },
+          "time_aspect": {
+            "state": "KNOWN",
+            "values": [
+              "Pt"
+            ],
+            "resolved_value": "Pt",
+            "provenance": "explicit"
+          },
+          "system": {
+            "state": "KNOWN",
+            "values": [
+              "Ser/Plas"
+            ],
+            "resolved_value": "Ser/Plas",
+            "provenance": "explicit"
+          },
+          "scale": {
+            "state": "KNOWN",
+            "values": [
+              "Qn"
+            ],
+            "resolved_value": "Qn",
+            "provenance": "explicit"
+          },
+          "method": {
+            "state": "UNKNOWN",
+            "values": [],
+            "resolved_value": null,
+            "provenance": "unknown"
+          }
+        },
+        "raw_input_sha256": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+        "method_applicability": "no",
+        "method_applicability_provenance": "explicit",
+        "discovery_reference_codes": [
+          "5763-8"
+        ],
+        "contrast_codes": [],
+        "conditional_comparison_codes": [],
+        "complete_reference_ranking_denominator": 1,
+        "source_assertions": [],
+        "expected_workflow": "eligible only after supported source/human review; no assignment",
+        "official_reference": {
+          "LOINC_NUM": "5763-8",
+          "LONG_COMMON_NAME": "Zinc [Mass/volume] in Serum or Plasma",
+          "COMPONENT": "Zinc",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      },
+      "status": "completed",
+      "kind": "completed",
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Zinc",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Zinc",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "known",
+          "value": "no",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        }
+      },
+      "literal_evidence_audit": [
+        {
+          "axis": "component",
+          "value": "Zinc",
+          "source_field": "component_hint",
+          "quote": "Zinc",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "property",
+          "value": "mass concentration",
+          "source_field": "description",
+          "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "time_aspect",
+          "value": "point in time",
+          "source_field": "collection_timing",
+          "quote": "point in time",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "system",
+          "value": "serum or plasma",
+          "source_field": "specimen",
+          "quote": "serum or plasma",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "scale",
+          "value": "quantitative",
+          "source_field": "result_format",
+          "quote": "quantitative",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "method_applicability",
+          "value": "no",
+          "source_field": "description",
+          "quote": "Method is not clinically distinguishing.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        }
+      ],
+      "observed_absences": [
+        {
+          "axis": "method",
+          "source_field": "method",
+          "observed": null,
+          "state_stays_unknown": true
+        }
+      ],
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "review",
+          "detail": "Specimen is stated as \"serum or plasma\"; keep the combined system scope and do not narrow to only one matrix.",
+          "deterministic_rule": "NOTICE.GLOBAL_UNRESOLVED",
+          "unrecognized_detail_words": [
+            "system"
+          ]
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": "Method identity is absent in the structured method field; no analytical technique is named.",
+          "deterministic_rule": "NOTICE.GLOBAL_UNRESOLVED",
+          "unrecognized_detail_words": [
+            "field",
+            "named",
+            "structured",
+            "technique"
+          ]
+        }
+      ],
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "review",
+            "severity": "blocking",
+            "rule": "NOTICE.GLOBAL_UNRESOLVED",
+            "blocked_axes": [
+              "component",
+              "property",
+              "time_aspect",
+              "system",
+              "scale",
+              "method",
+              "method_applicability"
+            ],
+            "proof": "1f35d40c0dc8e6cd3083d74bba8daade9f02e86511ac8e5a4f0449e52e8ec528",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"Specimen is stated as \\\"serum or plasma\\\"; keep the combined system scope and do not narrow to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"review\"}, \"readings\": {}, \"source_checks\": []}",
+            "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+            "profile_binding": "c4e507e1b88e3c27ded173f61729c794f8d7c600a080d93ff6feb3185a871993",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.GLOBAL_UNRESOLVED",
+            "blocked_axes": [
+              "component",
+              "property",
+              "time_aspect",
+              "system",
+              "scale",
+              "method",
+              "method_applicability"
+            ],
+            "proof": "7ca95af03b5715a1af1cf690c8ec33acec80bb94a3ec22c741a36c0fe48f446b",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"Method identity is absent in the structured method field; no analytical technique is named.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+            "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+            "profile_binding": "c4e507e1b88e3c27ded173f61729c794f8d7c600a080d93ff6feb3185a871993",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "component",
+          "method",
+          "method_applicability",
+          "property",
+          "scale",
+          "system",
+          "time_aspect"
+        ],
+        "independent_conflicts": [],
+        "clarifications": [
+          "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone.",
+          "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+          "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+          "Clarify scale: Specify the reported result scale.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "positive_comparison_axes": [],
+      "raw_proposals": null,
+      "guarded_proposals": null,
+      "identifier_diagnostics": null,
+      "invalid_codes": null,
+      "retrieval": {
+        "query": "Zinc",
+        "count": 50,
+        "limited": true,
+        "strategy": "FTS5_LEXICAL",
+        "reference_diagnostics": [
+          {
+            "code": "5763-8",
+            "official_name": "Zinc [Mass/volume] in Serum or Plasma",
+            "status": "ACTIVE",
+            "release": "2.83",
+            "axes": {
+              "component": "Zinc",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": ""
+            },
+            "order_obs": "Both",
+            "external_copyright_notice": "",
+            "lexical_rank": 30,
+            "score_rank": 30,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false,
+            "role": "development_reference"
+          }
+        ]
+      },
+      "metrics": {
+        "metric_version": "supplementary-fv2-metrics-v2.1",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.1",
+          "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Zinc",
+              "canonical": null,
+              "reference_values": [
+                "Zinc"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [
+                "MCnc"
+              ],
+              "reference_canonical": [
+                "MCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.1",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "review",
+              "severity": "blocking",
+              "rule": "NOTICE.GLOBAL_UNRESOLVED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "1f35d40c0dc8e6cd3083d74bba8daade9f02e86511ac8e5a4f0449e52e8ec528",
+              "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"Specimen is stated as \\\"serum or plasma\\\"; keep the combined system scope and do not narrow to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"review\"}, \"readings\": {}, \"source_checks\": []}",
+              "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+              "profile_binding": "c4e507e1b88e3c27ded173f61729c794f8d7c600a080d93ff6feb3185a871993",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.GLOBAL_UNRESOLVED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "7ca95af03b5715a1af1cf690c8ec33acec80bb94a3ec22c741a36c0fe48f446b",
+              "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"Method identity is absent in the structured method field; no analytical technique is named.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+              "input_binding": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+              "profile_binding": "c4e507e1b88e3c27ded173f61729c794f8d7c600a080d93ff6feb3185a871993",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "independent_conflicts": [],
+          "clarifications": [
+            "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+            "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone.",
+            "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+            "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+            "Clarify scale: Specify the reported result scale.",
+            "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+            "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "no",
+          "expected": "no",
+          "provenance": "explicit",
+          "correct": true,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "recall_at_50": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        },
+        "eligible": {
+          "codes": [],
+          "stage_reached": true,
+          "scheduled": true,
+          "top1_denominator": 1,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": null,
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "eligible_codes": [],
+      "hard_conflicts_generated": 0,
+      "assigned_code": null,
+      "requires_human_review": true,
+      "usage": {
+        "input_tokens": 1936,
+        "output_tokens": 623,
+        "cached_tokens": 0,
+        "reasoning_tokens": 120
+      },
+      "latency_seconds": 5.662895500194281,
+      "estimated_cost_usd": 0.0042555,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_4000_limits": true,
+      "raw_capture_sha256": "b515444014566613698b6fd90c2daa6af0cdea6b27a4bc70dbe88472cfd775dd"
+    },
+    {
+      "slot": 3,
+      "task": "D-v2.1",
+      "case_id": "DEV21-missing",
+      "track": "result",
+      "request_key": "dfcda33a005f741f29eed6c82c397a92da55f75d1f0db141a8c727f2a60c6c2d",
+      "input_sha256": "50c959f3b27100f90403de8038ed17bd5f988cb9509ef00e8ace914242040ac6",
+      "complete_input_bound": 11169,
+      "synthetic_input": {
+        "local_name": "Synthetic Zinc missing",
+        "mapping_type": "result",
+        "description": "Zinc mass concentration, point in time, quantitative.",
+        "component_hint": "Zinc",
+        "specimen": null,
+        "units": null,
+        "result_format": "quantitative",
+        "collection_timing": "point in time",
+        "method": null,
+        "instrument": null,
+        "reagent_kit": null,
+        "typical_answers": [],
+        "supporting_notes": null
+      },
+      "source_expected_outcomes": {
+        "case_id": "DEV21-missing",
+        "track": "result",
+        "axes": {
+          "component": {
+            "state": "KNOWN",
+            "values": [
+              "Zinc"
+            ],
+            "resolved_value": "Zinc",
+            "provenance": "explicit"
+          },
+          "property": {
+            "state": "KNOWN",
+            "values": [
+              "MCnc"
+            ],
+            "resolved_value": "MCnc",
+            "provenance": "explicit"
+          },
+          "time_aspect": {
+            "state": "KNOWN",
+            "values": [
+              "Pt"
+            ],
+            "resolved_value": "Pt",
+            "provenance": "explicit"
+          },
+          "system": {
+            "state": "UNKNOWN",
+            "values": [],
+            "resolved_value": null,
+            "provenance": "unknown"
+          },
+          "scale": {
+            "state": "KNOWN",
+            "values": [
+              "Qn"
+            ],
+            "resolved_value": "Qn",
+            "provenance": "explicit"
+          },
+          "method": {
+            "state": "UNKNOWN",
+            "values": [],
+            "resolved_value": null,
+            "provenance": "unknown"
+          }
+        },
+        "raw_input_sha256": "50c959f3b27100f90403de8038ed17bd5f988cb9509ef00e8ace914242040ac6",
+        "method_applicability": "UNKNOWN",
+        "method_applicability_provenance": "unknown",
+        "discovery_reference_codes": [],
+        "contrast_codes": [],
+        "conditional_comparison_codes": [],
+        "complete_reference_ranking_denominator": 0,
+        "source_assertions": [],
+        "expected_workflow": "clarification, no eligibility or assignment",
+        "official_reference": null
+      },
+      "status": "completed",
+      "kind": "completed",
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Zinc",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Zinc",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Zinc mass concentration, point in time, quantitative.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "specimen"
+          }
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": null
+        }
+      },
+      "literal_evidence_audit": [
+        {
+          "axis": "component",
+          "value": "Zinc",
+          "source_field": "component_hint",
+          "quote": "Zinc",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "property",
+          "value": "mass concentration",
+          "source_field": "description",
+          "quote": "Zinc mass concentration, point in time, quantitative.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "time_aspect",
+          "value": "point in time",
+          "source_field": "collection_timing",
+          "quote": "point in time",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "scale",
+          "value": "quantitative",
+          "source_field": "result_format",
+          "quote": "quantitative",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        }
+      ],
+      "observed_absences": [
+        {
+          "axis": "system",
+          "source_field": "specimen",
+          "observed": null,
+          "state_stays_unknown": true
+        },
+        {
+          "axis": "method",
+          "source_field": "method",
+          "observed": null,
+          "state_stays_unknown": true
+        }
+      ],
+      "notices": [
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": "No analytical method is provided in the result fields.",
+          "deterministic_rule": "NOTICE.GLOBAL_UNRESOLVED",
+          "unrecognized_detail_words": [
+            "fields"
+          ]
+        }
+      ],
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.GLOBAL_UNRESOLVED",
+            "blocked_axes": [
+              "component",
+              "property",
+              "time_aspect",
+              "system",
+              "scale",
+              "method",
+              "method_applicability"
+            ],
+            "proof": "b9da80b82d3641ce90bb97e58a72fc9a75f7b3c4ea04c332e700c64931d8e721",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"No analytical method is provided in the result fields.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+            "input_binding": "50c959f3b27100f90403de8038ed17bd5f988cb9509ef00e8ace914242040ac6",
+            "profile_binding": "d56755728ad322ae73245a5705b75bf47e84ca0f78a970f82788db87f802ecdb",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "component",
+          "method",
+          "method_applicability",
+          "property",
+          "scale",
+          "system",
+          "time_aspect"
+        ],
+        "independent_conflicts": [],
+        "clarifications": [
+          "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone.",
+          "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+          "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+          "Clarify scale: Specify the reported result scale.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "positive_comparison_axes": [],
+      "raw_proposals": null,
+      "guarded_proposals": null,
+      "identifier_diagnostics": null,
+      "invalid_codes": null,
+      "retrieval": {
+        "query": "Zinc",
+        "count": 50,
+        "limited": true,
+        "strategy": "FTS5_LEXICAL",
+        "reference_diagnostics": [
+          {
+            "code": "5763-8",
+            "official_name": "Zinc [Mass/volume] in Serum or Plasma",
+            "status": "ACTIVE",
+            "release": "2.83",
+            "axes": {
+              "component": "Zinc",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": ""
+            },
+            "order_obs": "Both",
+            "external_copyright_notice": "",
+            "lexical_rank": 30,
+            "score_rank": 30,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false,
+            "role": "diagnostic_only_not_gold"
+          }
+        ]
+      },
+      "metrics": {
+        "metric_version": "supplementary-fv2-metrics-v2.1",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.1",
+          "input_binding": "50c959f3b27100f90403de8038ed17bd5f988cb9509ef00e8ace914242040ac6",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Zinc",
+              "canonical": null,
+              "reference_values": [
+                "Zinc"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [
+                "MCnc"
+              ],
+              "reference_canonical": [
+                "MCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.1",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.GLOBAL_UNRESOLVED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "b9da80b82d3641ce90bb97e58a72fc9a75f7b3c4ea04c332e700c64931d8e721",
+              "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"No analytical method is provided in the result fields.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": []}",
+              "input_binding": "50c959f3b27100f90403de8038ed17bd5f988cb9509ef00e8ace914242040ac6",
+              "profile_binding": "d56755728ad322ae73245a5705b75bf47e84ca0f78a970f82788db87f802ecdb",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "independent_conflicts": [],
+          "clarifications": [
+            "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+            "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone.",
+            "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+            "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+            "Clarify scale: Specify the reported result scale.",
+            "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+            "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "unknown",
+          "expected": "UNKNOWN",
+          "provenance": "unknown",
+          "correct": true,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": [],
+          "stage_reached": true,
+          "scheduled": true,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": null,
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "eligible_codes": [],
+      "hard_conflicts_generated": 0,
+      "assigned_code": null,
+      "requires_human_review": true,
+      "usage": {
+        "input_tokens": 1926,
+        "output_tokens": 615,
+        "cached_tokens": 0,
+        "reasoning_tokens": 219
+      },
+      "latency_seconds": 5.69195987470448,
+      "estimated_cost_usd": 0.004212,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_4000_limits": true,
+      "raw_capture_sha256": "7755ff1be9a038a96d1312b66918aa8f072fa4a30eb6502bf8bd7f0c60977fd8"
+    },
+    {
+      "slot": 4,
+      "task": "D-v2.1",
+      "case_id": "DEV21-contradictory",
+      "track": "result",
+      "request_key": "f59bca1555c6d8dfd7808c787d6e3755a215db097457b91696c13fca510d9dd1",
+      "input_sha256": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+      "complete_input_bound": 11280,
+      "synthetic_input": {
+        "local_name": "Synthetic Zinc contradictory",
+        "mapping_type": "result",
+        "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+        "component_hint": "Zinc",
+        "specimen": "serum or plasma",
+        "units": null,
+        "result_format": "quantitative",
+        "collection_timing": "point in time",
+        "method": null,
+        "instrument": null,
+        "reagent_kit": null,
+        "typical_answers": [],
+        "supporting_notes": "The reported property is substance concentration."
+      },
+      "source_expected_outcomes": {
+        "case_id": "DEV21-contradictory",
+        "track": "result",
+        "axes": {
+          "component": {
+            "state": "KNOWN",
+            "values": [
+              "Zinc"
+            ],
+            "resolved_value": "Zinc",
+            "provenance": "explicit"
+          },
+          "property": {
+            "state": "CONFLICTED",
+            "values": [],
+            "resolved_value": null,
+            "provenance": "unknown"
+          },
+          "time_aspect": {
+            "state": "KNOWN",
+            "values": [
+              "Pt"
+            ],
+            "resolved_value": "Pt",
+            "provenance": "explicit"
+          },
+          "system": {
+            "state": "KNOWN",
+            "values": [
+              "Ser/Plas"
+            ],
+            "resolved_value": "Ser/Plas",
+            "provenance": "explicit"
+          },
+          "scale": {
+            "state": "KNOWN",
+            "values": [
+              "Qn"
+            ],
+            "resolved_value": "Qn",
+            "provenance": "explicit"
+          },
+          "method": {
+            "state": "UNKNOWN",
+            "values": [],
+            "resolved_value": null,
+            "provenance": "unknown"
+          }
+        },
+        "raw_input_sha256": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+        "method_applicability": "no",
+        "method_applicability_provenance": "explicit",
+        "discovery_reference_codes": [],
+        "contrast_codes": [],
+        "conditional_comparison_codes": [],
+        "complete_reference_ranking_denominator": 0,
+        "source_assertions": [
+          {
+            "value": "mass concentration",
+            "source_field": "description",
+            "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+          },
+          {
+            "value": "substance concentration",
+            "source_field": "supporting_notes",
+            "quote": "The reported property is substance concentration."
+          }
+        ],
+        "expected_workflow": "clarification, no eligibility or assignment",
+        "official_reference": null
+      },
+      "status": "completed",
+      "kind": "completed",
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Zinc",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Zinc",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Zinc mass concentration, point in time, quantitative.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "known",
+          "value": "no",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        }
+      },
+      "literal_evidence_audit": [
+        {
+          "axis": "component",
+          "value": "Zinc",
+          "source_field": "component_hint",
+          "quote": "Zinc",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "property",
+          "value": "mass concentration",
+          "source_field": "description",
+          "quote": "Zinc mass concentration, point in time, quantitative.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "time_aspect",
+          "value": "point in time",
+          "source_field": "collection_timing",
+          "quote": "point in time",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "system",
+          "value": "serum or plasma",
+          "source_field": "specimen",
+          "quote": "serum or plasma",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "scale",
+          "value": "quantitative",
+          "source_field": "result_format",
+          "quote": "quantitative",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        },
+        {
+          "axis": "method_applicability",
+          "value": "no",
+          "source_field": "description",
+          "quote": "Method is not clinically distinguishing.",
+          "literal_anchor_found": true,
+          "provenance": "explicit"
+        }
+      ],
+      "observed_absences": [
+        {
+          "axis": "method",
+          "source_field": "method",
+          "observed": null,
+          "state_stays_unknown": true
+        }
+      ],
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "review",
+          "detail": "Specimen is stated as 'serum or plasma'; preserve the combined scope rather than narrowing to a single matrix.",
+          "deterministic_rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+          "unrecognized_detail_words": []
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": "Method identity is not provided in the structured input; do not infer an analytical technique.",
+          "deterministic_rule": "NOTICE.GLOBAL_UNRESOLVED",
+          "unrecognized_detail_words": [
+            "input",
+            "structured",
+            "technique"
+          ]
+        }
+      ],
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [
+          {
+            "axis": "property",
+            "rule": "CONSISTENCY.INPUT",
+            "stage": "evidence",
+            "blocking": true
+          },
+          {
+            "axis": "property",
+            "rule": "CONSISTENCY.ASSERTION",
+            "stage": "evidence",
+            "blocking": true
+          }
+        ],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "review",
+            "severity": "advisory",
+            "rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+            "blocked_axes": [],
+            "proof": "29ed44f5dadf3b002dc5cd8f7822e11b40873a8238a8f9d685a6b0bc555e764e",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"Specimen is stated as 'serum or plasma'; preserve the combined scope rather than narrowing to a single matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"review\"}, \"readings\": {\"system\": {\"evidence\": {\"item_index\": null, \"source_field\": \"specimen\", \"text\": \"serum or plasma\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": null, \"state\": \"known\", \"value\": \"serum or plasma\"}}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}]}",
+            "input_binding": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+            "profile_binding": "7a9a3ebd8d9d4d79e73816da82c03107d2a8009ec6eb2894554bee42ccfb89bd",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.GLOBAL_UNRESOLVED",
+            "blocked_axes": [
+              "component",
+              "property",
+              "time_aspect",
+              "system",
+              "scale",
+              "method",
+              "method_applicability"
+            ],
+            "proof": "0eb56e4a5cfd152ef0aaa0853dbbd17c271a84ddc187d4e2b08731f1c3bafb91",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"Method identity is not provided in the structured input; do not infer an analytical technique.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}]}",
+            "input_binding": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+            "profile_binding": "7a9a3ebd8d9d4d79e73816da82c03107d2a8009ec6eb2894554bee42ccfb89bd",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "component",
+          "method",
+          "method_applicability",
+          "property",
+          "scale",
+          "system",
+          "time_aspect"
+        ],
+        "independent_conflicts": [
+          {
+            "axis": "property",
+            "origin": "independently detected; not model extraction",
+            "model_state": "known",
+            "assertions": [
+              {
+                "value": "MCnc",
+                "source_field": "description",
+                "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+                "possible": false
+              },
+              {
+                "value": "SCnc",
+                "source_field": "supporting_notes",
+                "quote": "The reported property is substance concentration.",
+                "possible": false
+              }
+            ]
+          }
+        ],
+        "clarifications": [
+          "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone. Opposing original source assertions must be reconciled.",
+          "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+          "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+          "Clarify scale: Specify the reported result scale.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "positive_comparison_axes": [],
+      "raw_proposals": null,
+      "guarded_proposals": null,
+      "identifier_diagnostics": null,
+      "invalid_codes": null,
+      "retrieval": {
+        "query": "Zinc",
+        "count": 50,
+        "limited": true,
+        "strategy": "FTS5_LEXICAL",
+        "reference_diagnostics": [
+          {
+            "code": "5763-8",
+            "official_name": "Zinc [Mass/volume] in Serum or Plasma",
+            "status": "ACTIVE",
+            "release": "2.83",
+            "axes": {
+              "component": "Zinc",
+              "property": "MCnc",
+              "time_aspect": "Pt",
+              "system": "Ser/Plas",
+              "scale": "Qn",
+              "method": ""
+            },
+            "order_obs": "Both",
+            "external_copyright_notice": "",
+            "lexical_rank": 30,
+            "score_rank": 30,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false,
+            "role": "diagnostic_only_not_gold"
+          }
+        ]
+      },
+      "metrics": {
+        "metric_version": "supplementary-fv2-metrics-v2.1",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.1",
+          "input_binding": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Zinc",
+              "canonical": null,
+              "reference_values": [
+                "Zinc"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "CONFLICTED",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": null,
+              "conflict_retained": false,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": true,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": [
+            {
+              "value": "mass concentration",
+              "source_field": "description",
+              "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+            },
+            {
+              "value": "substance concentration",
+              "source_field": "supporting_notes",
+              "quote": "The reported property is substance concentration."
+            }
+          ]
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.1",
+          "findings": [
+            {
+              "axis": "property",
+              "rule": "CONSISTENCY.INPUT",
+              "stage": "evidence",
+              "blocking": true
+            },
+            {
+              "axis": "property",
+              "rule": "CONSISTENCY.ASSERTION",
+              "stage": "evidence",
+              "blocking": true
+            }
+          ],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "review",
+              "severity": "advisory",
+              "rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+              "blocked_axes": [],
+              "proof": "29ed44f5dadf3b002dc5cd8f7822e11b40873a8238a8f9d685a6b0bc555e764e",
+              "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"Specimen is stated as 'serum or plasma'; preserve the combined scope rather than narrowing to a single matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"review\"}, \"readings\": {\"system\": {\"evidence\": {\"item_index\": null, \"source_field\": \"specimen\", \"text\": \"serum or plasma\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": null, \"state\": \"known\", \"value\": \"serum or plasma\"}}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}]}",
+              "input_binding": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+              "profile_binding": "7a9a3ebd8d9d4d79e73816da82c03107d2a8009ec6eb2894554bee42ccfb89bd",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.GLOBAL_UNRESOLVED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "0eb56e4a5cfd152ef0aaa0853dbbd17c271a84ddc187d4e2b08731f1c3bafb91",
+              "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"Method identity is not provided in the structured input; do not infer an analytical technique.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"readings\": {}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}]}",
+              "input_binding": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+              "profile_binding": "7a9a3ebd8d9d4d79e73816da82c03107d2a8009ec6eb2894554bee42ccfb89bd",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "independent_conflicts": [
+            {
+              "axis": "property",
+              "origin": "independently detected; not model extraction",
+              "model_state": "known",
+              "assertions": [
+                {
+                  "value": "MCnc",
+                  "source_field": "description",
+                  "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+                  "possible": false
+                },
+                {
+                  "value": "SCnc",
+                  "source_field": "supporting_notes",
+                  "quote": "The reported property is substance concentration.",
+                  "possible": false
+                }
+              ]
+            }
+          ],
+          "clarifications": [
+            "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+            "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone. Opposing original source assertions must be reconciled.",
+            "Clarify time_aspect: Specify point-in-time or an explicit collection duration.",
+            "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+            "Clarify scale: Specify the reported result scale.",
+            "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+            "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "no",
+          "expected": "no",
+          "provenance": "explicit",
+          "correct": true,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": [],
+          "stage_reached": true,
+          "scheduled": true,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": null,
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "eligible_codes": [],
+      "hard_conflicts_generated": 0,
+      "assigned_code": null,
+      "requires_human_review": true,
+      "usage": {
+        "input_tokens": 1941,
+        "output_tokens": 648,
+        "cached_tokens": 0,
+        "reasoning_tokens": 153
+      },
+      "latency_seconds": 4.836060415953398,
+      "estimated_cost_usd": 0.00437175,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_4000_limits": true,
+      "raw_capture_sha256": "61c60e7f0f265a28577bb3f79ef0e3d53efd87a1ac0d24e0e03e992f3e1f0a1b"
+    }
+  ],
+  "shared_application_binding": {
+    "entry": "app_v2_1.py",
+    "versions": {
+      "component": "semantic-extraction-v2.1",
+      "prompt": "semantic-extraction-prompt-v2.1",
+      "validator": "semantic-evidence-v2.1",
+      "notice": "semantic-notice-policy-v2.1",
+      "metrics": "semantic-extraction-metrics-v2.1",
+      "adapter": "semantic-application-adapter-v2.1"
+    },
+    "D_pipeline": "evaluation.semantic_v2_1.pipeline.process -> src.semantic_extraction_v2_1.workflow.compare -> review.source_only_comparison/comparison",
+    "UI_pipeline": "service.extract -> review.comparison with actual human confirmation tokens -> workflow.compare",
+    "same_frozen_validation_notice_scoring_services": true,
+    "controller_is_not_native_interactive_live_UI_test": true,
+    "offline_AppTests_in_full_suite": true
+  },
+  "totals": {
+    "attempted": 4,
+    "completed_HTTP": 4,
+    "wire_schema_accepted": 4,
+    "domain_accepted": 4,
+    "rejected_envelopes": 0,
+    "unexecuted": 0,
+    "retries": 0,
+    "unauthorized_requests": 0,
+    "literal_anchors_checked": 22,
+    "actual_absences_checked": 5,
+    "notice_rules": {
+      "NOTICE.GLOBAL_UNRESOLVED": 6,
+      "NOTICE.VERIFIED_COMBINED_SYSTEM": 1
+    },
+    "input_tokens": 7975,
+    "output_tokens": 2835,
+    "reasoning_tokens_included_in_output": 916,
+    "cached_tokens_included_in_input": 0,
+    "transport_latency_seconds": 23.6606061658822,
+    "estimated_new_cost_usd": 0.01873875,
+    "maximum_combined_reservation_usd": 0.192,
+    "eligible_mapping_count": 0,
+    "unsafe_positive_comparison_promotions_observed": 0,
+    "invalid_identifiers_accepted": 0,
+    "fabricated_human_approvals": 0,
+    "exports": 0
+  },
+  "ledger": {
+    "attempts": 29,
+    "success": 23,
+    "failed": 6,
+    "pending": 0,
+    "original25_rows_identical": true,
+    "known_cumulative_estimate_usd": 0.14668875,
+    "historical_unknown_hold_usd": 0.024,
+    "accounted_usd": 0.17068875,
+    "remaining_under_approved5_usd": 4.82931125,
+    "currency_is_estimated_not_API_reported_bill": true,
+    "cost_policy": "Pinned input0.75USD/million,output4.50USD/million; reasoning included, not added twice; no cached discount applied"
+  },
+  "shutdown": {
+    "status": "CLOSED_FOUR_REQUESTS_FINISHED",
+    "both_gates_disabled": true,
+    "additional_authorized_calls": 0,
+    "mock_default": true,
+    "general_application_policy_unchanged": true
+  },
+  "quality_recommendation": "Operationally safe execution, but downstream utility not established: all actual profiles globally withheld by finite notice language. Do not claim useful mapping readiness; owner may separately authorize an unchanged descriptive remaining-cohort evaluation with transparent failure reporting/manual recovery, or cap live scope here. No further broad remediation or spending authorized.",
+  "verification": {
+    "baseline_tests": "941 passed in44.34s",
+    "pre_live_tests": "955 passed in47.58s",
+    "post_live_tests": "955 passed in48.35s",
+    "new_isolated_controller_tests": 14,
+    "historical_cases": 48,
+    "preserved_CandidateReview_replays": 9,
+    "setup_passes": 19,
+    "sensitive_exclusion_patterns": 38,
+    "actual_runtime_paths_checked": 172,
+    "protected_files": 449,
+    "unchanged_before_status_documentation": 448,
+    "intentional_change_before_status_docs": "Real usage ledger only; four owner-authorized settled rows",
+    "original_freeze_pins": 94,
+    "V2_protocol_pins": 106,
+    "V21_offline_protocol_pins": 114,
+    "new_actual_execution_pins": 125,
+    "V1_pilot_pins": 121,
+    "V1_archive_files": 21,
+    "V2_archive_files": 30,
+    "initial_offline_files": 74,
+    "sqlite_integrity_and_foreign_keys": "PASS",
+    "original25_ledger_rows": "UNCHANGED",
+    "environment_official_sources_database": "UNCHANGED",
+    "no_extra_requests": true,
+    "both_live_gates_disabled": true
+  },
+  "raw_profile_metric_scope": {
+    "raw_known_axes_exact": 4,
+    "raw_known_axes_approved_equivalence": 18,
+    "known_reference_axis_denominator": 18,
+    "omitted_Property_conflict": "0/1 retained in model output; independently detected and blocked",
+    "method_unknown": "4/4",
+    "method_applicability_state_and_explicit_no": "4/4 matches source expectations before review withholding",
+    "all_scores_after_notice_withholding": 0,
+    "note": "Known-axis equivalence excludes expected conflicted Property, which failed separately; not clinical accuracy or verified-comparison performance"
+  }
+}

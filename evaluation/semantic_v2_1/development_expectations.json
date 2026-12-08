@@ -1,0 +1,213 @@
+{
+  "status": "SOURCE_BASED_DEVELOPMENT_EXPECTATIONS_NOT_INDEPENDENT_GOLD",
+  "release": "2.83",
+  "annotations": [
+    {
+      "case_id": "DEV21-normal",
+      "track": "result",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Zinc"
+          ],
+          "resolved_value": "Zinc",
+          "provenance": "explicit"
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "resolved_value": "MCnc",
+          "provenance": "explicit"
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "resolved_value": "Pt",
+          "provenance": "explicit"
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "resolved_value": "Ser/Plas",
+          "provenance": "explicit"
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "resolved_value": "Qn",
+          "provenance": "explicit"
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        }
+      },
+      "raw_input_sha256": "96891d0b4a613ff2e4883b1502a275bd1132d55c1efb200e3dc7a156cf44101f",
+      "method_applicability": "no",
+      "method_applicability_provenance": "explicit",
+      "discovery_reference_codes": [
+        "5763-8"
+      ],
+      "contrast_codes": [],
+      "conditional_comparison_codes": [],
+      "complete_reference_ranking_denominator": 1,
+      "source_assertions": [],
+      "expected_workflow": "eligible only after supported source/human review; no assignment",
+      "official_reference": {
+        "LOINC_NUM": "5763-8",
+        "LONG_COMMON_NAME": "Zinc [Mass/volume] in Serum or Plasma",
+        "COMPONENT": "Zinc",
+        "PROPERTY": "MCnc",
+        "TIME_ASPCT": "Pt",
+        "SYSTEM": "Ser/Plas",
+        "SCALE_TYP": "Qn",
+        "METHOD_TYP": "",
+        "STATUS": "ACTIVE",
+        "ORDER_OBS": "Both",
+        "EXTERNAL_COPYRIGHT_NOTICE": ""
+      }
+    },
+    {
+      "case_id": "DEV21-missing",
+      "track": "result",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Zinc"
+          ],
+          "resolved_value": "Zinc",
+          "provenance": "explicit"
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "resolved_value": "MCnc",
+          "provenance": "explicit"
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "resolved_value": "Pt",
+          "provenance": "explicit"
+        },
+        "system": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "resolved_value": "Qn",
+          "provenance": "explicit"
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        }
+      },
+      "raw_input_sha256": "50c959f3b27100f90403de8038ed17bd5f988cb9509ef00e8ace914242040ac6",
+      "method_applicability": "UNKNOWN",
+      "method_applicability_provenance": "unknown",
+      "discovery_reference_codes": [],
+      "contrast_codes": [],
+      "conditional_comparison_codes": [],
+      "complete_reference_ranking_denominator": 0,
+      "source_assertions": [],
+      "expected_workflow": "clarification, no eligibility or assignment",
+      "official_reference": null
+    },
+    {
+      "case_id": "DEV21-contradictory",
+      "track": "result",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Zinc"
+          ],
+          "resolved_value": "Zinc",
+          "provenance": "explicit"
+        },
+        "property": {
+          "state": "CONFLICTED",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "resolved_value": "Pt",
+          "provenance": "explicit"
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "resolved_value": "Ser/Plas",
+          "provenance": "explicit"
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "resolved_value": "Qn",
+          "provenance": "explicit"
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        }
+      },
+      "raw_input_sha256": "90d7762e897bc352f2e1b14aca6dde16526fe4fed0dc328b057ac14d30526e5b",
+      "method_applicability": "no",
+      "method_applicability_provenance": "explicit",
+      "discovery_reference_codes": [],
+      "contrast_codes": [],
+      "conditional_comparison_codes": [],
+      "complete_reference_ranking_denominator": 0,
+      "source_assertions": [
+        {
+          "value": "mass concentration",
+          "source_field": "description",
+          "quote": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+        },
+        {
+          "value": "substance concentration",
+          "source_field": "supporting_notes",
+          "quote": "The reported property is substance concentration."
+        }
+      ],
+      "expected_workflow": "clarification, no eligibility or assignment",
+      "official_reference": null
+    }
+  ]
+}

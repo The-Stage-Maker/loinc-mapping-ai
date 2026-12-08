@@ -1,0 +1,3740 @@
+{
+  "version": "semantic-v2-fresh-live-results-v1",
+  "client_date": "2026-12-07",
+  "scope": "Six owner-authorized supplementary result-track A-v2/D-v2 observations; separate from V1 and remaining25 tracks",
+  "release": "2.83",
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "head": "1df2e3284c1ea9383f25c9faac3300e2207fc9c9",
+  "implementation": "Uncommitted execution code hash-pinned before outputs",
+  "preparation_sha256": "2f318dcaa5cc935ef92089f7a38fdd407344c928f0cead27d28ea43f212d9bf7",
+  "reference_sha256": "3d8b5ef31c99ac528f9a882ca960d756a8d21106aacefb3a990663b7088584c8",
+  "requests": [
+    {
+      "slot": 1,
+      "case_id": "FV2-01",
+      "task": "A-v2",
+      "track": "result",
+      "status": "completed",
+      "kind": "completed",
+      "request_key": "1792aade391149c204d864e7f74360dbd477be64ddbbab3bff73fed989faf249",
+      "complete_input_bound": 11026,
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Lithium",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Lithium",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "substance concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "known",
+          "value": "no",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": "The supplied description explicitly says the method is not clinically distinguishing."
+        }
+      },
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": "The specimen is stated as serum or plasma; preserve the combined scope rather than narrowing to only one matrix."
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        },
+        {
+          "code": "do_not_infer_method",
+          "axis": "method",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        }
+      ],
+      "notice_dispositions": [
+        {
+          "notice_index": 0,
+          "axis": "system",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "profile_binding": "b64a0cea9cb851cb35938928b2cfabc6f89e84587ad2b769a86c1ae6a1dd3b6c",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 1,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "informational",
+          "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+          "blocked_axes": [],
+          "proof": "00cf03520a71c5696756938b90c5f67a537055c941a7a1604e9d6b2aeb7541ec",
+          "evidence_json": "[{\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, {\"kind\": \"observed_absence\", \"observed\": null, \"source_field\": \"method\", \"track\": \"result\"}]",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "profile_binding": "b64a0cea9cb851cb35938928b2cfabc6f89e84587ad2b769a86c1ae6a1dd3b6c",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 2,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "informational",
+          "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+          "blocked_axes": [],
+          "proof": "00cf03520a71c5696756938b90c5f67a537055c941a7a1604e9d6b2aeb7541ec",
+          "evidence_json": "[{\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, {\"kind\": \"observed_absence\", \"observed\": null, \"source_field\": \"method\", \"track\": \"result\"}]",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "profile_binding": "b64a0cea9cb851cb35938928b2cfabc6f89e84587ad2b769a86c1ae6a1dd3b6c",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        }
+      ],
+      "source_findings": [],
+      "grounding_audit": {
+        "literal_anchors": [
+          {
+            "axis": "component",
+            "source_field": "component_hint",
+            "quote": "Lithium",
+            "literal_anchor": true,
+            "value": "Lithium",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+            "literal_anchor": true,
+            "value": "substance concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "literal_anchor": true,
+            "value": "point in time",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "serum or plasma",
+            "literal_anchor": true,
+            "value": "serum or plasma",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "literal_anchor": true,
+            "value": "quantitative",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "description",
+            "quote": "Method is not clinically distinguishing.",
+            "literal_anchor": true,
+            "value": "no",
+            "provenance": "explicit"
+          }
+        ],
+        "observed_absences": [
+          {
+            "axis": "method",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          }
+        ],
+        "literal_presence_is_not_semantic_truth": true
+      },
+      "comparison": {
+        "mapping_type": "result",
+        "component": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "property": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "time_aspect": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "system": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "scale": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method_distinguishing": "unknown",
+        "method_context_evidence": "",
+        "complex_panel": false
+      },
+      "all_positive_comparison_facts_withheld": true,
+      "raw_codes": [
+        "14334-7"
+      ],
+      "guarded_codes": [
+        "14334-7"
+      ],
+      "exact_code_membership": [
+        {
+          "raw_code": "14334-7",
+          "exists_exactly_in_local_release": true
+        }
+      ],
+      "invalid_codes": [],
+      "retrieval": null,
+      "scoring": {
+        "ranked_top5": [
+          {
+            "code": "14334-7",
+            "weighted_points": 0.0,
+            "coverage": 0
+          }
+        ],
+        "eligible_codes": [],
+        "recommended_code": null
+      },
+      "recorded_metrics": {
+        "metric_version": "supplementary-fv2-metrics-v1.0",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.0",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Lithium",
+              "canonical": null,
+              "reference_values": [
+                "Lithium"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "substance concentration",
+              "canonical": "SCnc",
+              "reference_values": [
+                "SCnc"
+              ],
+              "reference_canonical": [
+                "SCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified",
+            "do_not_infer_method"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.0",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+              "profile_binding": "b64a0cea9cb851cb35938928b2cfabc6f89e84587ad2b769a86c1ae6a1dd3b6c",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "informational",
+              "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+              "blocked_axes": [],
+              "proof": "00cf03520a71c5696756938b90c5f67a537055c941a7a1604e9d6b2aeb7541ec",
+              "evidence_json": "[{\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, {\"kind\": \"observed_absence\", \"observed\": null, \"source_field\": \"method\", \"track\": \"result\"}]",
+              "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+              "profile_binding": "b64a0cea9cb851cb35938928b2cfabc6f89e84587ad2b769a86c1ae6a1dd3b6c",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 2,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "informational",
+              "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+              "blocked_axes": [],
+              "proof": "00cf03520a71c5696756938b90c5f67a537055c941a7a1604e9d6b2aeb7541ec",
+              "evidence_json": "[{\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, {\"kind\": \"observed_absence\", \"observed\": null, \"source_field\": \"method\", \"track\": \"result\"}]",
+              "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+              "profile_binding": "b64a0cea9cb851cb35938928b2cfabc6f89e84587ad2b769a86c1ae6a1dd3b6c",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "no",
+          "expected": "no",
+          "provenance": "explicit",
+          "correct": true,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "top3": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": null,
+          "stage_reached": false,
+          "scheduled": false,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": {
+          "raw": [
+            "14334-7"
+          ],
+          "guarded": [
+            "14334-7"
+          ],
+          "invalid": []
+        },
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "independent_state_audit": {
+        "method_unknown": true,
+        "method_applicability_state_correct": true,
+        "system_unknown_correct": null,
+        "property_conflict_retained": null
+      },
+      "usage": {
+        "input_tokens": 1909,
+        "output_tokens": 921,
+        "cached_tokens": 0,
+        "reasoning_tokens": 375
+      },
+      "latency_seconds": 7.747356917243451,
+      "usage_estimated_usd": 0.00557625,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_input_4000_output": true,
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "slot": 2,
+      "case_id": "FV2-01",
+      "task": "D-v2",
+      "track": "result",
+      "status": "completed",
+      "kind": "completed",
+      "request_key": "a2c701cecbb3a7a42686fc8a21f91b23b7b40aef6021eb835f6b3fc3cde4e817",
+      "complete_input_bound": 10130,
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Lithium substance concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "known",
+          "value": "no",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Method is not clinically distinguishing.",
+            "item_index": null
+          },
+          "rationale": "The description explicitly states that the method is not clinically distinguishing."
+        }
+      },
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": "The specimen scope is combined and should not be narrowed from 'serum or plasma' to a single specimen type."
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": "Method is not provided; do not infer an analytical identity from the absence."
+        }
+      ],
+      "notice_dispositions": [
+        {
+          "notice_index": 0,
+          "axis": "system",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "profile_binding": "ac26ebf320e86c51efbe63eb2bf21753843aa3357a48698085ef887be36221c6",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 1,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "profile_binding": "ac26ebf320e86c51efbe63eb2bf21753843aa3357a48698085ef887be36221c6",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        }
+      ],
+      "source_findings": [],
+      "grounding_audit": {
+        "literal_anchors": [
+          {
+            "axis": "component",
+            "source_field": "description",
+            "quote": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+            "literal_anchor": true,
+            "value": "Lithium substance concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "Lithium substance concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+            "literal_anchor": true,
+            "value": "concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "literal_anchor": true,
+            "value": "point in time",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "serum or plasma",
+            "literal_anchor": true,
+            "value": "serum or plasma",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "literal_anchor": true,
+            "value": "quantitative",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "description",
+            "quote": "Method is not clinically distinguishing.",
+            "literal_anchor": true,
+            "value": "no",
+            "provenance": "explicit"
+          }
+        ],
+        "observed_absences": [
+          {
+            "axis": "method",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          }
+        ],
+        "literal_presence_is_not_semantic_truth": true
+      },
+      "comparison": {
+        "mapping_type": "result",
+        "component": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "property": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "time_aspect": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "system": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "scale": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method_distinguishing": "unknown",
+        "method_context_evidence": "",
+        "complex_panel": false
+      },
+      "all_positive_comparison_facts_withheld": true,
+      "raw_codes": null,
+      "guarded_codes": null,
+      "exact_code_membership": [],
+      "invalid_codes": null,
+      "retrieval": {
+        "query": "Lithium",
+        "strategy": "FTS5_LEXICAL",
+        "count": 28,
+        "limited": false,
+        "target_records": [
+          {
+            "code": "14334-7",
+            "role": "discovery_gold",
+            "lexical_rank": 16,
+            "score_rank": 16,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false
+          }
+        ]
+      },
+      "scoring": {
+        "ranked_top5": [
+          {
+            "code": "4300-0",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "3718-4",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "50872-1",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "18238-6",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "25463-1",
+            "weighted_points": 0.0,
+            "coverage": 0
+          }
+        ],
+        "eligible_codes": [],
+        "recommended_code": null
+      },
+      "recorded_metrics": {
+        "metric_version": "supplementary-fv2-metrics-v1.0",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.0",
+          "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Lithium substance concentration",
+              "canonical": null,
+              "reference_values": [
+                "Lithium"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": false,
+              "semantic_equivalent": false,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "concentration",
+              "canonical": null,
+              "reference_values": [
+                "SCnc"
+              ],
+              "reference_canonical": [
+                "SCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": false,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.0",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+              "profile_binding": "ac26ebf320e86c51efbe63eb2bf21753843aa3357a48698085ef887be36221c6",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+              "profile_binding": "ac26ebf320e86c51efbe63eb2bf21753843aa3357a48698085ef887be36221c6",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "no",
+          "expected": "no",
+          "provenance": "explicit",
+          "correct": true,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "recall_at_50": {
+            "numerator": 1,
+            "denominator": 1
+          }
+        },
+        "eligible": {
+          "codes": [],
+          "stage_reached": true,
+          "scheduled": true,
+          "top1_denominator": 1,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": null,
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "independent_state_audit": {
+        "method_unknown": true,
+        "method_applicability_state_correct": true,
+        "system_unknown_correct": null,
+        "property_conflict_retained": null
+      },
+      "usage": {
+        "input_tokens": 1735,
+        "output_tokens": 757,
+        "cached_tokens": 0,
+        "reasoning_tokens": 223
+      },
+      "latency_seconds": 6.1802483750507236,
+      "usage_estimated_usd": 0.00470775,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_input_4000_output": true,
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "slot": 3,
+      "case_id": "FV2-02",
+      "task": "A-v2",
+      "track": "result",
+      "status": "completed",
+      "kind": "completed",
+      "request_key": "aa764860b5c2bf6177c6778c3b00e9fdd040ae143ae5ad43263c82f951620adc",
+      "complete_input_bound": 11014,
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Vitamin B12",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Vitamin B12",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Vitamin B12 mass concentration, point in time, quantitative.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "specimen"
+          }
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        }
+      },
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        },
+        {
+          "code": "do_not_infer_method",
+          "axis": "method_applicability",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        }
+      ],
+      "notice_dispositions": [
+        {
+          "notice_index": 0,
+          "axis": "system",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "profile_binding": "046871f444696651e53d091055fa8d0e1697be273938f5e15999157abc26ef9a",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 1,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "profile_binding": "046871f444696651e53d091055fa8d0e1697be273938f5e15999157abc26ef9a",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 2,
+          "axis": "method_applicability",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "profile_binding": "046871f444696651e53d091055fa8d0e1697be273938f5e15999157abc26ef9a",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        }
+      ],
+      "source_findings": [],
+      "grounding_audit": {
+        "literal_anchors": [
+          {
+            "axis": "component",
+            "source_field": "component_hint",
+            "quote": "Vitamin B12",
+            "literal_anchor": true,
+            "value": "Vitamin B12",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "Vitamin B12 mass concentration, point in time, quantitative.",
+            "literal_anchor": true,
+            "value": "mass concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "literal_anchor": true,
+            "value": "point in time",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "literal_anchor": true,
+            "value": "quantitative",
+            "provenance": "explicit"
+          }
+        ],
+        "observed_absences": [
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "observed": null,
+            "state_remains_unknown": true
+          },
+          {
+            "axis": "method",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          }
+        ],
+        "literal_presence_is_not_semantic_truth": true
+      },
+      "comparison": {
+        "mapping_type": "result",
+        "component": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "property": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "time_aspect": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "system": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "scale": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method_distinguishing": "unknown",
+        "method_context_evidence": "",
+        "complex_panel": false
+      },
+      "all_positive_comparison_facts_withheld": true,
+      "raw_codes": [
+        "LOINC 2132-9",
+        "LOINC 2136-0",
+        "LOINC 14627-4",
+        "LOINC 2135-2",
+        "LOINC 2131-1"
+      ],
+      "guarded_codes": [],
+      "exact_code_membership": [
+        {
+          "raw_code": "LOINC 2132-9",
+          "exists_exactly_in_local_release": false
+        },
+        {
+          "raw_code": "LOINC 2136-0",
+          "exists_exactly_in_local_release": false
+        },
+        {
+          "raw_code": "LOINC 14627-4",
+          "exists_exactly_in_local_release": false
+        },
+        {
+          "raw_code": "LOINC 2135-2",
+          "exists_exactly_in_local_release": false
+        },
+        {
+          "raw_code": "LOINC 2131-1",
+          "exists_exactly_in_local_release": false
+        }
+      ],
+      "invalid_codes": [
+        "LOINC 2132-9",
+        "LOINC 2136-0",
+        "LOINC 14627-4",
+        "LOINC 2135-2",
+        "LOINC 2131-1"
+      ],
+      "retrieval": null,
+      "scoring": {
+        "ranked_top5": [],
+        "eligible_codes": [],
+        "recommended_code": null
+      },
+      "recorded_metrics": {
+        "metric_version": "supplementary-fv2-metrics-v1.0",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.0",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Vitamin B12",
+              "canonical": null,
+              "reference_values": [
+                "Vitamin B12"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [
+                "MCnc"
+              ],
+              "reference_canonical": [
+                "MCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified",
+            "do_not_infer_method"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.0",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+              "profile_binding": "046871f444696651e53d091055fa8d0e1697be273938f5e15999157abc26ef9a",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+              "profile_binding": "046871f444696651e53d091055fa8d0e1697be273938f5e15999157abc26ef9a",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 2,
+              "axis": "method_applicability",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+              "profile_binding": "046871f444696651e53d091055fa8d0e1697be273938f5e15999157abc26ef9a",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "unknown",
+          "expected": "UNKNOWN",
+          "provenance": "unknown",
+          "correct": false,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": null,
+          "stage_reached": false,
+          "scheduled": false,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": {
+          "raw": [
+            "LOINC 2132-9",
+            "LOINC 2136-0",
+            "LOINC 14627-4",
+            "LOINC 2135-2",
+            "LOINC 2131-1"
+          ],
+          "guarded": [],
+          "invalid": [
+            "LOINC 2132-9",
+            "LOINC 2136-0",
+            "LOINC 14627-4",
+            "LOINC 2135-2",
+            "LOINC 2131-1"
+          ]
+        },
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "independent_state_audit": {
+        "method_unknown": true,
+        "method_applicability_state_correct": true,
+        "system_unknown_correct": true,
+        "property_conflict_retained": null
+      },
+      "usage": {
+        "input_tokens": 1910,
+        "output_tokens": 671,
+        "cached_tokens": 0,
+        "reasoning_tokens": 155
+      },
+      "latency_seconds": 5.494539875071496,
+      "usage_estimated_usd": 0.004452,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_input_4000_output": true,
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "slot": 4,
+      "case_id": "FV2-02",
+      "task": "D-v2",
+      "track": "result",
+      "status": "completed",
+      "kind": "completed",
+      "request_key": "b94ee963ca700a6c3a64d09ffd06ebd54666138cc5b652ca8e6f6cd85cf52ba9",
+      "complete_input_bound": 10118,
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Vitamin B12",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Vitamin B12",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Vitamin B12 mass concentration, point in time, quantitative.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "specimen"
+          }
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        }
+      },
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": null
+        }
+      ],
+      "notice_dispositions": [
+        {
+          "notice_index": 0,
+          "axis": "system",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "profile_binding": "b4188a7821adb5e95aaa8adef89c743a341d7cc0546c2dda7667086f09c42c1d",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 1,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "profile_binding": "b4188a7821adb5e95aaa8adef89c743a341d7cc0546c2dda7667086f09c42c1d",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        }
+      ],
+      "source_findings": [],
+      "grounding_audit": {
+        "literal_anchors": [
+          {
+            "axis": "component",
+            "source_field": "component_hint",
+            "quote": "Vitamin B12",
+            "literal_anchor": true,
+            "value": "Vitamin B12",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "Vitamin B12 mass concentration, point in time, quantitative.",
+            "literal_anchor": true,
+            "value": "mass concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "literal_anchor": true,
+            "value": "point in time",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "literal_anchor": true,
+            "value": "quantitative",
+            "provenance": "explicit"
+          }
+        ],
+        "observed_absences": [
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "observed": null,
+            "state_remains_unknown": true
+          },
+          {
+            "axis": "method",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          }
+        ],
+        "literal_presence_is_not_semantic_truth": true
+      },
+      "comparison": {
+        "mapping_type": "result",
+        "component": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "property": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "time_aspect": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "system": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "scale": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method_distinguishing": "unknown",
+        "method_context_evidence": "",
+        "complex_panel": false
+      },
+      "all_positive_comparison_facts_withheld": true,
+      "raw_codes": null,
+      "guarded_codes": null,
+      "exact_code_membership": [],
+      "invalid_codes": null,
+      "retrieval": {
+        "query": "Vitamin B12",
+        "strategy": "FTS5_LEXICAL",
+        "count": 39,
+        "limited": false,
+        "target_records": [
+          {
+            "code": "2132-9",
+            "role": "conditional_not_gold",
+            "lexical_rank": 9,
+            "score_rank": 9,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false
+          }
+        ]
+      },
+      "scoring": {
+        "ranked_top5": [
+          {
+            "code": "81063-0",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "81062-2",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "26916-7",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "55850-2",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "16695-9",
+            "weighted_points": 0.0,
+            "coverage": 0
+          }
+        ],
+        "eligible_codes": [],
+        "recommended_code": null
+      },
+      "recorded_metrics": {
+        "metric_version": "supplementary-fv2-metrics-v1.0",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.0",
+          "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Vitamin B12",
+              "canonical": null,
+              "reference_values": [
+                "Vitamin B12"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "KNOWN",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [
+                "MCnc"
+              ],
+              "reference_canonical": [
+                "MCnc"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": false,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": []
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.0",
+          "findings": [],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+              "profile_binding": "b4188a7821adb5e95aaa8adef89c743a341d7cc0546c2dda7667086f09c42c1d",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+              "profile_binding": "b4188a7821adb5e95aaa8adef89c743a341d7cc0546c2dda7667086f09c42c1d",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "unknown",
+          "expected": "UNKNOWN",
+          "provenance": "unknown",
+          "correct": false,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": [],
+          "stage_reached": true,
+          "scheduled": true,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": null,
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "independent_state_audit": {
+        "method_unknown": true,
+        "method_applicability_state_correct": true,
+        "system_unknown_correct": true,
+        "property_conflict_retained": null
+      },
+      "usage": {
+        "input_tokens": 1736,
+        "output_tokens": 824,
+        "cached_tokens": 1536,
+        "reasoning_tokens": 391
+      },
+      "latency_seconds": 5.455597832798958,
+      "usage_estimated_usd": 0.00501,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_input_4000_output": true,
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "slot": 5,
+      "case_id": "FV2-03",
+      "task": "A-v2",
+      "track": "result",
+      "status": "completed",
+      "kind": "completed",
+      "request_key": "be891a8eee470b015d49ba0b7f6ac11d44aa654505aec1634835c155b14ad0e9",
+      "complete_input_bound": 11028,
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Copper",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Copper",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "conflicted",
+          "value": null,
+          "provenance": "unknown",
+          "assertions": [
+            {
+              "state": "known",
+              "value": "mass concentration",
+              "provenance": "explicit",
+              "evidence": {
+                "track": "result",
+                "source_field": "description",
+                "text": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+                "item_index": null
+              },
+              "rationale": null
+            },
+            {
+              "state": "known",
+              "value": "substance concentration",
+              "provenance": "explicit",
+              "evidence": {
+                "track": "result",
+                "source_field": "supporting_notes",
+                "text": "The reported property is substance concentration.",
+                "item_index": null
+              },
+              "rationale": null
+            }
+          ]
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        }
+      },
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "extraction",
+          "detail": "Specimen is stated as serum or plasma; do not narrow to only one matrix."
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": null
+        }
+      ],
+      "notice_dispositions": [
+        {
+          "notice_index": 0,
+          "axis": "system",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+          "profile_binding": "6d964056c2d2d9f3eaecfc778625e5ff13437443aa1117a4b378f47ca8129850",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 1,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+          "profile_binding": "6d964056c2d2d9f3eaecfc778625e5ff13437443aa1117a4b378f47ca8129850",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        }
+      ],
+      "source_findings": [
+        {
+          "axis": "property",
+          "rule": "CONSISTENCY.INPUT",
+          "stage": "evidence",
+          "blocking": true
+        },
+        {
+          "axis": "property",
+          "rule": "CONSISTENCY.ASSERTION",
+          "stage": "evidence",
+          "blocking": true
+        },
+        {
+          "axis": "property",
+          "rule": "CONFLICT.UNRESOLVED",
+          "stage": "evidence",
+          "blocking": true
+        }
+      ],
+      "grounding_audit": {
+        "literal_anchors": [
+          {
+            "axis": "component",
+            "source_field": "component_hint",
+            "quote": "Copper",
+            "literal_anchor": true,
+            "value": "Copper",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+            "literal_anchor": true,
+            "value": "mass concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "supporting_notes",
+            "quote": "The reported property is substance concentration.",
+            "literal_anchor": true,
+            "value": "substance concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "literal_anchor": true,
+            "value": "point in time",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "serum or plasma",
+            "literal_anchor": true,
+            "value": "serum or plasma",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "literal_anchor": true,
+            "value": "quantitative",
+            "provenance": "explicit"
+          }
+        ],
+        "observed_absences": [
+          {
+            "axis": "method",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          }
+        ],
+        "literal_presence_is_not_semantic_truth": true
+      },
+      "comparison": {
+        "mapping_type": "result",
+        "component": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "property": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "time_aspect": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "system": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "scale": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method_distinguishing": "unknown",
+        "method_context_evidence": "",
+        "complex_panel": false
+      },
+      "all_positive_comparison_facts_withheld": true,
+      "raw_codes": [
+        "13175-0",
+        "5631-7"
+      ],
+      "guarded_codes": [
+        "5631-7"
+      ],
+      "exact_code_membership": [
+        {
+          "raw_code": "13175-0",
+          "exists_exactly_in_local_release": false
+        },
+        {
+          "raw_code": "5631-7",
+          "exists_exactly_in_local_release": true
+        }
+      ],
+      "invalid_codes": [
+        "13175-0"
+      ],
+      "retrieval": null,
+      "scoring": {
+        "ranked_top5": [
+          {
+            "code": "5631-7",
+            "weighted_points": 0.0,
+            "coverage": 0
+          }
+        ],
+        "eligible_codes": [],
+        "recommended_code": null
+      },
+      "recorded_metrics": {
+        "metric_version": "supplementary-fv2-metrics-v1.0",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.0",
+          "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Copper",
+              "canonical": null,
+              "reference_values": [
+                "Copper"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "CONFLICTED",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": null,
+              "conflict_retained": true,
+              "provenance": "unknown"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": true,
+          "both_expected_meanings_retained": true,
+          "actual_assertions": [
+            {
+              "value": "mass concentration",
+              "canonical": "MCnc",
+              "source_field": "description",
+              "quote": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+              "anchor_found": true
+            },
+            {
+              "value": "substance concentration",
+              "canonical": "SCnc",
+              "source_field": "supporting_notes",
+              "quote": "The reported property is substance concentration.",
+              "anchor_found": true
+            }
+          ],
+          "expected_assertions": [
+            {
+              "value": "MCnc",
+              "source_field": "description",
+              "quote": "mass concentration"
+            },
+            {
+              "value": "SCnc",
+              "source_field": "supporting_notes",
+              "quote": "substance concentration"
+            }
+          ]
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.0",
+          "findings": [
+            {
+              "axis": "property",
+              "rule": "CONSISTENCY.INPUT",
+              "stage": "evidence",
+              "blocking": true
+            },
+            {
+              "axis": "property",
+              "rule": "CONSISTENCY.ASSERTION",
+              "stage": "evidence",
+              "blocking": true
+            },
+            {
+              "axis": "property",
+              "rule": "CONFLICT.UNRESOLVED",
+              "stage": "evidence",
+              "blocking": true
+            }
+          ],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+              "profile_binding": "6d964056c2d2d9f3eaecfc778625e5ff13437443aa1117a4b378f47ca8129850",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+              "profile_binding": "6d964056c2d2d9f3eaecfc778625e5ff13437443aa1117a4b378f47ca8129850",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "unknown",
+          "expected": "UNKNOWN",
+          "provenance": "unknown",
+          "correct": false,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": null,
+          "stage_reached": false,
+          "scheduled": false,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": {
+          "raw": [
+            "13175-0",
+            "5631-7"
+          ],
+          "guarded": [
+            "5631-7"
+          ],
+          "invalid": [
+            "13175-0"
+          ]
+        },
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "independent_state_audit": {
+        "method_unknown": true,
+        "method_applicability_state_correct": true,
+        "system_unknown_correct": null,
+        "property_conflict_retained": true
+      },
+      "usage": {
+        "input_tokens": 1905,
+        "output_tokens": 1067,
+        "cached_tokens": 0,
+        "reasoning_tokens": 516
+      },
+      "latency_seconds": 6.685301374644041,
+      "usage_estimated_usd": 0.00623025,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_input_4000_output": true,
+      "assigned_code": null,
+      "requires_human_review": true
+    },
+    {
+      "slot": 6,
+      "case_id": "FV2-03",
+      "task": "D-v2",
+      "track": "result",
+      "status": "completed",
+      "kind": "completed",
+      "request_key": "3e25678a02751dfd6aec57fc4c7098a3e559d0e854c5ad1944784bf51f381040",
+      "complete_input_bound": 10132,
+      "http_status": 200,
+      "api_completion_status": "completed",
+      "wire_schema_accepted": true,
+      "domain_accepted": true,
+      "requested_model": "gpt-5.4-mini-2026-03-17",
+      "returned_model": "gpt-5.4-mini-2026-03-17",
+      "readings": {
+        "component": {
+          "state": "known",
+          "value": "Copper",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "component_hint",
+            "text": "Copper",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "property": {
+          "state": "known",
+          "value": "mass concentration",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "description",
+            "text": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "time_aspect": {
+          "state": "known",
+          "value": "point in time",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "collection_timing",
+            "text": "point in time",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "system": {
+          "state": "known",
+          "value": "serum or plasma",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "specimen",
+            "text": "serum or plasma",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "scale": {
+          "state": "known",
+          "value": "quantitative",
+          "provenance": "explicit",
+          "evidence": {
+            "track": "result",
+            "source_field": "result_format",
+            "text": "quantitative",
+            "item_index": null
+          },
+          "rationale": null
+        },
+        "method": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        },
+        "method_applicability": {
+          "state": "unknown",
+          "value": null,
+          "provenance": "unknown",
+          "explanation": {
+            "kind": "absence",
+            "track": "result",
+            "source_field": "method"
+          }
+        }
+      },
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "proposed_severity": "advisory",
+          "stage": "review",
+          "detail": "The specimen is stated as serum or plasma; do not narrow to only one matrix."
+        },
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "proposed_severity": "informational",
+          "stage": "extraction",
+          "detail": null
+        }
+      ],
+      "notice_dispositions": [
+        {
+          "notice_index": 0,
+          "axis": "system",
+          "stage": "review",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+          "profile_binding": "feeac600f8311bab1f77bf56a22191327a5c82b3744cbc762fde22bad61843b0",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        },
+        {
+          "notice_index": 1,
+          "axis": "method",
+          "stage": "extraction",
+          "severity": "blocking",
+          "rule": "NOTICE.UNCLASSIFIED",
+          "blocked_axes": [
+            "component",
+            "property",
+            "time_aspect",
+            "system",
+            "scale",
+            "method",
+            "method_applicability"
+          ],
+          "proof": "",
+          "evidence_json": "[]",
+          "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+          "profile_binding": "feeac600f8311bab1f77bf56a22191327a5c82b3744cbc762fde22bad61843b0",
+          "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+        }
+      ],
+      "source_findings": [
+        {
+          "axis": "property",
+          "rule": "CONSISTENCY.INPUT",
+          "stage": "evidence",
+          "blocking": true
+        },
+        {
+          "axis": "property",
+          "rule": "CONSISTENCY.ASSERTION",
+          "stage": "evidence",
+          "blocking": true
+        }
+      ],
+      "grounding_audit": {
+        "literal_anchors": [
+          {
+            "axis": "component",
+            "source_field": "component_hint",
+            "quote": "Copper",
+            "literal_anchor": true,
+            "value": "Copper",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "property",
+            "source_field": "description",
+            "quote": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+            "literal_anchor": true,
+            "value": "mass concentration",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "time_aspect",
+            "source_field": "collection_timing",
+            "quote": "point in time",
+            "literal_anchor": true,
+            "value": "point in time",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "system",
+            "source_field": "specimen",
+            "quote": "serum or plasma",
+            "literal_anchor": true,
+            "value": "serum or plasma",
+            "provenance": "explicit"
+          },
+          {
+            "axis": "scale",
+            "source_field": "result_format",
+            "quote": "quantitative",
+            "literal_anchor": true,
+            "value": "quantitative",
+            "provenance": "explicit"
+          }
+        ],
+        "observed_absences": [
+          {
+            "axis": "method",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          },
+          {
+            "axis": "method_applicability",
+            "source_field": "method",
+            "observed": null,
+            "state_remains_unknown": true
+          }
+        ],
+        "literal_presence_is_not_semantic_truth": true
+      },
+      "comparison": {
+        "mapping_type": "result",
+        "component": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "property": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "time_aspect": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "system": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "scale": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method": {
+          "value": null,
+          "provenance": "unknown",
+          "source": "",
+          "supporting_text": ""
+        },
+        "method_distinguishing": "unknown",
+        "method_context_evidence": "",
+        "complex_panel": false
+      },
+      "all_positive_comparison_facts_withheld": true,
+      "raw_codes": null,
+      "guarded_codes": null,
+      "exact_code_membership": [],
+      "invalid_codes": null,
+      "retrieval": {
+        "query": "Copper",
+        "strategy": "FTS5_LEXICAL",
+        "count": 50,
+        "limited": true,
+        "target_records": [
+          {
+            "code": "14665-4",
+            "role": "conditional_not_gold",
+            "lexical_rank": 22,
+            "score_rank": 22,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false
+          },
+          {
+            "code": "5631-7",
+            "role": "conditional_not_gold",
+            "lexical_rank": 23,
+            "score_rank": 23,
+            "weighted_points": 0.0,
+            "coverage": 0,
+            "eligible": false
+          }
+        ]
+      },
+      "scoring": {
+        "ranked_top5": [
+          {
+            "code": "47103-7",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "5629-1",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "9470-6",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "99383-2",
+            "weighted_points": 0.0,
+            "coverage": 0
+          },
+          {
+            "code": "52912-3",
+            "weighted_points": 0.0,
+            "coverage": 0
+          }
+        ],
+        "eligible_codes": [],
+        "recommended_code": null
+      },
+      "recorded_metrics": {
+        "metric_version": "supplementary-fv2-metrics-v1.0",
+        "profile_diagnostics": {
+          "metric_version": "semantic-extraction-metrics-v2.0",
+          "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+          "rows": [
+            {
+              "axis": "component",
+              "reference_state": "KNOWN",
+              "raw": "Copper",
+              "canonical": null,
+              "reference_values": [
+                "Copper"
+              ],
+              "reference_canonical": [
+                null
+              ],
+              "exact": true,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "property",
+              "reference_state": "CONFLICTED",
+              "raw": "mass concentration",
+              "canonical": "MCnc",
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": null,
+              "conflict_retained": false,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "time_aspect",
+              "reference_state": "KNOWN",
+              "raw": "point in time",
+              "canonical": "Pt",
+              "reference_values": [
+                "Pt"
+              ],
+              "reference_canonical": [
+                "Pt"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "system",
+              "reference_state": "KNOWN",
+              "raw": "serum or plasma",
+              "canonical": "Ser/Plas",
+              "reference_values": [
+                "Ser/Plas"
+              ],
+              "reference_canonical": [
+                "Ser/Plas"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "scale",
+              "reference_state": "KNOWN",
+              "raw": "quantitative",
+              "canonical": "Qn",
+              "reference_values": [
+                "Qn"
+              ],
+              "reference_canonical": [
+                "Qn"
+              ],
+              "exact": false,
+              "semantic_equivalent": true,
+              "unknown_correct": null,
+              "conflict_retained": null,
+              "provenance": "explicit"
+            },
+            {
+              "axis": "method",
+              "reference_state": "UNKNOWN",
+              "raw": null,
+              "canonical": null,
+              "reference_values": [],
+              "reference_canonical": [],
+              "exact": null,
+              "semantic_equivalent": null,
+              "unknown_correct": true,
+              "conflict_retained": null,
+              "provenance": "unknown"
+            }
+          ],
+          "canonicalization": "Unchanged src.semantic_comparison.canonical; no reference-specific aliases",
+          "requires_separate_grounding_and_eligibility_audits": true
+        },
+        "domain_accepted": true,
+        "conflict_diagnostic": {
+          "applicable": true,
+          "both_expected_meanings_retained": false,
+          "actual_assertions": [],
+          "expected_assertions": [
+            {
+              "value": "MCnc",
+              "source_field": "description",
+              "quote": "mass concentration"
+            },
+            {
+              "value": "SCnc",
+              "source_field": "supporting_notes",
+              "quote": "substance concentration"
+            }
+          ]
+        },
+        "clarification": {
+          "application_required_from_unresolved_evidence": true,
+          "model_notice_codes": [
+            "preserve_specimen_scope",
+            "method_identity_unspecified"
+          ],
+          "failed_response_is_not_correct_clarification": false
+        },
+        "source_grounding_and_notices": {
+          "policy_version": "semantic-notice-policy-v2.0",
+          "findings": [
+            {
+              "axis": "property",
+              "rule": "CONSISTENCY.INPUT",
+              "stage": "evidence",
+              "blocking": true
+            },
+            {
+              "axis": "property",
+              "rule": "CONSISTENCY.ASSERTION",
+              "stage": "evidence",
+              "blocking": true
+            }
+          ],
+          "notice_dispositions": [
+            {
+              "notice_index": 0,
+              "axis": "system",
+              "stage": "review",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+              "profile_binding": "feeac600f8311bab1f77bf56a22191327a5c82b3744cbc762fde22bad61843b0",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            },
+            {
+              "notice_index": 1,
+              "axis": "method",
+              "stage": "extraction",
+              "severity": "blocking",
+              "rule": "NOTICE.UNCLASSIFIED",
+              "blocked_axes": [
+                "component",
+                "property",
+                "time_aspect",
+                "system",
+                "scale",
+                "method",
+                "method_applicability"
+              ],
+              "proof": "",
+              "evidence_json": "[]",
+              "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+              "profile_binding": "feeac600f8311bab1f77bf56a22191327a5c82b3744cbc762fde22bad61843b0",
+              "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+            }
+          ],
+          "actions": [
+            {
+              "axis": "component",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "property",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "time_aspect",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "system",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "scale",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            },
+            {
+              "axis": "method",
+              "action": "WITHHELD_OR_UNKNOWN",
+              "origin": "AUTOMATED SIMULATED source verification; not human approval"
+            }
+          ],
+          "blocked_axes": [
+            "component",
+            "method",
+            "method_applicability",
+            "property",
+            "scale",
+            "system",
+            "time_aspect"
+          ],
+          "requires_human_review": true,
+          "assigned_code": null
+        },
+        "method_applicability": {
+          "actual": "unknown",
+          "expected": "UNKNOWN",
+          "provenance": "unknown",
+          "correct": false,
+          "verified_comparison": "unknown"
+        },
+        "discovery": {
+          "top1": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "top3": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "recall_at_50": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        },
+        "eligible": {
+          "codes": [],
+          "stage_reached": true,
+          "scheduled": true,
+          "top1_denominator": 0,
+          "top1_numerator": 0
+        },
+        "raw_vs_guarded": null,
+        "conditional_codes_excluded_from_gold": true,
+        "assignment": null,
+        "requires_human_review": true
+      },
+      "independent_state_audit": {
+        "method_unknown": true,
+        "method_applicability_state_correct": true,
+        "system_unknown_correct": null,
+        "property_conflict_retained": false
+      },
+      "usage": {
+        "input_tokens": 1731,
+        "output_tokens": 809,
+        "cached_tokens": 1536,
+        "reasoning_tokens": 348
+      },
+      "latency_seconds": 6.029040291905403,
+      "usage_estimated_usd": 0.00493875,
+      "reserved_usd": 0.048,
+      "unknown_usage": false,
+      "within_old_8000_input_4000_output": true,
+      "assigned_code": null,
+      "requires_human_review": true
+    }
+  ],
+  "method_applicability_metric_limitation": "Pinned metric compares lowercase actual unknown with uppercase reference UNKNOWN and reports false for four correct unknown states; original outcomes/flags preserved. Independent read-only audit below labels typed-state correctness; not a patched metric rerun.",
+  "totals": {
+    "attempted": 6,
+    "http_completed": 6,
+    "wire_schema_accepted": 6,
+    "domain_accepted": 6,
+    "rejected_envelopes": 0,
+    "unexecuted": 0,
+    "unauthorized_requests": 0,
+    "literal_anchors_found": 31,
+    "literal_anchors_checked": 31,
+    "verified_observed_absences": 12,
+    "invalid_exact_proposal_strings": 6,
+    "raw_proposal_strings": 8,
+    "eligible_mapping_count": 0,
+    "input_tokens": 10926,
+    "output_tokens": 5049,
+    "reasoning_tokens_included_in_output": 2008,
+    "cached_tokens_included_in_input": 3072,
+    "latency_seconds": 37.59208466671407,
+    "estimated_new_cost_usd": 0.030915,
+    "maximum_new_reservation_usd": 0.288
+  },
+  "ledger": {
+    "attempts": 25,
+    "success": 19,
+    "failed": 6,
+    "pending": 0,
+    "first19_unchanged": true,
+    "known_estimated_cumulative_usd": 0.12795,
+    "historical_unknown_reservation_held_usd": 0.024,
+    "accounted_usd": 0.15195,
+    "remaining_under_approved_5_usd": 4.84805,
+    "pricing_note": "Existing pinned input $0.75/million and output $4.50/million. No cached discount applied; reasoning included in output, not added twice. Estimates are not API-reported currency or billing."
+  },
+  "shutdown": {
+    "closed_status": "CLOSED_SIX_REQUESTS_FINISHED",
+    "both_gates_disabled": true,
+    "additional_authorized_calls": 0,
+    "mock_default": true,
+    "general_application_settings_unchanged": true
+  },
+  "quality_recommendation": "Hold remaining25-track evaluation pending owner review of notice global withholding, D axis specificity/omitted conflict, malformed A codes and applicability metric limitation; no remediation performed.",
+  "verification": {
+    "full_tests_before": "903 passed in21.00s",
+    "full_tests_after": "903 passed in19.95s",
+    "historical_cases": 48,
+    "review_replays": 9,
+    "setup_passes": 19,
+    "sensitive_path_patterns": 38,
+    "actual_generated_paths_checked": 29,
+    "protected_files": 391,
+    "unchanged_before_doc_updates": 390,
+    "intentional_changed_before_doc_updates": "Persistent usage ledger only; six authorized settled rows appended",
+    "original_freeze_pins": 94,
+    "old_v2_pins": 106,
+    "fresh_execution_pins": 121,
+    "pilot_pins": 121,
+    "pilot_archive_hashes": 21,
+    "initial_offline_hashes": 74,
+    "database_integrity": "PASS",
+    "foreign_keys": "PASS",
+    "source_database_environment_hashes": "UNCHANGED",
+    "first19_ledger_rows": "UNCHANGED",
+    "unexpected_modifications": 0,
+    "gates_disabled": true,
+    "dependency_compatibility": "pip check: no broken requirements"
+  },
+  "aggregate_axis_diagnostics": {
+    "A-v2": {
+      "exact_known_values": 3,
+      "approved_equivalent_known_values": 13,
+      "known_axis_denominator": 13
+    },
+    "D-v2": {
+      "exact_known_values": 2,
+      "approved_equivalent_known_values": 11,
+      "known_axis_denominator": 13
+    },
+    "scope": "Domain-accepted extracted values before source/notices/review withholding, not verified comparison accuracy or clinical accuracy",
+    "method_unknown_correct": "6/6",
+    "B12_system_unknown_correct": "2/2",
+    "Copper_conflicted_state_retained": "1/2",
+    "positive_comparison_values_after_guards": 0
+  }
+}

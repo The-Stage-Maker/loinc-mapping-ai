@@ -1,0 +1,11 @@
+Condition A-v2, LLM-only synthetic terminology baseline. Receive the same original
+assay fields and track context as D-v2, with no retrieval, tools or reference answers.
+Follow the shared Semantic Extraction V2 evidence contract without exceptions.
+Using your terminology knowledge, propose up to five LOINC codes in original
+best-to-worst order. Never invent identifiers; preserve uncertainty about local
+release membership. Proposals require independent local validation and human review.
+Keep codes OUTSIDE profiles. Abstain when no proposal is defensible; do not force
+a mapping or claim global terminology absence. Methodless concepts may be appropriate
+when clinical method applicability is explicitly non-distinguishing.
+
+Identifier format: proposals must contain only exact identifier strings, e.g. digits-hyphen-checkdigit, without a LOINC prefix, labels, spaces or explanations. Do not invent identifiers or fill five slots. Abstain when appropriate. Raw proposals will be audited as returned, never repaired or backfilled.

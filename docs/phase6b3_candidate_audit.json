@@ -1,0 +1,867 @@
+{
+  "purpose": "Offline development reproduction of owner-reported Mock observations; not clinical validation or independent evaluation",
+  "human_actions": "AUTOMATED TEST source confirmations only; not owner actions or clinical approval",
+  "backend_semantic_policy": "conservative-v1",
+  "scoring_policy": "experimental-v1",
+  "presentation_policy": "candidate-presentation-v1",
+  "configured_release": "2.83",
+  "database_sha256": "a7bf7309b0ccb850efec659e67257ca9bd2a5c0d7ce10ab63ec81925179ad6fe",
+  "source_Loinc_csv_sha256": "5de1463f0fe65d6c97867153b43151a07ce3f8c8a86de681f98e110008032aba",
+  "local_System_raw": "serum or plasma",
+  "local_System_canonical": "Ser/Plas",
+  "local_System_provenance": "explicit",
+  "literal_System_evidence": {
+    "source_field": "specimen",
+    "quote": "serum or plasma"
+  },
+  "Method_identity": "unknown",
+  "Method_applicability": "explicitly supported no; synthetic source says Method is not clinically distinguishing.",
+  "consideration_actions": 0,
+  "pending_considerations": 2,
+  "rows": [
+    {
+      "candidate": {
+        "loinc_num": "5763-8",
+        "long_common_name": "Zinc [Mass/volume] in Serum or Plasma",
+        "display_name": "Zinc [Mass/Vol]",
+        "component": "Zinc",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "Ser/Plas",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "DRUG/TOX",
+        "short_name": "Zinc SerPl-mCnc",
+        "related_names": "DRUG/TOXICOLOGY; Drugs; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders; Zn",
+        "example_units": "mcg/dL; mg/dL; ng/mL",
+        "version_first_released": "1.0",
+        "version_last_changed": "2.73",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "local_System": {
+        "value": "serum or plasma",
+        "provenance": "explicit",
+        "source": "Human-reviewed Mock fixture: specimen",
+        "supporting_text": "serum or plasma"
+      },
+      "canonical_local_System": "Ser/Plas",
+      "canonical_official_System": "Ser/Plas",
+      "System_human_confirmation_present": true,
+      "axes": [
+        {
+          "axis": "component",
+          "local": {
+            "value": "Zinc",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: component_hint",
+            "supporting_text": "Zinc"
+          },
+          "candidate_value": "Zinc",
+          "state": "MATCH",
+          "explanation": "Complete axis values are identical; all modifiers are retained.",
+          "rule_id": "AXIS.EXACT_FULL",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5763-8, axis component",
+          "context_evidence": "",
+          "point_contribution": 30.0
+        },
+        {
+          "axis": "property",
+          "local": {
+            "value": "mass concentration",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: description",
+            "supporting_text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+          },
+          "candidate_value": "MCnc",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5763-8, axis property",
+          "context_evidence": "",
+          "point_contribution": 20.0
+        },
+        {
+          "axis": "time_aspect",
+          "local": {
+            "value": "point in time",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: collection_timing",
+            "supporting_text": "point in time"
+          },
+          "candidate_value": "Pt",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5763-8, axis time_aspect",
+          "context_evidence": "",
+          "point_contribution": 10.0
+        },
+        {
+          "axis": "system",
+          "local": {
+            "value": "serum or plasma",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: specimen",
+            "supporting_text": "serum or plasma"
+          },
+          "candidate_value": "Ser/Plas",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5763-8, axis system",
+          "context_evidence": "",
+          "point_contribution": 20.0
+        },
+        {
+          "axis": "scale",
+          "local": {
+            "value": "quantitative",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: result_format",
+            "supporting_text": "quantitative"
+          },
+          "candidate_value": "Qn",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5763-8, axis scale",
+          "context_evidence": "",
+          "point_contribution": 12.0
+        },
+        {
+          "axis": "method",
+          "local": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "candidate_value": "",
+          "state": "UNKNOWN",
+          "explanation": "Local axis is not established; no default value is assumed.",
+          "rule_id": "EV.LOCAL_MISSING",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/mapping"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5763-8, axis method",
+          "context_evidence": "Method is not clinically distinguishing.",
+          "point_contribution": 0.0
+        }
+      ],
+      "hard_conflicts": [],
+      "points": 92.0,
+      "coverage": 5,
+      "eligible": true,
+      "reasons": [],
+      "old_presentation": "Pending consideration review",
+      "approval_blocked": true,
+      "new_presentation_category": "Strongly supported discovery \u2014 consideration review needed",
+      "display_location": "Current mapping summary; excluded from displayed alternatives only"
+    },
+    {
+      "candidate": {
+        "loinc_num": "9487-0",
+        "long_common_name": "Zinc [Mass/volume] in Water",
+        "display_name": "Zinc (Water) [Mass/Vol]",
+        "component": "Zinc",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "Water",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "DRUG/TOX",
+        "short_name": "Zinc Wat-mCnc",
+        "related_names": "DRUG/TOXICOLOGY; Drugs; Level; Mass concentration; Point in time; QNT; Quan; Quant; Quantitative; Random; Wat; Zn",
+        "example_units": "ppm",
+        "version_first_released": "1.0i",
+        "version_last_changed": "2.70",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "local_System": {
+        "value": "serum or plasma",
+        "provenance": "explicit",
+        "source": "Human-reviewed Mock fixture: specimen",
+        "supporting_text": "serum or plasma"
+      },
+      "canonical_local_System": "Ser/Plas",
+      "canonical_official_System": null,
+      "System_human_confirmation_present": true,
+      "axes": [
+        {
+          "axis": "component",
+          "local": {
+            "value": "Zinc",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: component_hint",
+            "supporting_text": "Zinc"
+          },
+          "candidate_value": "Zinc",
+          "state": "MATCH",
+          "explanation": "Complete axis values are identical; all modifiers are retained.",
+          "rule_id": "AXIS.EXACT_FULL",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 9487-0, axis component",
+          "context_evidence": "",
+          "point_contribution": 30.0
+        },
+        {
+          "axis": "property",
+          "local": {
+            "value": "mass concentration",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: description",
+            "supporting_text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+          },
+          "candidate_value": "MCnc",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 9487-0, axis property",
+          "context_evidence": "",
+          "point_contribution": 20.0
+        },
+        {
+          "axis": "time_aspect",
+          "local": {
+            "value": "point in time",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: collection_timing",
+            "supporting_text": "point in time"
+          },
+          "candidate_value": "Pt",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 9487-0, axis time_aspect",
+          "context_evidence": "",
+          "point_contribution": 10.0
+        },
+        {
+          "axis": "system",
+          "local": {
+            "value": "serum or plasma",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: specimen",
+            "supporting_text": "serum or plasma"
+          },
+          "candidate_value": "Water",
+          "state": "UNKNOWN",
+          "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+          "rule_id": "REL.UNESTABLISHED",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 9487-0, axis system",
+          "context_evidence": "",
+          "point_contribution": 0.0
+        },
+        {
+          "axis": "scale",
+          "local": {
+            "value": "quantitative",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: result_format",
+            "supporting_text": "quantitative"
+          },
+          "candidate_value": "Qn",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 9487-0, axis scale",
+          "context_evidence": "",
+          "point_contribution": 12.0
+        },
+        {
+          "axis": "method",
+          "local": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "candidate_value": "",
+          "state": "UNKNOWN",
+          "explanation": "Local axis is not established; no default value is assumed.",
+          "rule_id": "EV.LOCAL_MISSING",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/mapping"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 9487-0, axis method",
+          "context_evidence": "Method is not clinically distinguishing.",
+          "point_contribution": 0.0
+        }
+      ],
+      "hard_conflicts": [],
+      "points": 72.0,
+      "coverage": 4,
+      "eligible": false,
+      "reasons": [
+        "system: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+      ],
+      "old_presentation": "Pending consideration review",
+      "approval_blocked": true,
+      "new_presentation_category": "Essential compatibility unresolved",
+      "display_location": "Essential compatibility unresolved; not a suitable alternative"
+    },
+    {
+      "candidate": {
+        "loinc_num": "17778-2",
+        "long_common_name": "Zinc [Mass/volume] in Leukocytes",
+        "display_name": "Zinc (WBC) [Mass/Vol]",
+        "component": "Zinc",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "WBC",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "DRUG/TOX",
+        "short_name": "Zinc WBC-mCnc",
+        "related_names": "DRUG/TOXICOLOGY; Drugs; Leukocytes; Level; Mass concentration; Point in time; QNT; Quan; Quant; Quantitative; Random; WBCs; White blood cells; Zn",
+        "example_units": "ug/dL",
+        "version_first_released": "1.0l",
+        "version_last_changed": "2.42",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "local_System": {
+        "value": "serum or plasma",
+        "provenance": "explicit",
+        "source": "Human-reviewed Mock fixture: specimen",
+        "supporting_text": "serum or plasma"
+      },
+      "canonical_local_System": "Ser/Plas",
+      "canonical_official_System": null,
+      "System_human_confirmation_present": true,
+      "axes": [
+        {
+          "axis": "component",
+          "local": {
+            "value": "Zinc",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: component_hint",
+            "supporting_text": "Zinc"
+          },
+          "candidate_value": "Zinc",
+          "state": "MATCH",
+          "explanation": "Complete axis values are identical; all modifiers are retained.",
+          "rule_id": "AXIS.EXACT_FULL",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 17778-2, axis component",
+          "context_evidence": "",
+          "point_contribution": 30.0
+        },
+        {
+          "axis": "property",
+          "local": {
+            "value": "mass concentration",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: description",
+            "supporting_text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+          },
+          "candidate_value": "MCnc",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 17778-2, axis property",
+          "context_evidence": "",
+          "point_contribution": 20.0
+        },
+        {
+          "axis": "time_aspect",
+          "local": {
+            "value": "point in time",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: collection_timing",
+            "supporting_text": "point in time"
+          },
+          "candidate_value": "Pt",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 17778-2, axis time_aspect",
+          "context_evidence": "",
+          "point_contribution": 10.0
+        },
+        {
+          "axis": "system",
+          "local": {
+            "value": "serum or plasma",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: specimen",
+            "supporting_text": "serum or plasma"
+          },
+          "candidate_value": "WBC",
+          "state": "UNKNOWN",
+          "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+          "rule_id": "REL.UNESTABLISHED",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 17778-2, axis system",
+          "context_evidence": "",
+          "point_contribution": 0.0
+        },
+        {
+          "axis": "scale",
+          "local": {
+            "value": "quantitative",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: result_format",
+            "supporting_text": "quantitative"
+          },
+          "candidate_value": "Qn",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 17778-2, axis scale",
+          "context_evidence": "",
+          "point_contribution": 12.0
+        },
+        {
+          "axis": "method",
+          "local": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "candidate_value": "",
+          "state": "UNKNOWN",
+          "explanation": "Local axis is not established; no default value is assumed.",
+          "rule_id": "EV.LOCAL_MISSING",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/mapping"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 17778-2, axis method",
+          "context_evidence": "Method is not clinically distinguishing.",
+          "point_contribution": 0.0
+        }
+      ],
+      "hard_conflicts": [],
+      "points": 72.0,
+      "coverage": 4,
+      "eligible": false,
+      "reasons": [
+        "system: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+      ],
+      "old_presentation": "Pending consideration review",
+      "approval_blocked": true,
+      "new_presentation_category": "Essential compatibility unresolved",
+      "display_location": "Essential compatibility unresolved; not a suitable alternative"
+    },
+    {
+      "candidate": {
+        "loinc_num": "5760-4",
+        "long_common_name": "Zinc [Mass/volume] in Dialysis fluid",
+        "display_name": "Zinc (Dial fld) [Mass/Vol]",
+        "component": "Zinc",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "Dial fld",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "DRUG/TOX",
+        "short_name": "Zinc Dial fld-mCnc",
+        "related_names": "Diaf; Dialysate; Dialysis fluid; DRUG/TOXICOLOGY; Drugs; Level; Mass concentration; Point in time; QNT; Quan; Quant; Quantitative; Random; Zn",
+        "example_units": "ug/dL",
+        "version_first_released": "1.0",
+        "version_last_changed": "2.42",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "local_System": {
+        "value": "serum or plasma",
+        "provenance": "explicit",
+        "source": "Human-reviewed Mock fixture: specimen",
+        "supporting_text": "serum or plasma"
+      },
+      "canonical_local_System": "Ser/Plas",
+      "canonical_official_System": null,
+      "System_human_confirmation_present": true,
+      "axes": [
+        {
+          "axis": "component",
+          "local": {
+            "value": "Zinc",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: component_hint",
+            "supporting_text": "Zinc"
+          },
+          "candidate_value": "Zinc",
+          "state": "MATCH",
+          "explanation": "Complete axis values are identical; all modifiers are retained.",
+          "rule_id": "AXIS.EXACT_FULL",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5760-4, axis component",
+          "context_evidence": "",
+          "point_contribution": 30.0
+        },
+        {
+          "axis": "property",
+          "local": {
+            "value": "mass concentration",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: description",
+            "supporting_text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+          },
+          "candidate_value": "MCnc",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5760-4, axis property",
+          "context_evidence": "",
+          "point_contribution": 20.0
+        },
+        {
+          "axis": "time_aspect",
+          "local": {
+            "value": "point in time",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: collection_timing",
+            "supporting_text": "point in time"
+          },
+          "candidate_value": "Pt",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5760-4, axis time_aspect",
+          "context_evidence": "",
+          "point_contribution": 10.0
+        },
+        {
+          "axis": "system",
+          "local": {
+            "value": "serum or plasma",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: specimen",
+            "supporting_text": "serum or plasma"
+          },
+          "candidate_value": "Dial fld",
+          "state": "UNKNOWN",
+          "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+          "rule_id": "REL.UNESTABLISHED",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5760-4, axis system",
+          "context_evidence": "",
+          "point_contribution": 0.0
+        },
+        {
+          "axis": "scale",
+          "local": {
+            "value": "quantitative",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: result_format",
+            "supporting_text": "quantitative"
+          },
+          "candidate_value": "Qn",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5760-4, axis scale",
+          "context_evidence": "",
+          "point_contribution": 12.0
+        },
+        {
+          "axis": "method",
+          "local": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "candidate_value": "",
+          "state": "UNKNOWN",
+          "explanation": "Local axis is not established; no default value is assumed.",
+          "rule_id": "EV.LOCAL_MISSING",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/mapping"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5760-4, axis method",
+          "context_evidence": "Method is not clinically distinguishing.",
+          "point_contribution": 0.0
+        }
+      ],
+      "hard_conflicts": [],
+      "points": 72.0,
+      "coverage": 4,
+      "eligible": false,
+      "reasons": [
+        "system: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+      ],
+      "old_presentation": "Pending consideration review",
+      "approval_blocked": true,
+      "new_presentation_category": "Essential compatibility unresolved",
+      "display_location": "Essential compatibility unresolved; not a suitable alternative"
+    },
+    {
+      "candidate": {
+        "loinc_num": "5761-2",
+        "long_common_name": "Zinc [Mass/volume] in Red Blood Cells",
+        "display_name": "Zinc (RBC) [Mass/Vol]",
+        "component": "Zinc",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "RBC",
+        "scale": "Qn",
+        "method": "",
+        "status": "ACTIVE",
+        "order_obs": "Both",
+        "class_name": "DRUG/TOX",
+        "short_name": "Zinc RBC-mCnc",
+        "related_names": "DRUG/TOXICOLOGY; Drugs; Erythrocytes; Level; Mass concentration; Point in time; QNT; Quan; Quant; Quantitative; Random; Red blood cells; Red blood corpusles; Zn",
+        "example_units": "ug/dL",
+        "version_first_released": "1.0",
+        "version_last_changed": "2.73",
+        "external_copyright_notice": "",
+        "loinc_version": "2.83",
+        "lexical_score": null,
+        "semantic_score": null,
+        "axis_results": [],
+        "rejection_reasons": []
+      },
+      "local_System": {
+        "value": "serum or plasma",
+        "provenance": "explicit",
+        "source": "Human-reviewed Mock fixture: specimen",
+        "supporting_text": "serum or plasma"
+      },
+      "canonical_local_System": "Ser/Plas",
+      "canonical_official_System": null,
+      "System_human_confirmation_present": true,
+      "axes": [
+        {
+          "axis": "component",
+          "local": {
+            "value": "Zinc",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: component_hint",
+            "supporting_text": "Zinc"
+          },
+          "candidate_value": "Zinc",
+          "state": "MATCH",
+          "explanation": "Complete axis values are identical; all modifiers are retained.",
+          "rule_id": "AXIS.EXACT_FULL",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5761-2, axis component",
+          "context_evidence": "",
+          "point_contribution": 30.0
+        },
+        {
+          "axis": "property",
+          "local": {
+            "value": "mass concentration",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: description",
+            "supporting_text": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing."
+          },
+          "candidate_value": "MCnc",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/examples-for-loinc-property-matching"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5761-2, axis property",
+          "context_evidence": "",
+          "point_contribution": 20.0
+        },
+        {
+          "axis": "time_aspect",
+          "local": {
+            "value": "point in time",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: collection_timing",
+            "supporting_text": "point in time"
+          },
+          "candidate_value": "Pt",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5761-2, axis time_aspect",
+          "context_evidence": "",
+          "point_contribution": 10.0
+        },
+        {
+          "axis": "system",
+          "local": {
+            "value": "serum or plasma",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: specimen",
+            "supporting_text": "serum or plasma"
+          },
+          "candidate_value": "RBC",
+          "state": "UNKNOWN",
+          "explanation": "No safe equivalence or incompatibility rule is available; unequal strings and lexical similarity are insufficient.",
+          "rule_id": "REL.UNESTABLISHED",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5761-2, axis system",
+          "context_evidence": "",
+          "point_contribution": 0.0
+        },
+        {
+          "axis": "scale",
+          "local": {
+            "value": "quantitative",
+            "provenance": "explicit",
+            "source": "Human-reviewed Mock fixture: result_format",
+            "supporting_text": "quantitative"
+          },
+          "candidate_value": "Qn",
+          "state": "MATCH",
+          "explanation": "Complete values resolve through the documented whole-field alias table.",
+          "rule_id": "AXIS.WHOLE_FIELD_ALIAS",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/structure"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5761-2, axis scale",
+          "context_evidence": "",
+          "point_contribution": 12.0
+        },
+        {
+          "axis": "method",
+          "local": {
+            "value": null,
+            "provenance": "unknown",
+            "source": "",
+            "supporting_text": ""
+          },
+          "candidate_value": "",
+          "state": "UNKNOWN",
+          "explanation": "Local axis is not established; no default value is assumed.",
+          "rule_id": "EV.LOCAL_MISSING",
+          "rule_sources": [
+            "https://loinc.org/kb/faq/mapping"
+          ],
+          "rule_basis": "Provisional project decision policy grounded in cited terminology definitions.",
+          "candidate_source": "Official local LOINC 2.83, 5761-2, axis method",
+          "context_evidence": "Method is not clinically distinguishing.",
+          "point_contribution": 0.0
+        }
+      ],
+      "hard_conflicts": [],
+      "points": 72.0,
+      "coverage": 4,
+      "eligible": false,
+      "reasons": [
+        "system: core meaning requires explicit clarification or expert review (UNKNOWN, explicit)."
+      ],
+      "old_presentation": "Pending consideration review",
+      "approval_blocked": true,
+      "new_presentation_category": "Essential compatibility unresolved",
+      "display_location": "Essential compatibility unresolved; not a suitable alternative"
+    }
+  ],
+  "finding": "Presentation error plus conservative unresolved System relationships; no evidence propagation or arithmetic defect. No semantic policy change."
+}

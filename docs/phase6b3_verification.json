@@ -1,0 +1,63 @@
+{
+  "scope": "Phase6B-3 offline bounded polish and candidate classification verification",
+  "full_tests": {
+    "passed": 1194,
+    "seconds": 177.91
+  },
+  "starting_baseline": 1172,
+  "new_tests": 22,
+  "new_shared_classification_service_cases": 13,
+  "new_actual_AppTest_cases": 9,
+  "historical_development_cases": 48,
+  "archived_CandidateReview_replays": 9,
+  "setup_PASS": 19,
+  "SQLite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "dependency_check": "PASS",
+  "protected_baseline_files": 540,
+  "unchanged_protected_files": 536,
+  "intentional_status_document_changes": [
+    "docs/ui_refinement_backlog.md",
+    "docs/implementation_plan.md",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "old_pins_verified": {
+    "evaluation/freezes/3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f/manifest.json": 94,
+    "evaluation/final_application_binding.json": 134,
+    "evaluation/semantic_v2_1/development_preparation.json": 125,
+    "docs/phase6b1_verification.json": 18,
+    "docs/phase6b1_transport_verification.json": 7,
+    "docs/phase6b2_application_binding.json": 165
+  },
+  "new_application_binding_pins": 170,
+  "classification_root_cause": [
+    "misleading presentation based on absence of hard conflict",
+    "System relationships conservatively UNKNOWN under existing bounded catalog"
+  ],
+  "evidence_propagation_error_reproduced": false,
+  "semantic_policy_weights_prompts_unchanged": true,
+  "raw_retrieval_scoring_shortlists_unchanged": true,
+  "actual_DNS_HTTP_or_AI_requests": 0,
+  "new_spending": 0,
+  "both_AI_gates_disabled": true,
+  "Mock_default": true,
+  "directory_enabled": false,
+  "real_grants_or_claims_present": false,
+  "ledger": {
+    "attempts": 29,
+    "success": 23,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.14668875,
+    "unknown_held_usd": 0.024,
+    "remaining_under_previously_approved_5_usd": 4.82931125
+  },
+  "sensitive_ignore_probes": 16,
+  "actual_runtime_files_ignored_untracked": 175,
+  "private_site_and_credential_scan": "PASS values not displayed",
+  "new_installations_commits_pushes": 0,
+  "remaining_cohort_or_Condition_E_execution": false,
+  "browser_visual_accessibility_clinical_or_model_accuracy_validation": "NOT_PERFORMED",
+  "owner_polish_judgment": "PENDING"
+}

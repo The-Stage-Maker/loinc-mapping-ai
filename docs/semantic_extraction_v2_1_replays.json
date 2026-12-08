@@ -1,0 +1,780 @@
+{
+  "version": "v2.1-exposed-policy-replay-v1",
+  "provider_calls": 0,
+  "not_independent_or_live_v21": true,
+  "cases": [
+    {
+      "case_id": "FV2-01",
+      "task": "A-v2",
+      "exposed_regression_only": true,
+      "unchanged_raw_sha256": "24138945cbfed996759c8a1a6418aec11244b1e5347f381d1b5f85ad6efdf1a2",
+      "original_v2_envelope_accepted": true,
+      "unchanged_raw_is_v21_wire_accepted": false,
+      "compatibility_projection": "Complete accepted V2 profile revalidated structurally for policy-only V2.1 checks; not actual V2.1 output",
+      "positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "method_applicability": "no",
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "extraction",
+            "severity": "advisory",
+            "rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+            "blocked_axes": [],
+            "proof": "04ac9f5a90290316705ce3ec7c43ea34330e68afa5c72a9d2fa9d44f715b5b2e",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"The specimen is stated as serum or plasma; preserve the combined scope rather than narrowing to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {\"system\": {\"evidence\": {\"item_index\": null, \"source_field\": \"specimen\", \"text\": \"serum or plasma\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": null, \"state\": \"known\", \"value\": \"serum or plasma\"}}, \"source_checks\": []}",
+            "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+            "profile_binding": "722a99fea10ddc153507c678ab4150c8a0040416a690753a2a5c0376a70b55fc",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "informational",
+            "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+            "blocked_axes": [],
+            "proof": "a6ee234c807de8919ff7aae04d39ddac46b867cb07ee3a161562089e37a5634a",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"evidence\": {\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": \"The supplied description explicitly says the method is not clinically distinguishing.\", \"state\": \"known\", \"value\": \"no\"}}, \"source_checks\": []}",
+            "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+            "profile_binding": "722a99fea10ddc153507c678ab4150c8a0040416a690753a2a5c0376a70b55fc",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 2,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "informational",
+            "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+            "blocked_axes": [],
+            "proof": "8de66ab36fb3a8f7b39dffc17a667646f0013e74a4b42617a2f79e37cccf6a59",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"do_not_infer_method\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"evidence\": {\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": \"The supplied description explicitly says the method is not clinically distinguishing.\", \"state\": \"known\", \"value\": \"no\"}}, \"source_checks\": []}",
+            "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+            "profile_binding": "722a99fea10ddc153507c678ab4150c8a0040416a690753a2a5c0376a70b55fc",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [],
+        "independent_conflicts": [],
+        "clarifications": [],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "shortlist": [
+        "14334-7"
+      ],
+      "reference_diagnostic": [
+        {
+          "code": "14334-7",
+          "points": 92.0,
+          "coverage": 5,
+          "eligible": true
+        }
+      ],
+      "raw_A_proposals": [
+        "14334-7"
+      ],
+      "raw_identifier_diagnostics": [
+        {
+          "raw": "14334-7",
+          "classification": "valid_identifier_requires_semantic_review",
+          "exists_exactly": true
+        }
+      ],
+      "no_assignment": true
+    },
+    {
+      "case_id": "FV2-01",
+      "task": "D-v2",
+      "exposed_regression_only": true,
+      "unchanged_raw_sha256": "43b535c91f5f1e4f2c611dc07cfc0b70d12a058026b861993d82552cf1c3ca18",
+      "original_v2_envelope_accepted": true,
+      "unchanged_raw_is_v21_wire_accepted": false,
+      "compatibility_projection": "Complete accepted V2 profile revalidated structurally for policy-only V2.1 checks; not actual V2.1 output",
+      "positive_axes": [
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "method_applicability": "no",
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [
+          {
+            "axis": "component",
+            "rule": "AXIS.COMPONENT_CATEGORY",
+            "stage": "evidence",
+            "blocking": true
+          },
+          {
+            "axis": "property",
+            "rule": "AXIS.PROPERTY_UNDERSPECIFIED",
+            "stage": "evidence",
+            "blocking": true
+          }
+        ],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "extraction",
+            "severity": "advisory",
+            "rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+            "blocked_axes": [],
+            "proof": "63c6a6f8f02963b212cfe4f84b614a965e6088d383b5a25bdd81c9e806258ab7",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"The specimen scope is combined and should not be narrowed from 'serum or plasma' to a single specimen type.\", \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {\"system\": {\"evidence\": {\"item_index\": null, \"source_field\": \"specimen\", \"text\": \"serum or plasma\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": null, \"state\": \"known\", \"value\": \"serum or plasma\"}}, \"source_checks\": [{\"axis\": \"component\", \"blocking\": true, \"rule\": \"AXIS.COMPONENT_CATEGORY\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"AXIS.PROPERTY_UNDERSPECIFIED\", \"stage\": \"evidence\"}]}",
+            "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+            "profile_binding": "6b3e422d757c9d07a5e5cb773f16b96d42e93d73bf8c190c696c5c75c82132f2",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "informational",
+            "rule": "NOTICE.VERIFIED_OPTIONAL_METHOD",
+            "blocked_axes": [],
+            "proof": "34821cc21733577e8080f45eb2ec6c3404fb8895a823c8888364a07ed945648d",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": \"Method is not provided; do not infer an analytical identity from the absence.\", \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"evidence\": {\"item_index\": null, \"source_field\": \"description\", \"text\": \"Method is not clinically distinguishing.\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": \"The description explicitly states that the method is not clinically distinguishing.\", \"state\": \"known\", \"value\": \"no\"}}, \"source_checks\": [{\"axis\": \"component\", \"blocking\": true, \"rule\": \"AXIS.COMPONENT_CATEGORY\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"AXIS.PROPERTY_UNDERSPECIFIED\", \"stage\": \"evidence\"}]}",
+            "input_binding": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+            "profile_binding": "6b3e422d757c9d07a5e5cb773f16b96d42e93d73bf8c190c696c5c75c82132f2",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "component",
+          "property"
+        ],
+        "independent_conflicts": [],
+        "clarifications": [
+          "Clarify component: Identify the measured substance/entity only; separate quantity and specimen words.",
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "shortlist": [],
+      "reference_diagnostic": [
+        {
+          "code": "14334-7",
+          "points": 42.0,
+          "coverage": 3,
+          "eligible": false
+        }
+      ],
+      "raw_A_proposals": null,
+      "raw_identifier_diagnostics": [],
+      "no_assignment": true
+    },
+    {
+      "case_id": "FV2-02",
+      "task": "A-v2",
+      "exposed_regression_only": true,
+      "unchanged_raw_sha256": "a4a5329e905347187217419949d7662d8cded27b06616486f80481f77f940063",
+      "original_v2_envelope_accepted": true,
+      "unchanged_raw_is_v21_wire_accepted": false,
+      "compatibility_projection": "Complete accepted V2 profile revalidated structurally for policy-only V2.1 checks; not actual V2.1 output",
+      "positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "method_applicability": "unknown",
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.SYSTEM_CLARIFICATION",
+            "blocked_axes": [
+              "system"
+            ],
+            "proof": "2dca7ab304ba3d4df94808b6797a3304c6765ca91c8332f265444554d5d91f7b",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {\"system\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"specimen\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": []}",
+            "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+            "profile_binding": "867e892f99ccb3be147c816bd63bb606aa0a504b205d293570a3843c243b435f",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.APPLICABILITY_UNRESOLVED",
+            "blocked_axes": [
+              "method_applicability"
+            ],
+            "proof": "2f5536cdb3ab695f36a7a3aa84010173503af7f989629d32cde3fa74a2d2e197",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": []}",
+            "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+            "profile_binding": "867e892f99ccb3be147c816bd63bb606aa0a504b205d293570a3843c243b435f",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 2,
+            "axis": "method_applicability",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.APPLICABILITY_UNRESOLVED",
+            "blocked_axes": [
+              "method_applicability"
+            ],
+            "proof": "9318d112419295cec01ca7043e661cee6dd6ff3956a51818aa8dbd5e521cc00f",
+            "evidence_json": "{\"notice\": {\"axis\": \"method_applicability\", \"code\": \"do_not_infer_method\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": []}",
+            "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+            "profile_binding": "867e892f99ccb3be147c816bd63bb606aa0a504b205d293570a3843c243b435f",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "method",
+          "method_applicability",
+          "system"
+        ],
+        "independent_conflicts": [],
+        "clarifications": [
+          "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "shortlist": [],
+      "reference_diagnostic": [],
+      "raw_A_proposals": [
+        "LOINC 2132-9",
+        "LOINC 2136-0",
+        "LOINC 14627-4",
+        "LOINC 2135-2",
+        "LOINC 2131-1"
+      ],
+      "raw_identifier_diagnostics": [
+        {
+          "raw": "LOINC 2132-9",
+          "classification": "malformed_identifier",
+          "exists_exactly": false
+        },
+        {
+          "raw": "LOINC 2136-0",
+          "classification": "malformed_identifier",
+          "exists_exactly": false
+        },
+        {
+          "raw": "LOINC 14627-4",
+          "classification": "malformed_identifier",
+          "exists_exactly": false
+        },
+        {
+          "raw": "LOINC 2135-2",
+          "classification": "malformed_identifier",
+          "exists_exactly": false
+        },
+        {
+          "raw": "LOINC 2131-1",
+          "classification": "malformed_identifier",
+          "exists_exactly": false
+        }
+      ],
+      "no_assignment": true
+    },
+    {
+      "case_id": "FV2-02",
+      "task": "D-v2",
+      "exposed_regression_only": true,
+      "unchanged_raw_sha256": "1c7d13af966dc0bf161a10a8aab4e4bf1f9f1a74b187326138ff483efe1223e2",
+      "original_v2_envelope_accepted": true,
+      "unchanged_raw_is_v21_wire_accepted": false,
+      "compatibility_projection": "Complete accepted V2 profile revalidated structurally for policy-only V2.1 checks; not actual V2.1 output",
+      "positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "method_applicability": "unknown",
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.SYSTEM_CLARIFICATION",
+            "blocked_axes": [
+              "system"
+            ],
+            "proof": "f132c9a51c2339888fb3846ee2a29b7c6cf312f456110943b190c9239e1522ed",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {\"system\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"specimen\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": []}",
+            "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+            "profile_binding": "38aec751133e7006caea026b3cfd8f8112534caceca9fb98e402b92ee5c6e87f",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.APPLICABILITY_UNRESOLVED",
+            "blocked_axes": [
+              "method_applicability"
+            ],
+            "proof": "f5169fea33e357587901265129c550673c569f01e4a0155470d717e74c7fd133",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": null, \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": []}",
+            "input_binding": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+            "profile_binding": "38aec751133e7006caea026b3cfd8f8112534caceca9fb98e402b92ee5c6e87f",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "method",
+          "method_applicability",
+          "system"
+        ],
+        "independent_conflicts": [],
+        "clarifications": [
+          "Clarify system: Specify the actual specimen or explicitly combined specimen scope.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "shortlist": [],
+      "reference_diagnostic": [],
+      "raw_A_proposals": null,
+      "raw_identifier_diagnostics": [],
+      "no_assignment": true
+    },
+    {
+      "case_id": "FV2-03",
+      "task": "A-v2",
+      "exposed_regression_only": true,
+      "unchanged_raw_sha256": "38227af511525d10b0975dce6e0e3e3a08ba73e12077996d573171a0d2f0b672",
+      "original_v2_envelope_accepted": true,
+      "unchanged_raw_is_v21_wire_accepted": false,
+      "compatibility_projection": "Complete accepted V2 profile revalidated structurally for policy-only V2.1 checks; not actual V2.1 output",
+      "positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "method_applicability": "unknown",
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [
+          {
+            "axis": "property",
+            "rule": "CONSISTENCY.INPUT",
+            "stage": "evidence",
+            "blocking": true
+          },
+          {
+            "axis": "property",
+            "rule": "CONSISTENCY.ASSERTION",
+            "stage": "evidence",
+            "blocking": true
+          },
+          {
+            "axis": "property",
+            "rule": "CONFLICT.UNRESOLVED",
+            "stage": "evidence",
+            "blocking": true
+          }
+        ],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "extraction",
+            "severity": "advisory",
+            "rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+            "blocked_axes": [],
+            "proof": "5869c1d0f82d059b4170474c26628e3a841fef6b20bf83b0264b2821ce1a49b0",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"Specimen is stated as serum or plasma; do not narrow to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"extraction\"}, \"readings\": {\"system\": {\"evidence\": {\"item_index\": null, \"source_field\": \"specimen\", \"text\": \"serum or plasma\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": null, \"state\": \"known\", \"value\": \"serum or plasma\"}}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONFLICT.UNRESOLVED\", \"stage\": \"evidence\"}]}",
+            "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+            "profile_binding": "dfb3cbf644e906d1d475ff4cb9c062a51e256132d45ef1e2c8761b75779abfee",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.APPLICABILITY_UNRESOLVED",
+            "blocked_axes": [
+              "method_applicability"
+            ],
+            "proof": "f95497d624b5aa292b1a45578018d12f0023699a321a44ff39969ccd3ce008a4",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": null, \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONFLICT.UNRESOLVED\", \"stage\": \"evidence\"}]}",
+            "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+            "profile_binding": "dfb3cbf644e906d1d475ff4cb9c062a51e256132d45ef1e2c8761b75779abfee",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "method",
+          "method_applicability",
+          "property"
+        ],
+        "independent_conflicts": [
+          {
+            "axis": "property",
+            "origin": "independently detected; not model extraction",
+            "model_state": "conflicted",
+            "assertions": [
+              {
+                "value": "MCnc",
+                "source_field": "description",
+                "quote": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+                "possible": false
+              },
+              {
+                "value": "SCnc",
+                "source_field": "supporting_notes",
+                "quote": "The reported property is substance concentration.",
+                "possible": false
+              }
+            ]
+          }
+        ],
+        "clarifications": [
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone. Opposing original source assertions must be reconciled.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "shortlist": [],
+      "reference_diagnostic": [],
+      "raw_A_proposals": [
+        "13175-0",
+        "5631-7"
+      ],
+      "raw_identifier_diagnostics": [
+        {
+          "raw": "13175-0",
+          "classification": "nonexistent_exact_identifier",
+          "exists_exactly": false
+        },
+        {
+          "raw": "5631-7",
+          "classification": "valid_identifier_requires_semantic_review",
+          "exists_exactly": true
+        }
+      ],
+      "no_assignment": true
+    },
+    {
+      "case_id": "FV2-03",
+      "task": "D-v2",
+      "exposed_regression_only": true,
+      "unchanged_raw_sha256": "425076567306ea388618bd52f143a1209fac1ea1fe8f824f004a515e09a82bfd",
+      "original_v2_envelope_accepted": true,
+      "unchanged_raw_is_v21_wire_accepted": false,
+      "compatibility_projection": "Complete accepted V2 profile revalidated structurally for policy-only V2.1 checks; not actual V2.1 output",
+      "positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "method_applicability": "unknown",
+      "audit": {
+        "policy_version": "semantic-notice-policy-v2.1",
+        "findings": [
+          {
+            "axis": "property",
+            "rule": "CONSISTENCY.INPUT",
+            "stage": "evidence",
+            "blocking": true
+          },
+          {
+            "axis": "property",
+            "rule": "CONSISTENCY.ASSERTION",
+            "stage": "evidence",
+            "blocking": true
+          }
+        ],
+        "notice_dispositions": [
+          {
+            "notice_index": 0,
+            "axis": "system",
+            "stage": "review",
+            "severity": "advisory",
+            "rule": "NOTICE.VERIFIED_COMBINED_SYSTEM",
+            "blocked_axes": [],
+            "proof": "d17cf0c179b11d9301d10536c85f9de1d6037df08aff090cd9168d8811fcb27c",
+            "evidence_json": "{\"notice\": {\"axis\": \"system\", \"code\": \"preserve_specimen_scope\", \"detail\": \"The specimen is stated as serum or plasma; do not narrow to only one matrix.\", \"proposed_severity\": \"advisory\", \"stage\": \"review\"}, \"readings\": {\"system\": {\"evidence\": {\"item_index\": null, \"source_field\": \"specimen\", \"text\": \"serum or plasma\", \"track\": \"result\"}, \"provenance\": \"explicit\", \"rationale\": null, \"state\": \"known\", \"value\": \"serum or plasma\"}}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}]}",
+            "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+            "profile_binding": "7838790851d1bd7c76eb5e72c10438462391d66d8f421c9a0476890141f69614",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          },
+          {
+            "notice_index": 1,
+            "axis": "method",
+            "stage": "extraction",
+            "severity": "blocking",
+            "rule": "NOTICE.APPLICABILITY_UNRESOLVED",
+            "blocked_axes": [
+              "method_applicability"
+            ],
+            "proof": "6605cf33212abf89c9b12e302e6a6b9e18f7cfb28e99ac612c8249239f9620e8",
+            "evidence_json": "{\"notice\": {\"axis\": \"method\", \"code\": \"method_identity_unspecified\", \"detail\": null, \"proposed_severity\": \"informational\", \"stage\": \"extraction\"}, \"observed_method_field\": null, \"readings\": {\"method\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}, \"method_applicability\": {\"explanation\": {\"kind\": \"absence\", \"source_field\": \"method\", \"track\": \"result\"}, \"provenance\": \"unknown\", \"state\": \"unknown\", \"value\": null}}, \"source_checks\": [{\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.INPUT\", \"stage\": \"evidence\"}, {\"axis\": \"property\", \"blocking\": true, \"rule\": \"CONSISTENCY.ASSERTION\", \"stage\": \"evidence\"}]}",
+            "input_binding": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+            "profile_binding": "7838790851d1bd7c76eb5e72c10438462391d66d8f421c9a0476890141f69614",
+            "reviewer": "DETERMINISTIC SOURCE CHECK; not human approval"
+          }
+        ],
+        "actions": [
+          {
+            "axis": "component",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "property",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "time_aspect",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "system",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "scale",
+            "action": "PRESERVED_KNOWN_EXPLICIT",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          },
+          {
+            "axis": "method",
+            "action": "WITHHELD_OR_UNKNOWN",
+            "origin": "AUTOMATED SIMULATED source verification; not human approval"
+          }
+        ],
+        "blocked_axes": [
+          "method",
+          "method_applicability",
+          "property"
+        ],
+        "independent_conflicts": [
+          {
+            "axis": "property",
+            "origin": "independently detected; not model extraction",
+            "model_state": "known",
+            "assertions": [
+              {
+                "value": "MCnc",
+                "source_field": "description",
+                "quote": "Copper mass concentration in serum or plasma, point in time, quantitative.",
+                "possible": false
+              },
+              {
+                "value": "SCnc",
+                "source_field": "supporting_notes",
+                "quote": "The reported property is substance concentration.",
+                "possible": false
+              }
+            ]
+          }
+        ],
+        "clarifications": [
+          "Clarify property: Specify the intended quantity (for example mass or substance concentration) from source protocol, not units alone. Opposing original source assertions must be reconciled.",
+          "Clarify method: Provide the analytical Method identity if relevant; absence does not prove applicability.",
+          "Clarify method_applicability: Clarify whether Method is clinically distinguishing with supporting source evidence; do not infer no from absence."
+        ],
+        "requires_human_review": true,
+        "assigned_code": null
+      },
+      "shortlist": [],
+      "reference_diagnostic": [],
+      "raw_A_proposals": null,
+      "raw_identifier_diagnostics": [],
+      "no_assignment": true
+    }
+  ]
+}

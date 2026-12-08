@@ -1,0 +1,89 @@
+# Phase 6B-1T — single-directory HTTPS transport readiness
+
+December 7, 2026, America/Denver. **Offline implementation complete; owner review required. No real DNS, website, TLS endpoint or AI requests. No active retrieval grant.** The owner accepted Phase6B-1 source preparation and narrowed the product to one locally configured Laboratory Test Directory. This supersedes generalized/multi-site retrieval requirements. Historical Phase6A/6B-1 implementations, documentation and experiments remain preserved.
+
+## Implemented architecture and scope
+
+Four additive modules implement a single-directory transport, without an adapter framework or website discovery:
+
+| File | Responsibility |
+| --- | --- |
+| `src/web_sources/directory_policy.py` | One local hostname, test-detail prefix, numeric identifier bounds, separate homepage and disabled activation setting |
+| `directory_dns.py` | DNS in a cancellable isolated subprocess, validation of every returned address |
+| `directory_transport.py` | One numeric-IP TCP connection, peer checks, verified original-host TLS, bounded HTTP/1.x response |
+| `directory_verification.py` | Exact-URL/code/config-bound owner permission and durable one-use attempt claim |
+
+`config/test_directory.example.json` is synthetic and disabled. Owner-specific hostname/path/homepage are stored only in ignored, owner-readable local `runtime/web_sources/directory.json`; values are not repeated in public artifacts. No actual identifier or real HTML is committed. The known example informed a conservative seven-digit identifier bound in local settings; this is a provisional syntactic restriction, **not a verified directory identifier specification or proof a test exists**. Other lengths require evidence/owner review and a fresh bound permission. No actual page structure was guessed or site-specific HTML parser added.
+
+For a fresh checkout, create ignored `runtime/web_sources/directory.json` from the synthetic example only if no local settings exist; edit hostname, homepage, prefix and identifier bounds locally and retain `enabled:false`. Do not overwrite existing owner configuration. No grant is needed for offline configuration inspection.
+
+The importer allows only the configured HTTPS hostname, standard443, literal case-sensitive prefix and one ASCII numeric identifier. Other hosts, subdomains, homepage, searches, queries, fragments, encoded/ambiguous paths, credentials and alternate ports fail before DNS. An explicit443 URL is canonicalized to the same permission target. There is no automatic search, crawler, redirect, retry, resource download, login, cookie storage, proxy inheritance, JS or browser automation. Manual source entry and optional package-insert/other technical evidence remain available through Phase6B-1 services.
+
+The homepage is stored separately for a future **Open Test Directory** link. Users will use that site's native search and paste the chosen detail URL. The importer itself cannot retrieve the homepage or search results. The current application/UI was not changed in this increment.
+
+No new dependencies were installed or declared. Inspected Python3.12.5/OpenSSL3.0.13, stdlib socket/ssl/subprocess capabilities, httpx0.28.1 and requests2.34.2. The stdlib path avoids uncontrolled HTTP-library connection resolution/redirect/proxy/session behavior. Existing source models/Pydantic and parser are reused unchanged. The bounded HTTP reader supports only required HTTP/1.x framing, not a general HTTP client.
+
+## Actual network-safety mechanisms
+
+1. **Scope before resolution:** local policy checks the exact host/path and rejects unsafe URL forms. No URL typing, import, startup, parsing or readiness inspection causes network execution.
+2. **Bounded DNS:** a fixed Python command in isolated mode receives hostname as JSON stdin, never shell interpolation. `getaddrinfo` runs only in that child. Parent communication has a DNS deadline; blocked/cancelled resolution kills and reaps the child rather than abandoning a live resolver thread. Result must contain1–16 addresses; all must be public. Mixed private/public, loopback, link-local, metadata, reserved, multicast, transition/mapped IPv6 and scoped addresses are rejected. More addresses fail rather than silently dropping unvalidated results. A conservative additional filter excludes IPv4 protocol-assignment/deprecated transition blocks and IPv6 outside global unicast or in special protocol-assignment space, including NAT64 translation routes, even if the pinned stdlib table classifies them as global.
+3. **Pinned connection:** select one validated address deterministically. Create an AF_INET/AF_INET6 socket and connect directly to its numeric tuple. Do not use hostname-based `create_connection`, a second resolver, alternate-address retry or environment proxy. Verify `getpeername` equals the pinned address **before TLS and before HTTP**.
+4. **Original-host TLS:** TLS client context requires certificates and hostname verification, loads default trust certificates, minimumTLS1.2 and HTTP/1.1 ALPN. SNI/certificate hostname is the configured hostname, not the numeric IP. TLS handshake completes before HTTP; connected TLS peer is rechecked. No client certificate, implicit authentication or TLS key-log environment hook is configured. Certificate/hostname/protocol failure closes the connection without HTTP or retry.
+5. **Deadlines:** defaults DNS3s, TCP3s, TLS handshake3s, read/write5s, overall20s. A monotonic overall budget starts before DNS. Each blocking socket operation receives the smaller remaining overall/stage timeout; reads check time again afterward. Parsing/response loops also check the overall deadline. Blocking DNS is bounded by its killable child. DNS internals may perform OS resolver queries/retries; these are not additional HTTP requests and were not measured offline.
+6. **Bounded response:** request is a single GET with identity encoding and Connection:close. Headers≤32768bytes, ≤100fields, each line≤8192bytes; body≤1,000,000bytes; wire overhead additionally bounded. Only direct200 static `text/html` in UTF-8/ASCII, no content encoding other than identity, no attachment. All redirect/error/informational statuses fail. Duplicate critical headers, ambiguous Content-Length/Transfer-Encoding, invalid framing and unexpected termination fail. Supports Content-Length, limited chunked framing and close-delimited bodies. Chunk extensions/trailers, compression and other protocols/encodings are conservatively unsupported. No body is interpreted as authority.
+7. **Closure and cancellation:** sockets close in finally on success/failure/KeyboardInterrupt. Failure closing one resource does not skip others. DNS subprocess pipes/process are reaped, including timeout/cancellation. Raw server/error text is not exposed. Local authorization-storage failures do not send a request.
+
+These mechanisms reduce SSRF risk (an attacker inducing access to unintended services). They are not a production security certification. Intercepted tests verify call ordering, address/host arguments, deadlines and cleanup paths, **not actual OS scheduling, kernel routing, live peer behavior, real TLS handshakes/trust chains or target website compatibility**. Kernel/process termination and socket deadlines cannot guarantee mathematically exact wall-clock completion under arbitrary OS failure. Default local trust configuration and machine security remain trusted. No claim of resilience against a compromised local user/OS or malicious injected test dependency. The protocol intentionally fails closed on unsupported server behavior, which may limit practical compatibility until separately approved verification. A login/anti-bot challenge can return status200; content-based detection is not claimed. Owner preview must stop on such content rather than pass it to extraction or attempt a bypass.
+
+## Deliberate authorization and one-use accounting
+
+The original `retrieve_public_page` remains permanently locked and byte-identical. A distinct `verify_authorized_page` is prepared but not wired into the app. It requires all of:
+
+- Disabled local configuration must later be explicitly activated under separate approval.
+- Deliberate retrieval action, exact approved canonical detail URL, current policy binding and implementation binding.
+- A local grant with status `OWNER_APPROVED_ONE_GET`, one integer request allowance, expiry with timezone, unique64hex ID and explicit owner approval record.
+- Atomic exclusive creation and fsync of a spent claim **before DNS**, preventing duplicate/reentrant attempts across restarts. Network or parsing failure still consumes the allowance; no reset, retry, substitution or alternate address is provided.
+
+Code binding covers the transport, permission checks, URL policy, reused parser/contracts/adapter and original public-address validator. Configuration/code changes invalidate permission. Permission is rechecked after claiming. Claim/outcome data stay ignored and separate from the unchanged OpenAI ledger. An interrupted claim remains spent even without an outcome file. Retain claims permanently for that authorization; do not relocate/delete them to regain allowance. Approval files record owner-local authority; they do not authenticate an identity cryptographically. Trusted application code must use the guarded entry, not the private low-level I/O primitive.
+
+**Current local state:** directory configuration disabled; no grant, claim or actual request created. AI gates remain false/Mock default. No activation helper or active grant was generated. The offline readiness command validates local configuration and reports only state/code hash, without showing employer-specific values:
+
+```bash
+.venv/bin/python scripts/verify_directory_transport.py
+```
+
+## Source preparation, provenance and mapping review
+
+Transport passes bytes to unchanged `prepare_html`, preserving requested and canonical final URL, retrieval timestamp, content hash and existing headings/block identity/component associations/quarantine/limitations. It does not save raw pages automatically, call AI or bypass preview. Human source isolation, component selection, page-wide applicability and Order/Result scope review are still required before the adapter supplies the existing AssayInput. Source receipts, quotation anchors and stale-binding checks remain unchanged.
+
+New Test Mapping and Existing Mapping Review remain equally core. Published codes stay separately associated with components and are investigation subjects, not authoritative mappings/gold or axis evidence. Current codes resolve against the local official release only in the separate investigation path. Agreement can support retaining an appropriate current code; conflict, insufficiency and non-ACTIVE findings still require human review. No automatic assignment/replacement, semantic tuning or new-term-readiness relaxation. Existing extraction, Candidate Review V2, human decisions, MapTo and protected workbook policies were not modified.
+
+## Offline verification
+
+**Final full suite:1,137 passed in69.91s** (1,052 prior tests plus85 new). Focused85 transport checks passed in0.31s. The full suite was rerun after final TLS/logging and authorization-error refinements; these totals describe the final implementation.
+
+New tests block real DNS/socket connections/process spawning and inject fake resolver processes, sockets and TLS contexts. Cases cover permitted/unpermitted hosts/paths, mixed unsafe resolution, no second DNS, numeric IPv4/IPv6 connect, raw/TLS peer mismatch before HTTP, SNI and certificate-required settings, TLS failure, redirects/errors, proxy environment isolation, timeout arguments, overall time after DNS/read, blocked resolver kill/reap, body/header/framing limits, cancellation/closure, missing/expired/stale/extra grants, atomic duplicate prevention after success/failure, reentry, adversarial source text and unchanged parser/adapter/code isolation. Tests do not establish real website or TLS compatibility.
+
+Historical19retrieval+11scoring+12Mockextraction+6CandidateReview cases and nine preserved Candidate Review V2 replay executions pass; setup19PASS with source hashes; SQLite integrity `ok`/foreign-key check empty; dependency check reports no broken requirements. Historical replays run with sockets/DNS blocked. Original94 frozen execution pins,134 final-application pins and125 prior-development pins verify. No remaining cohort or ConditionE execution.
+
+All520 preexisting protected files matched before intentional status-document updates, including original Phase6B-1 files, .env, sources/database, app versions, historical records and closed authorizations. Final preservation:516/520 unchanged; only AGENTS.md, README.md, implementation_plan.md and ui_refinement_backlog.md intentionally updated. Final changed-file accounting is in [verification record](phase6b1_transport_verification.json). Existing `runtime/` exclusion covers local directory settings/permission/claims/raw sources;16 sensitive probes plus175 actual runtime files are ignored/untracked. Employer-specific host/path/URLs/identifier and API key were checked absent from new public artifacts without displaying their values.
+
+Ledger unchanged:29attempts/23success/6failed/0pending; known estimated$0.14668875, historical unknown$0.024hold, remaining approved$5budget$4.82931125. Both AI Live gates false, Mock default unchanged. No network/API/spending/install/commit/push. Historical openpyxl/OOXML evidence and nativeExcelNOTTESTED/overallPARTIAL limitation remain preserved.
+
+## Separate future permission scopes
+
+**A — website policy review (not authorized here).** Identify authoritative terms, automated-access restrictions, robots guidance where applicable, copyright/retention and appropriate request identification before any importer activation. No permission findings have been made. Prefer owner-supplied authoritative text/manual browser review. If remote review is separately authorized, first list exact policy URLs privately, with at most three specifically approved GETs (one each for homepage, identified terms and robots guidance), zero redirects/retries/subresources, no detail-page request or AI. Missing/unidentified documents are not guessed or silently searched/followed. The detail importer rejects these policy paths; do not broaden its allowlist to perform this review. Any extra policy request requires approval. Uncertain terms/access restrictions retain manual fallback.
+
+**B — one test-detail feasibility attempt (not authorized here).** Only after A is satisfactorily reviewed and owner approves readiness: one exact locally recorded HTTPS test-detail URL, one GET allowance, zero redirects/retries/secondary resources, fixed bounds above, no AI or automatic semantic transfer. Bind current local policy/code/URL, record expiry and deliberate action, then inspect the source preview. Stop on unsafe DNS/peer, TLS error, any redirect/error/status other than200, login/anti-bot/blocking, unsupported encoding/content/framing, deadline/byte breach, JS-only or ambiguous structure. Do not bypass restrictions or substitute URLs. Record actual result/limitations, consume allowance and disable retrieval after the single attempt. No URL-specific grant was prepared in this increment. Current request identification is a generic educational-prototype User-Agent; policy review must approve it before use.
+
+## Phase 6B-2 handoff and readiness recommendation
+
+Use the local homepage for a clear **Open Test Directory** link; retain the site's native search. Accept a pasted selected detail URL, validate against local policy without fetching, and require a deliberate separately authorized import action. No automatic calls on reruns. Show safe failure/manual fallback. Keep optional package-insert/manual/other technical information, plain readable source preview, component and mapping-track selection, mapping-label quarantine and source receipts. Do not render raw HTML.
+
+Carry immutable receipt/component identity through extraction, confirmations, comparisons, decisions and stale-download withdrawal. Prioritize side-by-side **published current code/official definition | independently reviewed lab characteristics | alternative official candidates**, with equally visible New Test Mapping and Existing Mapping Review. Retention is successful when supported; a client question does not imply an error. All final accept/retain/replace decisions require existing qualified human review and eligibility gates. Missing facts do not justify a new term. Prior readability/accessibility/less-scrolling/raw-evidence/structured-editing backlog remains in effect.
+
+No broad UI redesign or site-specific parser was added. After authorized real-page verification, assess the actual static structure and add only a small dedicated parser extension if necessary, with versioned provenance/isolation tests. Never claim synthetic fixtures establish real-site compatibility.
+
+Choices made without detailed owner instructions: numeric identifier length default7 pending real evidence; conservative fixed resource/encoding/framing restrictions; standard-library direct socket/TLS with killable DNS subprocess rather than library hooks; atomic local claim files separate from AI accounting; no persistent raw content; unchanged application until Phase6B-2. There is one site configuration, no plugin registry/multi-site adapter/search platform.
+
+**Recommendation:** ready for owner review of offline transport and separate policy-review scope. Real retrieval, activation and website/parser compatibility remain unverified and unauthorized. Proceed with bounded policy review only after separate permission; approve a single-page feasibility attempt separately afterward. No live AI, final evaluation or broad UI work follows automatically.

@@ -1,11 +1,21 @@
 # AI-Assisted LOINC Mapping System
 
+> **Current polished application:** `.venv/bin/streamlit run app_polished.py`. The same four stages now distinguish suitable candidates from unresolved compatibility, show the current mapping once, align review controls with characteristics and expose the directory/manual source options. Real import and Live AI remain disabled. See [Phase6B-3 findings and owner guide](docs/phase6b3_final_polish.md).
+
+> **Historical Phase6B-2 source-aware application:** `.venv/bin/streamlit run app_workspace.py`. Four stages: Input → Review → Compare → Decision. New Test Mapping and Existing Mapping Review are equally visible. Use manual directory information, optional insert/technical evidence or clearly labeled synthetic previews. Real webpage import and Live AI remain disabled; Mock supports exact guided demos only. See [Phase6B-2 guide, verification and limitations](docs/phase6b2_ui_refinement.md).
+
+> **Historical Phase6A application:** `.venv/bin/streamlit run app_final.py`. Mock is default and Live is locked. The older `app.py` / `app_v2_1.py` launch instructions below are historical reproductions. See [Phase6A guide and verification](docs/phase6a_final_application.md).
+
+
+> **Historical V2.1 application:** run `.venv/bin/streamlit run app_v2_1.py`. It explicitly selects V2.1 and defaults to Mock. `app.py` and older launch instructions below preserve the historical V1 reproduction. Live gates remain disabled; no new API allowance. See [V2.1 implementation and verification](docs/semantic_extraction_v2_1_remediation.md).
+
+
 Evidence-Grounded Candidate Discovery, Semantic Review,
 and New-Term Request Preparation
 
 DADS 5250 Generative AI in Practice capstone. Deadline: December 18, 2026.
 
-## Current scope: Phase 2A-2 OpenAI extraction integration — verified offline
+## Historical scope: Phase 2A-2 OpenAI extraction integration — verified offline
 
 Start in **Laboratory input / extraction**. Load a supported synthetic demo,
 extract a visibly labeled mock profile, review/edit the immediately visible six
@@ -449,3 +459,110 @@ Phase5C-1 bound committed baseline `4c7e944f0214f4a5d672527f9db4a0e4aede35a8`, f
 See [actual offline results](docs/evaluation_offline_results.md), [sanitized aggregates](docs/evaluation_offline_summary.json) and [pre-run execution design](docs/evaluation_execution_design.md). The report links the separately archived frozen manifest and ignored immutable runtime observations. Original candidates/history remain unchanged. Final execution wiring/generated freeze artifacts are not falsely attributed to the bound commit; exact hashes are recorded.
 
 Full suite:735 passing tests; prior715 baseline preserved. No live-model requests were made; both live gates remain disabled and the15-attempt ceiling exhausted. A/D/E and Phase5D remediation require separate authorization. Use the report's read-only frozen verification command; initial execution deliberately refuses overwrite/re-execution in this workspace. Phase5B preparation validation is historical once milestone documents change.
+
+
+### Guarded live evaluation preparation (Phase 5C-2A)
+
+Offline-only preparation is complete. Frozen source/hash rules selected EVAL-01/result and EVAL-09/result for two prospective A/D pairs; optional EVAL-01 review remains disabled. The evaluation-only LLM baseline, production Hybrid wiring, source-only simulated confirmations, raw/guarded audit and exact authorization proposal are described in [the preflight report](docs/evaluation_live_preflight.md).
+
+764 tests passed, including 29 new offline tests. No selected held-out case was run through a model provider. Both live gates remain false, actual ceiling 15 and historical ledger unchanged; the proposed 19 ceiling is inactive. Four prospective reservations total $0.096; optional review is not guaranteed. D input estimates fit with only 20/47 headroom, and actual endpoint acceptance is unverified. No live results or clinical validation are claimed.
+
+Safe inspection: .venv/bin/python -m evaluation.live.preflight; tests: .venv/bin/python -m pytest -q. Separate explicit owner approval is required before live execution. Frozen offline results remain unchanged.
+
+
+### Quality-first live evaluation redesign (Phase 5C-2A-R)
+
+The earlier two-pair final-evaluation proposal is **superseded historical design and must not be activated**. The new inactive design covers all27 tracks in A and D (54 separate track-conditioned requests) and six prospectively selected E opportunities, with N/A reviews retained rather than replaced. Pilot01/result and09/result remain first and count once if settings remain identical.
+
+Proposed A/D16000-input/8000-output and E45000/8000 limits fit all serialized A/D inputs (maximum8389). Exact E sizes await actual D contexts. Maximum new reservation$3.0105 leaves$1.88658350 headroom under a proposed$5 cap including historical accounting. **Actual gates remain false, ceiling15/cap$0.25 and ledger unchanged; no calls or spending authorized.** Separate pilot, remaining-cohort and exact-context E approvals are required.
+
+797 automated tests passed, including33 new redesign tests; historical regressions, setup and protected hashes pass. See [quality-first plan and actual verification](docs/evaluation_quality_first_plan.md) and [prospective protocol amendment](docs/evaluation_live_protocol_amendment.md). Safe sizing only: .venv/bin/python -m evaluation.quality.preflight. No final cases were executed through providers; no clinical validation or Phase5D remediation.
+
+
+### Actual quality-first pilot (Phase 5C-2B-1)
+
+Exactly four owner-authorized A/D requests were attempted once on01/result and09/result. All returned HTTP200/completed, but three failed local evidence/domain validation; only01/D produced an accepted extraction and it yielded no eligible shortlist because unresolved notices blocked simulated confirmation. Rejected A raw proposals were real reference codes, preserved separately from accepted outcomes. No response was repaired or retried.
+
+Actual new token usage5000input/3193output (840reasoning included); estimated new cost$0.01811850. Ledger19 attempts:13success/6failed/0pending; known estimate$0.097035 plus historical unknown$0.024 held; remaining approved$5 budget$4.878965. Both gatesfalse, Mockdefault, pilot CLOSED; no additional calls authorized. General app limits stayed unchanged; larger resources were evaluation-scoped.
+
+808 tests passed before and after; frozen artifacts/source/database/.env unchanged and historical ledger rows preserved. See [actual results and limitations](docs/evaluation_quality_first_pilot_results.md) and [sanitized machine summary](docs/evaluation_quality_first_pilot_summary.json). Three domain failures warrant owner review before authorizing remaining50; no Phase5D or prompt/policy remediation was performed. No clinical-validation claim.
+
+
+### Semantic Extraction V2 — offline remediation
+
+A separate opt-in Semantic Extraction V2 service now distinguishes known support, uncertainty/absence explanations and contradictory source assertions. Evidence-grounded finite notice dispositions preserve supported unrelated facts while unclassified/global/material problems remain blocked. Unknown applicability can retain discovery information while preventing eligibility. No whole-envelope salvage, code assignment or automatic submission.
+
+V1/default UI and historical results remain unchanged; this is distinct from Candidate Review V2. [Design](docs/semantic_extraction_v2_design.md), [actual validation](docs/semantic_extraction_v2_validation.md) and evaluation/semantic_v2/protocol.json record the new contract and prospective A-v2/D-v2 condition.868 tests passed (60 new), historical checks/preserved review replays/source integrity passed. Unchanged V1 pilot replay retains3invalid/1valid; all four are old-format and remain invalid as V2 without migration.
+
+Only serialization sized the remaining50 prospective requests: A-v2 bounds11164–11410,D-v2 10268–10514, within16000. Three fresh validation inputs/source labels await owner adjudication; no provider execution. Both-track unproven scope remains fail-closed. No V2 endpoint/model-performance claim, API/spending/configuration/ledger change, new dependency, commit or push. Both gatesfalse/Mockdefault; additional allowance0. Owner review and separately scoped V2 live authorization are required.
+
+Safe inspection: .venv/bin/python -m evaluation.semantic_v2.prepare_protocol. Tests: .venv/bin/python -m pytest tests/test_semantic_extraction_v2.py -q. Partial-response recovery is deferred beyond the capstone scope; existing human/MapTo/draft safeguards are reused unchanged.
+
+
+### Phase 5C-2R-F — supplementary adjudication and offline V2 readiness
+
+Owner-approved fresh references are recorded separately in evaluation/semantic_v2/supplementary_references_v1.json. Only FV2-01 has a complete discovery gold; B12 and conflicting Copper records remain conditional, outside gold-ranking denominators. Frozen references and historical results are unchanged.
+
+A genuine V2 OpenAI transport/controller now reuses shared accounting, capture and duplicate guards. Exactly six A-v2/D-v2 requests are serialized and pinned, with proposed $0.048 each/$0.288 total and ceiling25 from19. The grant is **PROPOSED_NOT_APPROVED**; no runtime authorization, real counter/configuration change or provider execution. Both gates remain false, Mock default. Current Streamlit extraction still uses V1; V2 endpoint acceptance and final UI integration remain unverified.
+
+**903 tests passed**, including35 new controller tests using generic toy inputs/isolated ledgers. Historical regressions and protected source/database/ledger checks passed. See the [consolidated preflight and final application integration plan](docs/semantic_extraction_v2_live_preflight.md). Ready for owner review and separate exact live authorization only; remaining25-track cohort and E are not authorized. Native Excel compatibility remains NOT TESTED/overall PARTIAL as previously accepted.
+
+
+### Phase 5C-2R-L — actual six-request V2 verification
+
+Six owner-authorized fresh A-v2/D-v2 calls completed once, with the exact model snapshot and all strict-schema/domain checks accepted. None produced an eligible mapping. Global notice withholding, D axis specificity/omitted conflict and malformed A identifiers remain quality problems; no remediation or response repair occurred. The independent read-only state audit discloses an uppercase/lowercase applicability-metric defect while preserving recorded flags.
+
+[Actual consolidated results](docs/semantic_extraction_v2_live_results.md) and [sanitized evidence summary](docs/semantic_extraction_v2_live_summary.json) are separate from V1 pilots and the remaining25-track cohort. New cost estimate$0.030915; finalledger25/19success/6failed/0pending, known$0.127950 plus historical$0.024 held, remaining approved5=$4.848050. Scope CLOSED, both gatesfalse/Mockdefault, no further authority.903 tests passed after execution; source/database/.env and original19 rows preserved.
+
+Endpoint acceptance is demonstrated for these six wires; Streamlit still uses V1 and end-to-end V2 application integration remains pending. Recommend owner review before remaining25-track evaluation. No clinical-validation claim, commit or push. Native Excel NOT TESTED/overallPARTIAL remains disclosed.
+
+
+### Phase 5C-2R-U — V2.1 offline utility and application integration
+
+Versioned V2.1 now localizes verified notices, preserves unrelated facts, blocks recognizable axis confusion and exposes model versus independently detected conflicts. Discovery, eligibility and explicit human decisions remain separate. The current app uses the same backend as evaluation; manual recovery and all MapTo/readiness/protected workbook guards remain. Profile corrections use a complete validated JSON editor; this remains a usability limitation.
+
+941 tests passed (38 new), including actual Streamlit normal/missing/contradictory workflows and a synthetic-template downstream workbook handoff. Exposed replays of six unchanged V2 responses are policy regressions, not new model accuracy. All historical artifacts and real ledger25/19success/6failed/0pending remain unchanged; both gatesfalse/Mockdefault. General app8000/4000/$0.25/ceiling15 was not expanded to evaluation settings.
+
+[Consolidated remediation report](docs/semantic_extraction_v2_1_remediation.md), [exposed replays](docs/semantic_extraction_v2_1_replays.json) and [prospective protocol](evaluation/semantic_v2_1/protocol.json) document limits and next decisions. Fifty remaining requests were only serialized; none executed. Recommend a separately approved four-call bounded development check before remaining-cohort review. No spending, installation, commit or push. Native Excel NOT TESTED/overallPARTIAL unchanged.
+
+
+### Actual bounded V2.1 live development verification
+
+Exactly four authorized calls completed, allHTTP200/completed/exactsnapshot/schema/domainaccepted. Normal core meanings and missing states were correct, but six of seven notice details triggered global withholding; no eligible mapping resulted. Contradictory D omitted opposing Property evidence, independently detected and blocked. A returned valid bare5763-8; discovery and actual human eligibility remain separate. No post-output tuning.
+
+[Actual report](docs/semantic_extraction_v2_1_live_verification.md), [sanitized summary](docs/semantic_extraction_v2_1_live_summary.json) and [owner UI backlog](docs/ui_refinement_backlog.md) preserve results/limitations.955tests passed after execution; historical and integrity checks passed. New estimate$0.01873875; ledger29/23success/6failed/0pending, known$0.14668875+historical$0.024held, remainingapproved5=$4.82931125. ScopeCLOSED; bothgatesfalse/Mockdefault; generalappsettingsunchanged.
+
+Controller execution used the same backend as app_v2_1.py but was not a native interactive Live UI test. Hold remaining25-track evaluation for owner review; unchanged descriptive evaluation would need separate approval, with transparent failure reporting/manual recovery. UI backlog is recorded only, not implemented. No further API allowance, dependency installation, commit or push.
+
+
+### Phase6A — final human-in-the-loop workflow
+
+The current app_final.py uses raw descriptions/supporting excerpts, optional structured details and field-by-field review. Validated facts support discovery without a vocabulary whitelist; untrusted explanations cannot change scores or accept a code. Separate source-backed human investigations gate Candidate Review/acceptance/readiness. Integrity/contradiction blockers remain; source changes and even unapplied edits invalidate stale results. Manual recovery retains same-source concerns.
+
+Full978tests passed (23new), plus final23checks after display refinements;48 historical cases/nine preserved CandidateReview replays/19setup/integrity passed. Unchanged Zinc snapshots are exposed workflow tests with labeled test actions, not new model/owner outcomes. [Report/essential owner guide](docs/phase6a_final_application.md), [replays](docs/phase6a_replays.json), [two-track evaluation plan](evaluation/final_application_plan.json), [prospective Live policy](docs/phase6a_resource_proposal.json).
+
+Ledger29/23success/6failed/0pending,knownestimate$0.14668875/unknown$0.024held/remainingapproved5=$4.82931125 unchanged. Bothgatesfalse,closedgrantspreserved,noAPI/network/spending/install/commit/push. Currentgeneralapp limits unchanged; proposed two-call interactive demo and resource adapter need separate approval. Owner assessment records are empty; remaining25/E not executed. No automated-accuracy/productivity/clinical-validation claim. NativeExcel NOT TESTED/PARTIAL remains.
+
+
+### Offline public laboratory source preparation (Phase 6B-1)
+
+The additive `src/web_sources/` service prepares human-selected static HTML/manual evidence, preserves component-specific published mappings separately, and supports official local existing-code investigation. New Test Mapping and Existing Mapping Review are equally core; retaining an appropriate current code is a valid human-review outcome. Published directory codes are never gold references or independent extraction facts.
+
+External fetching is locked; only synthetic/intercepted transport was tested. Current `app_final.py` is unchanged; acquisition preview and side-by-side review UI are planned for Phase6B-2. Read [scope, security limits, actual tests and follow-up gates](docs/phase6b1_web_source_acquisition.md). No actual website compatibility or clinical validation is claimed.
+
+```bash
+.venv/bin/python -m pytest tests/test_web_sources.py tests/test_web_existing_mapping.py -q
+.venv/bin/streamlit run app_final.py
+```
+
+
+### Single-directory HTTPS readiness (Phase6B-1T)
+
+Scope is now one locally configured Laboratory Test Directory. The dedicated transport pins a validated public address, checks its connected peer before HTTP, and uses the original hostname for verified TLS. Actual employer-specific settings remain in ignored local configuration. No real DNS/website/TLS endpoint was tested, retrieval stays disabled, and no owner grant exists. The existing app and locked entry point are unchanged.
+
+```bash
+.venv/bin/python scripts/verify_directory_transport.py
+.venv/bin/python -m pytest tests/test_directory_transport.py -q
+```
+
+The first command is offline and shows no hostname/path values. See [transport readiness, limitations and separate future permission scopes](docs/phase6b1_transport_readiness.md). Phase6B-2 will retain native directory search via an Open Test Directory link and import only a deliberately selected approved detail page; manual/optional supporting sources remain available. No arbitrary-URL, automated search or crawling feature is planned.

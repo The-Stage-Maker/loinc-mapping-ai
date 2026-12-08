@@ -1,0 +1,31 @@
+{
+  "full_tests": "978 passed in69.40s",
+  "new_tests": 23,
+  "final_phase6_checks": "23 passed in 25.84s",
+  "historical_cases": 48,
+  "preserved_CandidateReview_replays": 9,
+  "original_Zinc_workflow_replays": 4,
+  "setup": 19,
+  "protected_before_status_docs": 483,
+  "ledger": {
+    "attempts": 29,
+    "success": 23,
+    "failed": 6,
+    "pending": 0,
+    "known_cost_estimate": 0.14668875,
+    "unknown_held": 0.024,
+    "remaining_approved5": 4.82931125
+  },
+  "original_freeze_pins": 94,
+  "latest_prior_execution_pins": 125,
+  "unchanged_environment_sources_database_ledger_authorizations": true,
+  "SQLite_integrity_and_FK": "PASS",
+  "both_gates_disabled": true,
+  "provider_calls": 0,
+  "final_protected_unchanged": 479,
+  "intentional_status_docs_changed": 4,
+  "exclusion_patterns": 38,
+  "actual_runtime_files_ignored_untracked": 174,
+  "new_offline_binding_pins": 134,
+  "no_secret_in_new_outputs": true
+}

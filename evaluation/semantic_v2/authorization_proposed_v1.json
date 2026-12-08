@@ -1,0 +1,66 @@
+{
+  "status": "PROPOSED_NOT_APPROVED",
+  "owner_record": null,
+  "component": "semantic-extraction-v2.0",
+  "preparation_sha256": "2f318dcaa5cc935ef92089f7a38fdd407344c928f0cead27d28ea43f212d9bf7",
+  "base_attempts": 19,
+  "ceiling": 25,
+  "per_attempt_reservation_usd": 0.048,
+  "combined_reservation_usd": 0.288,
+  "slots": [
+    {
+      "task": "A-v2",
+      "case_id": "FV2-01",
+      "track": "result",
+      "input_sha256": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+      "request_key": "1792aade391149c204d864e7f74360dbd477be64ddbbab3bff73fed989faf249",
+      "bound": 11026,
+      "previous_attempts": 19
+    },
+    {
+      "task": "D-v2",
+      "case_id": "FV2-01",
+      "track": "result",
+      "input_sha256": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+      "request_key": "a2c701cecbb3a7a42686fc8a21f91b23b7b40aef6021eb835f6b3fc3cde4e817",
+      "bound": 10130,
+      "previous_attempts": 20
+    },
+    {
+      "task": "A-v2",
+      "case_id": "FV2-02",
+      "track": "result",
+      "input_sha256": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+      "request_key": "aa764860b5c2bf6177c6778c3b00e9fdd040ae143ae5ad43263c82f951620adc",
+      "bound": 11014,
+      "previous_attempts": 21
+    },
+    {
+      "task": "D-v2",
+      "case_id": "FV2-02",
+      "track": "result",
+      "input_sha256": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+      "request_key": "b94ee963ca700a6c3a64d09ffd06ebd54666138cc5b652ca8e6f6cd85cf52ba9",
+      "bound": 10118,
+      "previous_attempts": 22
+    },
+    {
+      "task": "A-v2",
+      "case_id": "FV2-03",
+      "track": "result",
+      "input_sha256": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+      "request_key": "be891a8eee470b015d49ba0b7f6ac11d44aa654505aec1634835c155b14ad0e9",
+      "bound": 11028,
+      "previous_attempts": 23
+    },
+    {
+      "task": "D-v2",
+      "case_id": "FV2-03",
+      "track": "result",
+      "input_sha256": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+      "request_key": "3e25678a02751dfd6aec57fc4c7098a3e559d0e854c5ad1944784bf51f381040",
+      "bound": 10132,
+      "previous_attempts": 24
+    }
+  ]
+}

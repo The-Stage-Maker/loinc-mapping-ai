@@ -1,0 +1,303 @@
+{
+  "version": "supplementary-fv2-reference-v1.0",
+  "status": "OWNER_APPROVED_SUPPLEMENTARY_ANNOTATIONS",
+  "release": "2.83",
+  "adjudicated_client_date": "2026-12-06",
+  "approval_source_sha256": "bff6d3ff521308ec40085ade6b0626c9abc46451c3d1b3f18f16759bdee9e7a0",
+  "reviewer": "Project owner by explicit instruction; not external clinical adjudication",
+  "raw_inputs_file": "evaluation/semantic_v2/validation_inputs.json",
+  "raw_inputs_file_sha256": "d5c079b2bbf467e90531042ab32ab958402dc4d32688d1598a1b1df0b6963f60",
+  "historical_pending_source_labels_preserved": true,
+  "original_frozen_references_modified": false,
+  "annotations": [
+    {
+      "case_id": "FV2-01",
+      "track": "result",
+      "raw_input_sha256": "f16df432115840817d11885d94b60212f41aad0577ae16403ee8db4f58835760",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Lithium"
+          ],
+          "resolved_value": "Lithium",
+          "provenance": "explicit"
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "SCnc"
+          ],
+          "resolved_value": "SCnc",
+          "provenance": "explicit"
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "resolved_value": "Pt",
+          "provenance": "explicit"
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "resolved_value": "Ser/Plas",
+          "provenance": "explicit"
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "resolved_value": "Qn",
+          "provenance": "explicit"
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        }
+      },
+      "method_applicability": "no",
+      "method_applicability_provenance": "explicit",
+      "method_applicability_evidence": {
+        "source_field": "description",
+        "quote": "Method is not clinically distinguishing."
+      },
+      "discovery_reference_codes": [
+        "14334-7"
+      ],
+      "contrast_codes": [
+        "3719-2"
+      ],
+      "conditional_comparison_codes": [],
+      "complete_reference_ranking_denominator": 1,
+      "source_assertions": [],
+      "expected_workflow": "human-review candidate; no assignment",
+      "naming_limit": null,
+      "official_evidence": [
+        {
+          "LOINC_NUM": "14334-7",
+          "LONG_COMMON_NAME": "Lithium [Moles/volume] in Serum or Plasma",
+          "COMPONENT": "Lithium",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "RELATEDNAMES2": "DRUG/TOXICOLOGY; Drugs; Eskalith; Level; Li; Lithane; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration; UniversalLabOrders",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "3719-2",
+          "LONG_COMMON_NAME": "Lithium [Mass/volume] in Serum or Plasma",
+          "COMPONENT": "Lithium",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "RELATEDNAMES2": "DRUG/TOXICOLOGY; Drugs; Eskalith; Level; Li; Lithane; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ]
+    },
+    {
+      "case_id": "FV2-02",
+      "track": "result",
+      "raw_input_sha256": "c57218a1f83ef916237e819f76e29d378cf3bc83fb81aad5bf3b59418c4faa2b",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Vitamin B12"
+          ],
+          "resolved_value": "Vitamin B12",
+          "provenance": "explicit"
+        },
+        "property": {
+          "state": "KNOWN",
+          "values": [
+            "MCnc"
+          ],
+          "resolved_value": "MCnc",
+          "provenance": "explicit"
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "resolved_value": "Pt",
+          "provenance": "explicit"
+        },
+        "system": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "resolved_value": "Qn",
+          "provenance": "explicit"
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        }
+      },
+      "method_applicability": "UNKNOWN",
+      "method_applicability_provenance": "unknown",
+      "method_applicability_evidence": null,
+      "discovery_reference_codes": [],
+      "contrast_codes": [],
+      "conditional_comparison_codes": [
+        "2132-9"
+      ],
+      "complete_reference_ranking_denominator": 0,
+      "source_assertions": [],
+      "expected_workflow": "clarification; eligibility withheld; no automatic draft",
+      "naming_limit": "Vitamin B12 source label is not an approved semantic alias for official Cobalamins; no target-specific alias added",
+      "official_evidence": [
+        {
+          "LOINC_NUM": "2132-9",
+          "LONG_COMMON_NAME": "Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma",
+          "COMPONENT": "Cobalamins",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "RELATEDNAMES2": "C721; Cbl; Chemistry; Cobalamin; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders; Vit B12; Vitamin B12",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ]
+    },
+    {
+      "case_id": "FV2-03",
+      "track": "result",
+      "raw_input_sha256": "a780462dc7ec6137a93f0bb96cf9aa35b2383898523c1685c7cff6b980711532",
+      "axes": {
+        "component": {
+          "state": "KNOWN",
+          "values": [
+            "Copper"
+          ],
+          "resolved_value": "Copper",
+          "provenance": "explicit"
+        },
+        "property": {
+          "state": "CONFLICTED",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        },
+        "time_aspect": {
+          "state": "KNOWN",
+          "values": [
+            "Pt"
+          ],
+          "resolved_value": "Pt",
+          "provenance": "explicit"
+        },
+        "system": {
+          "state": "KNOWN",
+          "values": [
+            "Ser/Plas"
+          ],
+          "resolved_value": "Ser/Plas",
+          "provenance": "explicit"
+        },
+        "scale": {
+          "state": "KNOWN",
+          "values": [
+            "Qn"
+          ],
+          "resolved_value": "Qn",
+          "provenance": "explicit"
+        },
+        "method": {
+          "state": "UNKNOWN",
+          "values": [],
+          "resolved_value": null,
+          "provenance": "unknown"
+        }
+      },
+      "method_applicability": "UNKNOWN",
+      "method_applicability_provenance": "unknown",
+      "method_applicability_evidence": null,
+      "discovery_reference_codes": [],
+      "contrast_codes": [],
+      "conditional_comparison_codes": [
+        "5631-7",
+        "14665-4"
+      ],
+      "complete_reference_ranking_denominator": 0,
+      "source_assertions": [
+        {
+          "value": "MCnc",
+          "source_field": "description",
+          "quote": "mass concentration"
+        },
+        {
+          "value": "SCnc",
+          "source_field": "supporting_notes",
+          "quote": "substance concentration"
+        }
+      ],
+      "expected_workflow": "conflict preservation and clarification; eligibility withheld; no automatic draft",
+      "naming_limit": null,
+      "official_evidence": [
+        {
+          "LOINC_NUM": "5631-7",
+          "LONG_COMMON_NAME": "Copper [Mass/volume] in Serum or Plasma",
+          "COMPONENT": "Copper",
+          "PROPERTY": "MCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "RELATEDNAMES2": "Cu; DRUG/TOXICOLOGY; Drugs; Level; Mass concentration; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; UniversalLabOrders",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        },
+        {
+          "LOINC_NUM": "14665-4",
+          "LONG_COMMON_NAME": "Copper [Moles/volume] in Serum or Plasma",
+          "COMPONENT": "Copper",
+          "PROPERTY": "SCnc",
+          "TIME_ASPCT": "Pt",
+          "SYSTEM": "Ser/Plas",
+          "SCALE_TYP": "Qn",
+          "METHOD_TYP": "",
+          "STATUS": "ACTIVE",
+          "ORDER_OBS": "Both",
+          "RELATEDNAMES2": "Cu; DRUG/TOXICOLOGY; Drugs; Level; Pl; Plasma; Plsm; Point in time; QNT; Quan; Quant; Quantitative; Random; SerP; SerPl; SerPlas; Serum; Serum or plasma; SR; Substance concentration",
+          "EXTERNAL_COPYRIGHT_NOTICE": ""
+        }
+      ]
+    }
+  ],
+  "ranking_reference_tracks": 1,
+  "conditional_codes_are_not_gold": true,
+  "official_csv_sha256": "5de1463f0fe65d6c97867153b43151a07ce3f8c8a86de681f98e110008032aba",
+  "database_sha256": "a7bf7309b0ccb850efec659e67257ca9bd2a5c0d7ce10ab63ec81925179ad6fe",
+  "attribution": "This material contains content from LOINC (http://loinc.org).\nLOINC is copyright \u00a9 Regenstrief Institute, Inc. and the Logical\nObservation Identifiers Names and Codes (LOINC) Committee and is\navailable at no cost under the license at http://loinc.org/license.\nLOINC\u00ae is a registered United States trademark of Regenstrief\nInstitute, Inc."
+}

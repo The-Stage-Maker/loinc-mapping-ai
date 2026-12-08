@@ -1,0 +1,8 @@
+{
+  "hostname": "directory.example.org",
+  "path_prefix": "/detail/",
+  "homepage": "https://directory.example.org/",
+  "identifier_min_digits": 7,
+  "identifier_max_digits": 7,
+  "enabled": false
+}

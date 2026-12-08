@@ -1,0 +1,43 @@
+{
+  "status": "PROSPECTIVE_SOURCE_FACTS_PENDING_OWNER_ADJUDICATION_NOT_CLINICAL_GOLD",
+  "no_official_mapping_codes_assigned": true,
+  "provider_execution": false,
+  "cases": [
+    {
+      "case_id": "FV2-01",
+      "source_facts": {
+        "component": "Lithium",
+        "property": "SCnc",
+        "time_aspect": "Pt",
+        "system": "Ser/Plas",
+        "scale": "Qn",
+        "method": "UNKNOWN",
+        "method_applicability": "no"
+      }
+    },
+    {
+      "case_id": "FV2-02",
+      "source_facts": {
+        "component": "Vitamin B12",
+        "property": "MCnc",
+        "time_aspect": "Pt",
+        "system": "UNKNOWN",
+        "scale": "Qn",
+        "method": "UNKNOWN",
+        "method_applicability": "UNKNOWN"
+      }
+    },
+    {
+      "case_id": "FV2-03",
+      "source_facts": {
+        "component": "Copper",
+        "property": "CONFLICTED: MCnc versus SCnc",
+        "time_aspect": "Pt",
+        "system": "Ser/Plas",
+        "scale": "Qn",
+        "method": "UNKNOWN",
+        "method_applicability": "UNKNOWN"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "Phase6B-1 offline only; no real website compatibility claim",
+  "full_suite": {
+    "passed": 1052,
+    "seconds": 71.44
+  },
+  "focused_suite": {
+    "passed": 74,
+    "seconds": 0.33
+  },
+  "existing_baseline_tests": 978,
+  "synthetic_HTML_fixtures": 9,
+  "historical_smoke_cases": {
+    "retrieval": 19,
+    "scoring": 11,
+    "extraction": 12,
+    "candidate_review": 6
+  },
+  "archived_candidate_review_replays": 9,
+  "setup_PASS_checks": 19,
+  "database_integrity": "ok",
+  "foreign_key_violations": 0,
+  "dependency_check": "No broken requirements found",
+  "original_frozen_execution_pins": 94,
+  "preserved_final_application_pins": 134,
+  "preserved_prior_development_pins": 125,
+  "protected_baseline_files": 500,
+  "unchanged_protected_files": 496,
+  "intentional_status_document_updates": [
+    "docs/ui_refinement_backlog.md",
+    "docs/implementation_plan.md",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "unchanged_env_ledger_authorizations_sources_database_and_existing_code": true,
+  "ledger": {
+    "attempts": 29,
+    "success": 23,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.14668875,
+    "unknown_reserved_usd": 0.024,
+    "remaining_under_previously_approved_5_usd": 4.82931125
+  },
+  "both_live_gates_disabled": true,
+  "mock_default_unchanged": true,
+  "external_retrieval": "LOCKED_NO_PRODUCTION_TRANSPORT",
+  "new_network_requests": 0,
+  "new_API_calls": 0,
+  "installations": 0,
+  "remaining_cohort_or_condition_E_execution": false,
+  "sensitive_ignore_probes": 13,
+  "actual_runtime_files_ignored_untracked": 174,
+  "new_service_fixture_test_hashes": {
+    "src/web_sources/__init__.py": "776cc45a19d9250116ae0d2a51460f19d10f2392edcbcd891ed6167e12155724",
+    "src/web_sources/adapter.py": "be606e61c135e953aa0d68fee1af4c769c48093f43f409e1cf22123c4a5001aa",
+    "src/web_sources/contracts.py": "1314eb55a938ba97614b6c71ab8324893408527b9ee04034808f1b899519a13c",
+    "src/web_sources/existing_mapping.py": "ed74a015c09032ebf72df10240a865ca8a087017bf7626d9dce4aed1e9bae3f6",
+    "src/web_sources/parser.py": "91f176a2fb0ffdd2ad98eaee4f5a11572c33b4378334413b6c297a21a57fbaca",
+    "src/web_sources/retrieval.py": "7e6702e3fa473a787d425d3fa743e2022329a367be08d67dde27e1317ce0772e",
+    "tests/fixtures/web_sources/README.md": "c13b74c670e9fd577e0d493222924d2a2f00535b17400930b3d2b4ab0650e00e",
+    "tests/fixtures/web_sources/adversarial.html": "aeebb4e97e141e0927e47941d8c8ad29ce481f76e63cf3967590b03237cf6eaa",
+    "tests/fixtures/web_sources/ambiguous.html": "b69fef860ed95de4ca51e02f7d178c4701af44d196cd614f8039341013b54601",
+    "tests/fixtures/web_sources/boilerplate.html": "f775dd6071bb61599016c3f42ad4628d282827e9fc2cd8178bf367eca6fdbf34",
+    "tests/fixtures/web_sources/components.html": "ba93232554f96072862480c5f8c52678bc6fbadc922357cae05235b3730774a7",
+    "tests/fixtures/web_sources/contradictory.html": "7314317330db3cbc16e0ee9a88b14e10d608e07dbaa6763938b9d9eb72151ab6",
+    "tests/fixtures/web_sources/existing.html": "2618d6adf1cd88b52d5167719eedb601f4085ed1ee0c7ed856f6192ab7fc98d8",
+    "tests/fixtures/web_sources/leakage.html": "e44041f87ce23085b4b5a5bb45fd7495bfcd74df5293250a22bc85ea44221e9e",
+    "tests/fixtures/web_sources/missing.html": "0611f9ba63a13b41d265acad62f8f104401da8a481dc420c3c89d81b54e809a9",
+    "tests/fixtures/web_sources/normal.html": "e7f0414af326ecbaef6f0a1107f9d04318605fc22cb7fec70bf0e91e3867101f",
+    "tests/test_web_existing_mapping.py": "7d1b9e9b0b80f43506509d31845d19dc03d0e4a52fc10f4ab7fb28ce8f2e7ceb",
+    "tests/test_web_sources.py": "76c7d06bfbf0ff7b2d26b0cb12f2072d72c80ab485c541b599dd4686a50d762f"
+  }
+}

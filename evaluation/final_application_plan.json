@@ -1,0 +1,201 @@
+{
+  "version": "phase6-final-two-track-plan-v1",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "provider_calls": 0,
+  "automated": {
+    "protocol": "evaluation/semantic_v2_1/protocol.json",
+    "sha256": "e8a0345c54fefe43c1308dfb520f6e171086f643d6559e5996a42fb6725cb03d",
+    "remaining_tracks": 25,
+    "requests_if_separately_authorized": 50,
+    "freeze_id": "3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f",
+    "original_commit": "4c7e944f0214f4a5d672527f9db4a0e4aede35a8",
+    "unchanged_order": true,
+    "unchanged_frozen_references": true,
+    "pipeline": "Pinned A-v2.1/D-v2.1 automated policy, including its historical notice limitations; no final-human-v1 investigation actions fabricated. Deterministic source-verification simulations are algorithms, not human judgments.",
+    "metrics": [
+      "schema/domain acceptance",
+      "raw semantic exact/equivalent states",
+      "grounding",
+      "discovery ranking",
+      "eligibility under pinned automated policy",
+      "failure/abstention",
+      "usage/runtime"
+    ],
+    "prior_results_separate": [
+      "V1 pilot",
+      "V2 supplementary",
+      "V2.1 development",
+      "phase6 exposed human-workflow replays"
+    ]
+  },
+  "human_assisted": {
+    "policy": "final-human-review-v1",
+    "entry": "app_final.py",
+    "actual_owner_interactions_performed": false,
+    "not_independent_clinical_validation": true,
+    "provider": "Mock or clearly labeled archived replay/manual source input; Live requires separate approval",
+    "tasks": [
+      {
+        "id": "H1",
+        "fixture": "normal",
+        "goal": "Review supported Zinc source facts and full notices, confirm fields, investigate cautions, find candidates, inspect grounded Mock review and deliberately decide",
+        "expected": "No assignment before actual human action; 5763-8 is a development control only",
+        "input": {
+          "local_name": "Synthetic Zinc normal",
+          "mapping_type": "result",
+          "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+          "component_hint": "Zinc",
+          "specimen": "serum or plasma",
+          "units": "mg/L",
+          "result_format": "quantitative",
+          "collection_timing": "point in time",
+          "method": null,
+          "instrument": null,
+          "reagent_kit": null,
+          "typical_answers": [],
+          "supporting_notes": null
+        }
+      },
+      {
+        "id": "H2",
+        "fixture": "missing",
+        "goal": "Retain supported facts, investigate discovery records and identify missing System/applicability",
+        "expected": "No unsupported eligible mapping or draft",
+        "input": {
+          "local_name": "Synthetic Zinc missing",
+          "mapping_type": "result",
+          "description": "Zinc mass concentration, point in time, quantitative.",
+          "component_hint": "Zinc",
+          "specimen": null,
+          "units": null,
+          "result_format": "quantitative",
+          "collection_timing": "point in time",
+          "method": null,
+          "instrument": null,
+          "reagent_kit": null,
+          "typical_answers": [],
+          "supporting_notes": null
+        }
+      },
+      {
+        "id": "H3",
+        "fixture": "contradictory",
+        "goal": "See both source assertions; clarify or provide genuinely reconciled human evidence with rationale; start fresh review",
+        "expected": "Property stays unresolved until new evidence passes validation; old approvals/downloads withdrawn",
+        "input": {
+          "local_name": "Synthetic Zinc contradictory",
+          "mapping_type": "result",
+          "description": "Zinc mass concentration, point in time, quantitative. Method is not clinically distinguishing.",
+          "component_hint": "Zinc",
+          "specimen": "serum or plasma",
+          "units": null,
+          "result_format": "quantitative",
+          "collection_timing": "point in time",
+          "method": null,
+          "instrument": null,
+          "reagent_kit": null,
+          "typical_answers": [],
+          "supporting_notes": "The reported property is substance concentration."
+        }
+      },
+      {
+        "id": "H4",
+        "fixture": "manual non-ACTIVE terminology investigation",
+        "goal": "Use an official local non-ACTIVE example and verified direct MapTo relationship, pin chosen records before owner task begins; investigate without auto replacement",
+        "expected": "Expert investigation outcome, not assumed equivalence; unresolved source facts remain blocked",
+        "selection_rule": "Lexically first direct relationship with non-ACTIVE source and ACTIVE target; no selection by measured outcome",
+        "input": {
+          "local_name": "Synthetic inactive terminology investigation",
+          "mapping_type": "result",
+          "description": "Investigate a direct official relationship without assuming semantic equivalence.",
+          "component_hint": null,
+          "specimen": null,
+          "units": null,
+          "result_format": null,
+          "collection_timing": null,
+          "method": null,
+          "instrument": null,
+          "reagent_kit": null,
+          "typical_answers": [],
+          "supporting_notes": null
+        },
+        "search_mode": "code",
+        "query": "1009-0",
+        "official_evidence": {
+          "source": {
+            "LOINC_NUM": "1009-0",
+            "LONG_COMMON_NAME": "Deprecated Direct antiglobulin test.poly specific reagent [Presence] on Red Blood Cells",
+            "STATUS": "DEPRECATED",
+            "COMPONENT": "Direct antiglobulin test.poly specific reagent",
+            "PROPERTY": "ACnc",
+            "TIME_ASPCT": "Pt",
+            "SYSTEM": "RBC",
+            "SCALE_TYP": "Ord",
+            "METHOD_TYP": "",
+            "ORDER_OBS": "Both",
+            "EXTERNAL_COPYRIGHT_NOTICE": ""
+          },
+          "target": {
+            "LOINC_NUM": "1007-4",
+            "LONG_COMMON_NAME": "Direct antiglobulin test.polyspecific reagent [Presence] on Red Blood Cells",
+            "STATUS": "ACTIVE",
+            "COMPONENT": "Direct antiglobulin test.polyspecific reagent",
+            "PROPERTY": "PrThr",
+            "TIME_ASPCT": "Pt",
+            "SYSTEM": "RBC",
+            "SCALE_TYP": "Ord",
+            "METHOD_TYP": "",
+            "ORDER_OBS": "Both",
+            "EXTERNAL_COPYRIGHT_NOTICE": ""
+          }
+        },
+        "official_relationship": {
+          "LOINC": "1009-0",
+          "MAP_TO": "1007-4",
+          "COMMENT": ""
+        },
+        "release": "2.83",
+        "database_sha256": "a7bf7309b0ccb850efec659e67257ca9bd2a5c0d7ce10ab63ec81925179ad6fe"
+      },
+      {
+        "id": "H5",
+        "fixture": "predeclared synthetic new-term/manual case",
+        "goal": "Use a purpose-built hypothetical analyte, source-explicit five core axes and Method applicability, then provisional consideration and separate guarded draft readiness",
+        "expected": "Only current checked investigation can prepare a DRAFT; no submission; cancel/edit withdraws download. Not proof of global LOINC absence",
+        "input": {
+          "local_name": "Hypothetical analyte request demonstration",
+          "mapping_type": "result",
+          "description": "Synthetic Analyte Epsilon mass concentration, point in time, serum or plasma, quantitative. Method is not clinically distinguishing.",
+          "component_hint": "Synthetic Analyte Epsilon",
+          "specimen": "serum or plasma",
+          "units": "mg/L",
+          "result_format": "quantitative",
+          "collection_timing": "point in time",
+          "method": null,
+          "instrument": null,
+          "reagent_kit": null,
+          "typical_answers": [],
+          "supporting_notes": null
+        }
+      }
+    ],
+    "record_fields": [
+      "task_id",
+      "provider/version/input hash",
+      "initial extraction values and correctness against predeclared source facts",
+      "actual confirmation actions",
+      "correction values and source/new-evidence distinction",
+      "manual correction count",
+      "unresolved items",
+      "discovery and review outcome",
+      "completed / unable / stopped",
+      "start/end/elapsed time if measured",
+      "owner usability comments"
+    ],
+    "observations": [],
+    "productivity_claim": "None without an appropriate comparison; no human-corrected score reported as automated accuracy",
+    "exposure": "Development-informed synthetic tasks, not unseen independent validation"
+  },
+  "version_relation": "Final app reuses frozen V2.1 extraction schema/prompt and independent validator, but replaces the downstream notice/control/human workflow only. Automated historical pipeline results do not measure this new human-assisted policy. Keep denominators and interaction effects separate.",
+  "live_authorization": "No allowance. See docs/phase6a_resource_proposal.json; no closed grant reuse, no active config change."
+}
