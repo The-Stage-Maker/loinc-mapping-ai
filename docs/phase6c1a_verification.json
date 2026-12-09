@@ -1,0 +1,67 @@
+{
+  "scope": "Phase6C-1A offline final Live integration readiness",
+  "full_tests": {
+    "passed": 1224,
+    "seconds": 202.3
+  },
+  "starting_baseline": 1194,
+  "new_tests": 30,
+  "new_actual_Streamlit_AppTests": 5,
+  "new_service_provider_tests": 25,
+  "historical_development_cases": {
+    "retrieval": 19,
+    "scoring": 11,
+    "extraction": 12,
+    "review": 6
+  },
+  "archived_CandidateReview_replays": 9,
+  "setup_PASS": 19,
+  "SQLite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "dependency_check": "PASS",
+  "protected_baseline_files": 549,
+  "unchanged_protected_files": 545,
+  "intentional_status_document_changes": [
+    "docs/ui_refinement_backlog.md",
+    "docs/implementation_plan.md",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "old_pins_verified": {
+    "evaluation/freezes/3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f/manifest.json": 94,
+    "evaluation/final_application_binding.json": 134,
+    "evaluation/semantic_v2_1/development_preparation.json": 125,
+    "docs/phase6b1_verification.json": 18,
+    "docs/phase6b1_transport_verification.json": 7,
+    "docs/phase6b2_application_binding.json": 165,
+    "docs/phase6b3_application_binding.json": 170
+  },
+  "runtime_code_pins": 177,
+  "new_application_binding_pins": 179,
+  "both_live_gates_disabled": true,
+  "Mock_default": true,
+  "key_presence_verified_without_disclosure": true,
+  "global_configuration_and_real_ledger_hashes_unchanged": true,
+  "no_real_grants": true,
+  "directory_enabled": false,
+  "actual_external_requests": 0,
+  "new_spending": 0,
+  "ledger": {
+    "attempts": 29,
+    "success": 23,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.14668875,
+    "unknown_held_usd": 0.024,
+    "total_accounted_usd": 0.17068875,
+    "remaining_under_approved_5_usd": 4.82931125
+  },
+  "sensitive_ignore_probes": 19,
+  "actual_runtime_files_ignored_untracked": 175,
+  "private_configuration_and_credential_public_scan": "PASS (values withheld)",
+  "historical_source_database_frozen_evaluation_captures": "UNCHANGED",
+  "remaining_cohort_Condition_E_execution": false,
+  "remote_API_success_model_accuracy_clinical_productivity_claims": "NOT_MEASURED",
+  "browser_visual_usability_owner_review": "PENDING",
+  "installations_commits_pushes": 0
+}

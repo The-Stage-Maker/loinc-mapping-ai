@@ -1,6 +1,8 @@
 # Implementation plan and acceptance tracker
 
-Current milestone: **Phase6B-3 bounded final polish completed offline; owner review pending.** Current entry app_polished.py. No semantic-policy or authorization change. See [root cause and completion report](phase6b3_final_polish.md).
+Current milestone: **Phase6D separately versioned workflow simplification implemented offline; owner product assessment pending.** Entry `app_capstone.py`, condition `capstone-workflow-v1`. Source provision → automatic provisional analysis/search → deliberate decision-level review; no routine per-axis confirmation or informational-note investigation forms. Both gatesfalse, ledger30, no active authority. See [consolidated report](phase6d_workflow_simplification.md).
+
+Historical milestone: Phase6B-3 reviewed/checkpoint committed and pushed per owner. Historical entry `app_polished.py` remains unchanged; see [polish report](phase6b3_final_polish.md).
 
 Historical milestone (December7): **Phase6B-2 offline source-aware UI implementation and automated verification complete; owner usability review pending.** Current entry `app_workspace.py`; four actual stages and equal New Test Mapping / Existing Mapping Review. Real import/Live AI remain disabled, no grant. See [consolidated report](phase6b2_ui_refinement.md). Historical milestone records below remain preserved.
 
@@ -1315,3 +1317,57 @@ Actual1194tests passed in177.91s (1172baseline+22new;13classification/servicecas
 All540preexistingprotectedfilesmatchedbeforeintentionalstatusdocs; originalfrozen/policy/executionpins andPhase6B2binding preserved. Ledger29/23success/6failed/0pending,known$0.14668875+unknown$0.024held,remainingapproved5$4.82931125 unchanged. Bothgatesfalse/Mockdefault/directorydisabled/norealgrant. Source/database/oldresultsunchanged. No remainingcohort/E/network/API/spending/install/commit/push. SystemcoveragegapremainsUNKNOWN; no clinical/model/productivityimprovementclaim. NativeExcelNOTTESTED/PARTIAL preserved/no spreadsheettest.
 
 Next: owneroptionalclarityspotcheck; separatelyauthorizewebsitepolicyreviewbeforeonepagefeasibility, andseparateLiveAIintegration/resourcebindings. Remainingfundsarenotpermission. Stop. See phase6b3_final_polish.md/phase6b3_candidate_audit.json/phase6b3_verification.json/phase6b3_application_binding.json.
+
+
+## Phase6C-1A decision log — December 8, 2026
+
+- Reuse V2.1 extraction and catalog Candidate Review V2 with the existing shared transport/validators/accounting; avoid the legacy settings downcast through a task-local versioned adapter. Global settings, prompts, scoring, retrieval, System rules and eligibility remain unchanged.
+- Preserve historical entry points and bindings. New application `app_live_ready.py` / `final-ui-live-v1` is a separate condition, not an evaluated historical condition. Existing source/receipt/quotation, notice review, human decisions, MapTo and workbook safeguards are reused.
+- Prospective scopes: same pinned snapshot/low reasoning; extraction16k/8k and$0.048, review45k/8k and$0.06975; combined$0.11775, cumulative31, cap$5. Neither scope is active. Exact expiring single-use local permissions, separate transfer consents and a successful known-usage parent prevent implicit review authority/repeats. No permission issuer or real grant added.
+- Pending plain-language copy incorporated without transport activation. Arbitrary manual evidence can reach the prepared Live boundary; failures require explicit manual recovery, never hidden Demo substitution.
+- Acceptance: 1,224 tests passed in202.30s, including thirty new intercepted/offline tests and five actual Streamlit AppTests; 48 historical development cases, nine archived replays and19 setup checks passed. Full suite and historical/integrity/exclusion results in [verification](phase6c1a_verification.json). Real ledger29/23success/6failed/0pending, both gatesfalse; no network/spending or evaluation execution.
+- Next gate: owner offline usability review, then a separately approved exact one-request synthetic extraction. Inspect actual outcome before preparing any separately approved eligible-catalog review. Remaining25-case A/D and Condition E still require separate protocols/authority; human-assisted outcomes must not be reported as automated accuracy.
+
+
+## Phase6C-1B-P preflight — December 8, 2026
+
+Owner accepted Phase6C-1A offline integration. Exact approved synthetic extraction content checks PASS: canonical duplicate0, conservative bound11,386/16,000, output8,000, reservation$0.048, effective extraction attempt ceiling30. Actual owner UI receipt is not yet supplied; final permission binding and separate execution approval remain pending. No active grant, consent, gate change, ledger write or network execution. Historical29attempts and$0.024unknown hold remain intact. See [consolidated preflight and minimal owner steps](phase6c1b_extraction_preflight.md). Candidate Review remains unauthorized.
+
+
+## Phase6C-1B-E execution and closure — December 8, 2026
+
+Owner executed exactly one source-bound Live extraction from the actual session. Read-only ledger/diagnostics confirm attempt30 success, HTTP200/completed, pinned model,1966input/654output/0cached/168reasoning tokens,5.450187875s and$0.0044175estimated cost. Totals30/24success/6failed/0pending; known$0.15110625 plus historical$0.024hold, remaining$4.82489375. Both gatesfalse and extraction grant archived; no Candidate Review authority. Schema/domain/evidence checks record complete/no findings; raw profile remains session-only and could not be independently re-inspected through unavailable browser access. Owner-reported six explicit/unreviewed readings and Unknown Method agree semantically with the development control; not final evaluation accuracy or clinical validation. Actual quote/prose reinspection remains limited pending existing audit JSON. See [execution report and minimal human-review actions](phase6c1b_live_extraction_results.md). No application/evaluation changes or additional calls.
+
+
+## Phase6D policy and milestone decisions — December8,2026
+
+- Reproduced historical Unknown comparison from absent axis confirmation tokens; preserve prior behavior/bindings. New policy uses validated machine evidence provisionally, retaining provenance/unknowns/inferences/conflicts and unchanged semantic weights/rules. Final acceptance is a separately bound actual user decision-level attestation; no historical per-axis tokens fabricated.
+- Two actual workspaces and one analysis action. Automatic field/component/scope source receipts, two bounded local searches per track and deterministic grounded explanations. Conservative existing notice disposition reused; full unrecognized/global concerns still block inappropriate acceptance.
+- Existing mapping assessed separately from independent evidence; supported retention valid, current code excluded from alternatives. Protected new-term readiness/MapTo/writer reused with honest decision-level companion provenance.
+- Optional corrections recompute locally and preserve original extraction; pending/source/decision edits withdraw stale results/attestation/downloads. No early Unknown clinical profile or repeated available one-use action.
+- Paired synthetic AppTests recorded36historical actions versus7newDemo actions; different external-consent requirements disclosed. No time/productivity or independent evaluation claim. Verification in phase6d_verification.json.
+- Prepared new-condition exact single-use extraction adapter only; no real authority. At30attempts, a later approved extraction can occupy31 under existing16k/8k/$0.048 bounds. A conditional model review at32 would require a safe separately versioned provisional catalog and explicit new ceiling approval; deterministic explanations use no review request. Frozen remaining cohort/E remains unexecuted.
+- Next: essential owner judgment of usefulness/ease, then separately approved exact Live verification scope; no further broad UI/model expansion. DeadlineDecember18.
+
+
+Phase6D final verification:1,269tests passed in242.03s;45new tests,48historical development cases,9archived replay executions,19setup checks, DB integrity/foreign keys and historical bindings PASS. The real30-attempt ledger, closed attempt30authorization, both disabled gates, source/database/evaluation hashes and ignored sensitive paths are verified. Report/binding/verification artifacts complete; owner product assessment pending. No external execution, spending, commits or pushes.
+
+
+Phase6D release-blocking Demo-loader fix: replaced widget-key deletion with explicit sample widget assignments. Reproduced stale-client submission and exact owner error;23targeted/affected tests PASS (23.06s), including2new client-update regressions. Browser host unavailable/native access timed out; actual browser verification not claimed. Historical full-suite/bindings retained; latest fix binding is docs/phase6d_demo_fix_binding.json. Ledger30 and both disabled gates unchanged. Owner review pending.
+
+
+Phase6D system-wide professional communication standard: AGENTS/PROJECT_SPEC now require laboratory-professional language, visible material limitations and separation of primary guidance, optional evidence and developer diagnostics. Shared src/capstone/presentation.py replaces raw comparison/rejection/readiness messages and internal decision/provider output across the final workflow.46targeted/affected tests PASS in30.55s, including23presentation contracts. Services, eligibility and safety remain unchanged; only the Live binding dependency list adds the presentation module. No real calls/authority/ledger changes. See phase6d_communication_standard.md and the separate communication binding/verification. Owner review pending.
+
+
+Phase6D terminology/scope verification:79targeted/affected tests PASS in45.38s, including33new cases. Reviewed full-notation display preserves modifiers;93791-2 Time remains UNKNOWN with actual difference explained instead of a missing-data demand. Existing scope control relabeled, requested/intended use displayed, scope-validated draft units prefill corrected. Actual native Chrome Demo verification PASS for2345-7 and93791-2; no human decision or API request. ORDER_OBS still has no retrieval/ranking/eligibility preference; proposed soft tie-break requires separate approval. Both shared-current-code/last-summary/name-only/panel limitations documented. Both gatesfalse, ledger30/24success/6failed/0pending and$0.024hold unchanged. See phase6d_terminology_and_scope_verification.md, phase6d_scope_binding.json and phase6d_scope_verification.json. Stop for owner review.
+
+
+## Phase6D final scope-aware ranking — December 8, 2026
+
+Offline implementation COMPLETE; owner review PENDING. New entry `app_capstone_scope.py`, condition `capstone-scope-workflow-v2`, ranking `scope-suitable-tiebreak-v1`. The 194 parent pins/historical conditions stay unchanged. Full suitability, points and coverage precede non-excluding intended-use alignment, then original lexical rank/code. Unknown/unsupported intended use is preserved; no scoring, clinical-rule, eligibility or retrieval change and no retrieval-coverage improvement claim. Proposal ordering applies before the leading-five display, with remaining suitable candidates accessible. Fresh exact-selected verification reuses the decision guard and binds the full original analysis; new-term investigation keeps the full report/MapTo.
+
+Both now requires explicit separate current Order and Result codes; each has its own comparison, decision, attestation and draft state. Both decision summaries remain visible; editing one decision retains the other current track. Source/interpretation edits conservatively stale downstream state. Neither current code enters independent extraction. Both name-only discovery remains labeled Result-only; comprehensive panel/multi-component support is deferred.
+
+Verification: **100 targeted/affected tests PASS in57.36s**, including21new tests and79historical affected tests. Actual local Chrome sample-load/immediate-analysis/current-code-field checks PASS; final human decision not performed. Both decision retention and contrasting metadata/cutoff ordering are automated checks. Full suite and frozen evaluation were not rerun. Real ledger30/24success/6failed/0pending, known$0.15110625 plus historical$0.024hold and both disabled gates preserved; no grants/network/API/spending/dependencies/commits/pushes.
+
+Decision rationale: additive bound product condition preserves historical reproducibility; selection uses exact verification without falsifying raw ranks. Equally aligned categories share a preference; unaligned values preserve their relative order. Remaining suitable candidates are available rather than excluded by metadata. Reuse existing track-scoped services to correct the two Both gaps. See [complete report](phase6d_scope_prioritization.md), [binding](phase6d_scope_prioritization_binding.json), [actual verification](phase6d_scope_prioritization_verification.json). Stop for owner product review; no further implementation or Live execution authorized.

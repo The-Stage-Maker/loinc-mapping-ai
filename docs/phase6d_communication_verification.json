@@ -1,0 +1,35 @@
+{
+  "revision": "professional-communication-1",
+  "targeted_affected_tests": {
+    "passed": 46,
+    "seconds": 30.55
+  },
+  "new_presentation_contract_tests": 23,
+  "full_suite_rerun": false,
+  "primary_supporting_diagnostics_separation": "AppTest assertions PASS",
+  "all_four_comparison_states_preserved": true,
+  "historical_179_pins_unchanged": true,
+  "prior_fix_pins_changed": [
+    "src/capstone/ui.py",
+    "src/capstone/live.py",
+    "tests/test_capstone_app.py"
+  ],
+  "live_manifest_only_change": true,
+  "new_binding_pins": 192,
+  "ledger": {
+    "attempts": 30,
+    "success": 24,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.15110625,
+    "historical_hold_usd": 0.024,
+    "remaining_under_5_usd": 4.82489375
+  },
+  "ledger_env_original_sources_database_hashes": "UNCHANGED",
+  "both_live_gates_disabled": true,
+  "active_grants": false,
+  "semantic_scoring_models_prompts_frozen_evaluation": "UNCHANGED",
+  "network_requests_spending_installations_commits_pushes": 0,
+  "actual_browser_visual_accessibility_assessment": "NOT_PERFORMED",
+  "private_value_scan": "PASS values withheld"
+}

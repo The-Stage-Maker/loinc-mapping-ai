@@ -1,0 +1,57 @@
+{
+  "revision": "terminology-scope-display-1",
+  "targeted_affected_tests": {
+    "passed": 79,
+    "seconds": 45.38
+  },
+  "new_terminology_scope_tests": 33,
+  "full_suite_rerun": false,
+  "official_local_records_raw_CSV_cross_checked": 8,
+  "historical_179_pins": "UNCHANGED",
+  "existing_changed_bound_files": [
+    "src/capstone/ui.py",
+    "src/capstone/presentation.py",
+    "tests/test_professional_presentation.py"
+  ],
+  "new_binding_pins": 194,
+  "scope_affects_profiles_track_contexts_decisions_drafts": true,
+  "scope_directly_changes_retrieval_or_ranking": false,
+  "ORDER_OBS_affects_retrieval_ranking_eligibility": false,
+  "ORDER_OBS_alignment_display": true,
+  "reported_93791_2_time_state": "UNKNOWN",
+  "reported_93791_2_score": 82,
+  "reported_93791_2_eligible": false,
+  "new_term_units_prefill": "existing scope validator now restricts literal prefill to selected track",
+  "both_existing_code_input": "one shared code only; limitation reported",
+  "both_decision_summary": "last summary only; histories independent",
+  "both_name_only_search": "result-track only; limitation reported",
+  "ledger": {
+    "attempts": 30,
+    "success": 24,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.15110625,
+    "historical_hold_usd": 0.024,
+    "remaining_under_5_usd": 4.82489375
+  },
+  "ledger_env_official_sources_database_hashes": "UNCHANGED",
+  "both_live_gates_disabled": true,
+  "active_grants": false,
+  "actual_browser": {
+    "method": "native Chrome accessibility inspection of existing local application",
+    "Demo_load_and_analyze": "PASS; inputs and Result scope visibly populated",
+    "recommended_2345_7": "PASS;92points, expanded notation, intended use and requested-scope alignment",
+    "unresolved_93791_2": "PASS;82points, single-point versus study-mean explanation, no missing-information demand",
+    "final_decision": "not performed; attestation unchecked and record action disabled",
+    "Both_and_draft_browser_coverage": "NOT_PERFORMED; automated test coverage only",
+    "scope_label_refresh_guard": "client-update regression tested; not an additional native browser observation"
+  },
+  "external_requests_API_spending_dependencies_commits_pushes": 0,
+  "web_documentation_retrieval": "NOT_PERFORMED per owner restriction; local official records and supplied glosses used",
+  "decisions_without_further_guidance": [
+    "exact whole-value display glosses and linked fallback",
+    "metadata alignment display only",
+    "scope-validated literal draft units prefill",
+    "one-time explicit widget synchronization for scope label refresh"
+  ]
+}

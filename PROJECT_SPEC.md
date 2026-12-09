@@ -819,3 +819,20 @@ loinc-mapping-copilot/
 5.	작업이 끝나면 Codex가 제공하는 next prompt를 사용해 계속 진행합니다.
 6.	한 번에 전체 앱을 만들라고 하지 말고, 테스트가 통과하는 작은 단계로 진행합니다.
 
+
+============================================================
+24. PERMANENT PROFESSIONAL COMMUNICATION REQUIREMENT
+============================================================
+
+## Professional user communication standard
+- Write every user-facing feature for laboratory terminology mapping professionals, not software developers. Explain what the result means, why it matters and what action is needed. LOINC terminology is appropriate; software implementation terminology is not.
+- Keep recommendations, meaningful differences, material uncertainty/incompatibility and safety limitations visible in the primary workflow. Never soften UNKNOWN into compatibility or hide a confirmed conflict.
+- Use the shared professional presentation helpers to explain actual validated facts and comparison outcomes. Never directly render raw internal comparison, validation, eligibility or readiness messages in the primary interface. No case-specific scripted clinical explanations.
+- Use optional supporting details for original source quotations and expanded comparisons. Keep rule IDs/descriptions, alias tables, JSON, fingerprints, provider metadata and implementation details exclusively in Advanced Diagnostics. Generated internal decision summaries are not professional explanations.
+- Audit all affected screens and add presentation-contract tests for supported/current/alternative candidates, unknowns, contradictions, failures and new-term preparation whenever user-facing features change. Test semantic distinctions and safety information as well as absence of developer-language leaks. This standard applies to all new user-facing work; preserve historical reproducibility.
+
+- Expand reviewed official LOINC notations into readable descriptions while preserving the complete raw value/modifiers; use official local resources or authoritative documentation, and link unexplained values rather than guessing. Show requested scope, official intended use and their alignment without implying unimplemented scope-based ranking. Distinguish absent source evidence, contradictions, confirmed incompatibility and relationships the system cannot establish despite both values being present. Request clarification only when additional information could meaningfully change the decision; never ask users to re-enter information solely to compensate for a comparison limitation.
+
+
+## Approved final-product intended-use ranking refinement
+For capstone-scope-workflow-v2 only, scope-suitable-tiebreak-v1 orders fully suitable candidates by unchanged semantic points and compared-axis coverage before preferring Order/Both for Order or Observation/Both for Result. ORDER_OBS alone never excludes a candidate or establishes a hard conflict; missing/unsupported values remain unchanged. This supersedes the original intended-use hard-conflict suggestion in Section 10. Preserve historical evaluation conditions and reports. Both uses independent current-code inputs, comparisons and human decisions. This ranking-only refinement makes no retrieval-coverage claim. See docs/phase6d_scope_prioritization.md.

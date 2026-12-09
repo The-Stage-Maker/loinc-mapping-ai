@@ -1,0 +1,207 @@
+{
+  "purpose": "Synthetic actual AppTest interaction accounting; not measured owner usability/productivity",
+  "case": "Same synthetic Glucose source, Existing Mapping Review,2345-7,Result",
+  "counting_unit": "one filled text field, changed selector, checkbox action, navigation or button activation; evidence reading/time not quantified",
+  "excluded": "operator permission preparation/mode setup, default Result scope, optional exception controls, browser actions and internal operations",
+  "historical": {
+    "actions": [
+      {
+        "kind": "selection",
+        "label": "objective"
+      },
+      {
+        "kind": "text_entry",
+        "label": "code"
+      },
+      {
+        "kind": "text_entry",
+        "label": "name"
+      },
+      {
+        "kind": "text_entry",
+        "label": "directory"
+      },
+      {
+        "kind": "confirmation",
+        "label": "independent"
+      },
+      {
+        "kind": "confirmation",
+        "label": "scope_checked"
+      },
+      {
+        "kind": "text_entry",
+        "label": "source rationale"
+      },
+      {
+        "kind": "action",
+        "label": "confirm sources"
+      },
+      {
+        "kind": "confirmation",
+        "label": "external transfer consent"
+      },
+      {
+        "kind": "action",
+        "label": "analyze"
+      },
+      {
+        "kind": "confirmation",
+        "label": "Checked Component"
+      },
+      {
+        "kind": "confirmation",
+        "label": "Checked Property"
+      },
+      {
+        "kind": "confirmation",
+        "label": "Checked Time"
+      },
+      {
+        "kind": "confirmation",
+        "label": "Checked System"
+      },
+      {
+        "kind": "confirmation",
+        "label": "Checked Scale"
+      },
+      {
+        "kind": "confirmation",
+        "label": "Checked Method applicability"
+      },
+      {
+        "kind": "investigation_control",
+        "label": "citation"
+      },
+      {
+        "kind": "investigation_control",
+        "label": "finding"
+      },
+      {
+        "kind": "text_entry",
+        "label": "investigation rationale"
+      },
+      {
+        "kind": "confirmation",
+        "label": "investigation attestation"
+      },
+      {
+        "kind": "investigation_control",
+        "label": "record investigation"
+      },
+      {
+        "kind": "investigation_control",
+        "label": "citation"
+      },
+      {
+        "kind": "investigation_control",
+        "label": "finding"
+      },
+      {
+        "kind": "text_entry",
+        "label": "investigation rationale"
+      },
+      {
+        "kind": "confirmation",
+        "label": "investigation attestation"
+      },
+      {
+        "kind": "investigation_control",
+        "label": "record investigation"
+      },
+      {
+        "kind": "navigation",
+        "label": "Compare"
+      },
+      {
+        "kind": "text_entry",
+        "label": "search keywords"
+      },
+      {
+        "kind": "action",
+        "label": "find"
+      },
+      {
+        "kind": "navigation",
+        "label": "Decision"
+      },
+      {
+        "kind": "selection",
+        "label": "current mapping"
+      },
+      {
+        "kind": "selection",
+        "label": "outcome"
+      },
+      {
+        "kind": "selection",
+        "label": "selected code"
+      },
+      {
+        "kind": "confirmation",
+        "label": "final acceptance"
+      },
+      {
+        "kind": "text_entry",
+        "label": "decision rationale"
+      },
+      {
+        "kind": "action",
+        "label": "record decision"
+      }
+    ],
+    "counts": {
+      "selection": 4,
+      "text_entry": 8,
+      "confirmation": 12,
+      "action": 4,
+      "investigation_control": 6,
+      "navigation": 2
+    },
+    "total": 36,
+    "investigation_forms": 2
+  },
+  "capstone_Demo": {
+    "actions": [
+      {
+        "kind": "selection",
+        "label": "objective"
+      },
+      {
+        "kind": "text_entry",
+        "label": "name"
+      },
+      {
+        "kind": "text_entry",
+        "label": "code"
+      },
+      {
+        "kind": "text_entry",
+        "label": "directory"
+      },
+      {
+        "kind": "action",
+        "label": "analyze and find"
+      },
+      {
+        "kind": "confirmation",
+        "label": "decision-level review"
+      },
+      {
+        "kind": "action",
+        "label": "record decision"
+      }
+    ],
+    "counts": {
+      "selection": 1,
+      "text_entry": 3,
+      "action": 2,
+      "confirmation": 1
+    },
+    "total": 7,
+    "investigation_forms": 0
+  },
+  "external_consent": "Historical intercepted Live path includes1; capstone Demo needs0. A future Live path requires separate consent; not measured here.",
+  "repeated_source_entry": 0,
+  "times_or_productivity_gains": "NOT_MEASURED"
+}

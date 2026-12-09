@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "condition": "capstone-scope-workflow-v2",
+  "ranking_policy": "scope-suitable-tiebreak-v1",
+  "targeted_affected_tests": {
+    "passed": 100,
+    "seconds": 57.36,
+    "new_tests": 21,
+    "historical_affected_tests": 79
+  },
+  "full_suite_rerun": false,
+  "historical_pins_verified": {
+    "evaluation/freezes/3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f/manifest.json": 94,
+    "evaluation/final_application_binding.json": 134,
+    "evaluation/semantic_v2_1/development_preparation.json": 125,
+    "docs/phase6b1_verification.json": 18,
+    "docs/phase6b1_transport_verification.json": 7,
+    "docs/phase6b2_application_binding.json": 165,
+    "docs/phase6b3_application_binding.json": 170,
+    "docs/phase6c1a_application_binding.json": 179,
+    "docs/phase6d_scope_binding.json": 194
+  },
+  "new_runtime_pins": 200,
+  "new_binding_pins_including_tests": 202,
+  "raw_reports_lexical_ranks_scores_eligibility_unchanged": true,
+  "both_current_code_fields": "independent Order and Result",
+  "both_decision_summaries": "both visible; track-local changes retain the other current decision",
+  "original_snapshot_files": 571,
+  "data_runtime_ledger_env_original_source_hashes": "UNCHANGED",
+  "intentional_status_document_changes": [
+    "docs/ui_refinement_backlog.md",
+    "docs/implementation_plan.md",
+    ".DS_Store",
+    "PROJECT_SPEC.md",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "ledger": {
+    "attempts": 30,
+    "success": 24,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.15110625,
+    "historical_hold_usd": 0.024,
+    "remaining_under_5_usd": 4.82489375
+  },
+  "both_live_gates_disabled": true,
+  "active_AI_or_retrieval_grants": false,
+  "private_value_scan": "PASS; values withheld",
+  "ignore_probes": 16,
+  "existing_runtime_files_ignored_untracked": 182,
+  "actual_Chrome": {
+    "local_new_app": "127.0.0.1:8503",
+    "sample_load_visible_inputs": "PASS",
+    "immediate_analysis": "PASS: 2345-7 ACTIVE 92points 5/6; scope alignment explained",
+    "final_decision": "unchecked attestation; record disabled; no human action fabricated",
+    "Both_separate_current_code_fields": "PASS",
+    "Both_decision_summaries_and_contrast_ordering": "automated tests only; not native browser assertions"
+  },
+  "synthetic_cutoff_check": "six equally suitable candidates; aligned sixth enters leading five; all six remain selectable; actual guarded decision tested",
+  "protected_draft": "full report and MapTo used; TEMP synthetic workbook generation, fresh download check and invalidation PASS",
+  "SDK_test": "intercepted fake client and TEMP ledger only; exact gates and one-use attempt31 preserved",
+  "frozen_evaluation_execution": false,
+  "retrieval_coverage_improvement_claimed": false,
+  "API_external_retrieval_spending_dependencies_commits_pushes": 0,
+  "remaining_limitations": [
+    "bounded retrieval",
+    "Both name-only discovery remains Result-only and is labeled",
+    "comprehensive multi-component/panel support deferred",
+    "native Excel NOT TESTED; overall PARTIAL",
+    "new condition not independently evaluated or Live tested"
+  ],
+  "owner_review": "PENDING"
+}

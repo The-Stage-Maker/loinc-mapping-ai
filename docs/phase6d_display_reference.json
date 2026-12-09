@@ -1,0 +1,145 @@
+{
+  "purpose": "Reviewed display reference; not a semantic compatibility catalog or independent evaluation",
+  "configured_release": "2.83",
+  "local_database_sha256": "a7bf7309b0ccb850efec659e67257ca9bd2a5c0d7ce10ab63ec81925179ad6fe",
+  "local_official_evidence": [
+    {
+      "LOINC_NUM": "18505-8",
+      "LONG_COMMON_NAME": "R-R interval (Mean value during study) by EKG",
+      "COMPONENT": "RR interval",
+      "PROPERTY": "Time",
+      "TIME_ASPCT": "Stdy^mean",
+      "SYSTEM": "Heart",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "EKG",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Observation"
+    },
+    {
+      "LOINC_NUM": "93791-2",
+      "LONG_COMMON_NAME": "Glucose [Mass/volume] mean in Serum or Plasma",
+      "COMPONENT": "Glucose",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Stdy^mean",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Both"
+    },
+    {
+      "LOINC_NUM": "2345-7",
+      "LONG_COMMON_NAME": "Glucose [Mass/volume] in Serum or Plasma",
+      "COMPONENT": "Glucose",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Both"
+    },
+    {
+      "LOINC_NUM": "103633-4",
+      "LONG_COMMON_NAME": "Chlamydia trachomatis and Neisseria gonorrhoeae and Trichomonas vaginalis [Presence] in Genital fluid by NAA with probe detection",
+      "COMPONENT": "Chlamydia trachomatis & Neisseria gonorrhoeae & Trichomonas vaginalis",
+      "PROPERTY": "PrThr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Genital fld",
+      "SCALE_TYP": "Ord",
+      "METHOD_TYP": "Probe.amp.tar",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Order"
+    },
+    {
+      "LOINC_NUM": "10-9",
+      "LONG_COMMON_NAME": "Amdinocillin [Susceptibility] by Serum bactericidal titer",
+      "COMPONENT": "Amdinocillin",
+      "PROPERTY": "Titr",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Isolate+Ser",
+      "SCALE_TYP": "SemiQn",
+      "METHOD_TYP": "SBT",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Observation"
+    },
+    {
+      "LOINC_NUM": "100197-3",
+      "LONG_COMMON_NAME": "Exercise activity and pain severity panel",
+      "COMPONENT": "Exercise activity & pain severity panel",
+      "PROPERTY": "-",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "^Patient",
+      "SCALE_TYP": "-",
+      "METHOD_TYP": "",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Subset"
+    },
+    {
+      "LOINC_NUM": "102108-8",
+      "LONG_COMMON_NAME": "Glycerate [Moles/volume] in Urine by Gas chromatography-mass spectrometry",
+      "COMPONENT": "Glycerate",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Urine",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "GC-MS",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": ""
+    },
+    {
+      "LOINC_NUM": "2951-2",
+      "LONG_COMMON_NAME": "Sodium [Moles/volume] in Serum or Plasma",
+      "COMPONENT": "Sodium",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Both"
+    }
+  ],
+  "ORDER_OBS_counts": {
+    "": 15240,
+    "Both": 56304,
+    "Observation": 34517,
+    "Order": 5466,
+    "Subset": 878
+  },
+  "display_glosses": {
+    "property": {
+      "MCnc": "mass concentration",
+      "SCnc": "substance concentration"
+    },
+    "time_aspect": {
+      "Pt": "Point in time",
+      "Stdy^mean": "Mean over a study period",
+      "point in time": "Single-point measurement"
+    },
+    "system": {
+      "Ser/Plas": "serum or plasma",
+      "Ser": "serum",
+      "Plas": "plasma"
+    },
+    "scale": {
+      "Qn": "quantitative",
+      "Ord": "ordinal",
+      "Nom": "nominal"
+    }
+  },
+  "source_basis": {
+    "Stdy^mean": "Official Loinc.csv term18505-8 explicitly states Mean value during study;93791-2 shares exact Time notation. Rendered using the owner-requested study-period wording. No new time-compatibility rule.",
+    "existing_common_glosses": "Owner-supplied expansions and pre-existing reviewed display vocabulary; preserved alongside exact official release values. The local release confirms these raw values; it does not itself supply a complete abbreviation dictionary.",
+    "ORDER_OBS": "Official column/raw values verified locally. Order/Observation/Both display alignment follows the owner-specified intended-use meanings; Subset and unfamiliar/missing values receive no inferred use.",
+    "unavailable_document_review": "No website requests; full current official guide/ORDER_OBS policy text was not available in the five downloaded files and was not represented as newly verified online guidance."
+  },
+  "official_reference_links_not_fetched": [
+    "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term",
+    "https://loinc.org/kb/users-guide/major-parts-of-a-loinc-term/time",
+    "https://loinc.org/18505-8/",
+    "https://loinc.org/93791-2/"
+  ],
+  "unknown_notation_policy": "Preserve whole raw string and meaningful delimiters; use linked official term definition; no automatic modifier decomposition.",
+  "raw_csv_cross_check": "PASS for all8 referenced official records; source read only"
+}

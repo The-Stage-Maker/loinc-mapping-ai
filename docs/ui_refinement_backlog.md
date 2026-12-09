@@ -52,3 +52,23 @@ Remaining: owner subjective usability judgment; separately authorized websitepol
 Owner-reported Zinc usability issues addressed without redesign: suitable alternatives use existing full eligibility and exclude current code from display; unresolved compatibility is separate from pending considerations and confirmed conflicts. Policy/points/eligibility unchanged. Directory/manual entry visible; current code near objective; evidence review controls only when evidence exists; row-local checks/plain labels/full literal evidence; no duplicate unchanged values; separate Unknown/Conflicted/applicability wording; current case/status across stages. Component changes clear obsolete selections. Historical6B2 preserved; new entry app_polished.py.
 
 Remaining: owner optional clarity spot-check, System-relationship policy review if desired, separately authorized website permission/feasibility and LiveAI integration. No new semantic rule, model experiment or real retrieval. See phase6b3_final_polish.md; do not ask owner to rerun technical regressions.
+
+
+## December 8 — Phase6C-1A bounded copy and execution readiness
+
+Owner-requested plain-language source labels/instructions, optional insert labeling, unavailable-import message and Advanced Diagnostics disclosure applied in the new `app_live_ready.py` condition. Historical entry points are preserved. Demo remains default; no website or Live AI activation. Actual AppTests verify the requested wording and deliberate separate extraction/review controls. See [readiness report](phase6c1a_live_integration_readiness.md). Owner visual/usability judgment remains pending; no broader redesign or new semantic policy.
+
+
+## Phase6C-1B-E owner observation — December 8, 2026
+
+Before Live analysis, the manual-review placeholder displays Unknown characteristics and a misleading ready-to-compare status. Future bounded UX correction should distinguish "Not analyzed / awaiting Live extraction" from completed extraction and from deliberately initiated manual review, without suppressing genuine unknown evidence or changing scoring/eligibility. Owner-reported concern recorded only; no bound UI/application changes during the single-request verification. Test confirmations must not be presented as owner review.
+
+
+## Phase6D product correction — December8,2026
+
+New app_capstone.py condition removes routine source essays, per-axis confirmation and informational-note investigation forms before useful comparison. New automatic source/provisional/decision-level policy is explicit and separately bound; old apps unchanged. Two workspaces, automatic bounded discovery/grounded deterministic explanation, current mapping retention/conflict/uncertainty and protected draft flow. No pre-analysis Unknown profile; pending corrections withdraw results; consumed exact Live authority disables the action. Owner usefulness judgment remains pending, not inferred from automated control counts. No real permissions or external execution; see phase6d_workflow_simplification.md for bounded component parser/notice/capture limitations.
+
+
+## Phase6D final scope-aware ranking disposition — December 8, 2026
+
+Implemented in separately bound app_capstone_scope.py: semantic-first non-excluding intended-use tie-break, professional scope explanation, leading suitable candidates with optional additional suitable terms, separate Both current-code fields and both decision summaries. Track-local decision changes retain the other track; source/interpretation changes withdraw stale decisions/downloads. All safety/clinical rules unchanged.100targeted/affected tests and actual local Chrome Demo/field verification PASS; owner usefulness review remains pending. Both name-only discovery remains Result-only (labeled); comprehensive multi-component/panel support deferred beyond capstone. Live/directory access remains disabled. See phase6d_scope_prioritization.md.
