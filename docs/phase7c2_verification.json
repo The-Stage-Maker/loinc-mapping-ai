@@ -1,0 +1,46 @@
+{
+  "condition": "capstone-evidence-lanes-v4",
+  "plan_binding": "78b89d51ad6fb1b2cc22b8abc9cea2bc8b154f56b6238842081d8a3938cf8ef1",
+  "AD_stage_binding": "e37a286df8c240a3de1338320e46a2fa8d7f52d5d5dd63b87aa9b9b61ba61f6e",
+  "plan_pins_verified": 232,
+  "application_pins_unchanged": 223,
+  "original_frozen_execution_pins": 94,
+  "new_distinct_tests_passed": 25,
+  "affected_regressions_passed": 28,
+  "historical_fixture_failures": [
+    {
+      "test": "test_tampering_with_notice_disposition_or_source_invalidates_context",
+      "reason": "Pinned replay helper requires exactly31 real rows; actual ledger correctly has32. Historical code unchanged."
+    }
+  ],
+  "test_runs": {
+    "new_suite_before_final_metric_only_changes": "24 passed in31.89s",
+    "final_affected_metric_tests": "2 passed in1.59s",
+    "data_hash_and_metrics": "3 passed in0.84s",
+    "evidence_policy": "20 passed;1 archival-ledger fixture failed;6 deselected in12.84s",
+    "scope_ranking": "8 passed;40 deselected in6.44s"
+  },
+  "full_suite_run": false,
+  "synthetic_intercepted_full_schedule": {
+    "requests": 55,
+    "D_contexts": 25,
+    "reviews": 5,
+    "rejected_review_with_D_preserved": 1,
+    "ledger": "TEMP ONLY; no actual API execution"
+  },
+  "actual_ledger": {
+    "attempts": 32,
+    "successful": 26,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_usd": 0.16262625,
+    "historical_unknown_hold": 0.024,
+    "remaining_approved_usd": 4.81337375,
+    "byte_unchanged": true
+  },
+  "live_gates_disabled": true,
+  "active_evaluation_grants": 0,
+  "actual_API_calls": 0,
+  "historical_protected_hashes_unchanged": 283,
+  "matched_BC": "Historical subset aggregation only; no retrieval/scoring rerun"
+}

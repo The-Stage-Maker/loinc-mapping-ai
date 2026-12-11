@@ -1,0 +1,58 @@
+{
+  "condition": "capstone-evidence-lanes-v4",
+  "policy": "evidence-notice-lanes-v1",
+  "offline_only": true,
+  "targeted_tests": {
+    "passed": 117,
+    "seconds": 69.07,
+    "new_cases": 27,
+    "affected_regressions": 90
+  },
+  "full_suite_or_frozen_evaluation": false,
+  "historical_parent_pins_preserved": 210,
+  "new_runtime_pins": 221,
+  "binding_pins_total": 223,
+  "archive_replays": 11,
+  "actual31_before": {
+    "score": 0,
+    "coverage": 0,
+    "catalog": null
+  },
+  "actual31_corrected_OFFLINE_REPLAY": {
+    "score": 92,
+    "coverage": 5,
+    "code": "2345-7",
+    "valid_advisory_catalog": true,
+    "final_approval_blocked": true,
+    "human_confirmations_manufactured": false,
+    "raw_response_unchanged": true,
+    "new_owner_receipt_claimed": false
+  },
+  "future_review_preflight": {
+    "input_bound": 21548,
+    "input_max": 45000,
+    "output_max": 8000,
+    "reservation_max_usd": 0.06975,
+    "authorized": false
+  },
+  "ledger": {
+    "attempts": 31,
+    "success": 25,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.156522,
+    "historical_hold_usd": 0.024,
+    "remaining_usd": 4.819478
+  },
+  "gates_false": true,
+  "attempt32_authorized": false,
+  "official_sources_database_env_original_archives": "UNCHANGED",
+  "Chrome": {
+    "local_offline_replay_8505": "PASS",
+    "current2345_7_92points5of6": "PASS",
+    "facts_visible_approval_separately_blocked": "PASS",
+    "review_button_disabled_consent_unchecked": "PASS",
+    "original_owner_Live_session_8504": "NOT_MODIFIED"
+  },
+  "external_requests_spending_installations_commits_pushes": 0
+}

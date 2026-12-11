@@ -1,0 +1,105 @@
+{
+  "definitions": {
+    "primary_words": "Whitespace-separated words in AppTest professional_text, excluding collapsed section contents and diagnostics; includes section labels and comparison table.",
+    "duplicate_text_blocks": "Exact repeated nonempty text/markdown/info/caption/warning blocks in primary content, excluding diagnostics and all expanders.",
+    "actions": "Control actions, not reading time; final attestation and Record remain deliberate."
+  },
+  "cases": {
+    "supported_new_mapping": {
+      "before": {
+        "primary_words": 343,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 1,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      },
+      "after": {
+        "primary_words": 229,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      }
+    },
+    "existing_mapping_retention": {
+      "before": {
+        "primary_words": 464,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 1,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      },
+      "after": {
+        "primary_words": 264,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      }
+    },
+    "contradiction": {
+      "before": {
+        "primary_words": 322,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      },
+      "after": {
+        "primary_words": 151,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      }
+    },
+    "unresolved_material_concern": {
+      "before": {
+        "primary_words": 510,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      },
+      "after": {
+        "primary_words": 253,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      }
+    },
+    "chloride_UI_observation_reconstruction_NOT_raw83": {
+      "before": {
+        "primary_words": 446,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 1,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      },
+      "after": {
+        "primary_words": 263,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      }
+    },
+    "unchanged_Demo": {
+      "before": {
+        "primary_words": 479,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 1,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 3
+      },
+      "after": {
+        "primary_words": 263,
+        "duplicate_text_blocks": 0,
+        "mapping_code_selectors": 0,
+        "mandatory_axis_confirmations": 0,
+        "matched_fact_explanations_repeated_outside_table": 0
+      }
+    }
+  }
+}

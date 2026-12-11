@@ -1,0 +1,88 @@
+{
+  "condition": "capstone-source-resolution-v5",
+  "date": "2026-12-10",
+  "application_binding": "badce24c22c2498fa3aacb67931350035898c7348951e1dfcd54eb4ad8f22365",
+  "pins_verified": 234,
+  "historical_snapshot_files_unchanged": 530,
+  "parent_final_v4_pins_unchanged": 223,
+  "ledger": {
+    "attempts": 82,
+    "successful": 74,
+    "failed": 8,
+    "pending": 0,
+    "rows_byte_value_unchanged": true,
+    "unknown_usage_holds_usd": 0.072
+  },
+  "both_live_gates_disabled": true,
+  "environment_and_original_sources_database_unchanged": true,
+  "frozen_evaluation_artifacts_unchanged": true,
+  "predeclared_cases_sha256": "ac1dddd9f09f3a71a3b4c78d6da353ebfa050ef6e2fdc3b3ce49d834d7080691",
+  "official_records_verified_before_expected_code_tests": [
+    {
+      "LOINC_NUM": "2823-3",
+      "COMPONENT": "Potassium",
+      "PROPERTY": "SCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Both"
+    },
+    {
+      "LOINC_NUM": "3094-0",
+      "COMPONENT": "Urea nitrogen",
+      "PROPERTY": "MCnc",
+      "TIME_ASPCT": "Pt",
+      "SYSTEM": "Ser/Plas",
+      "SCALE_TYP": "Qn",
+      "METHOD_TYP": "",
+      "STATUS": "ACTIVE",
+      "ORDER_OBS": "Both"
+    }
+  ],
+  "automated_checks": {
+    "unique_passed": 85,
+    "full_suite_run": false,
+    "affected_group": {
+      "passed": 62,
+      "initial_failed": 1,
+      "seconds": 42.91,
+      "failure": "Missing response fixture import in newly added protected-draft test; corrected and rerun successfully."
+    },
+    "followup": {
+      "passed": 21,
+      "deselected": 7,
+      "seconds": 10.15,
+      "scope": "Corrected new protected-draft test plus20 original notice safety regressions"
+    },
+    "final_ui_wording_rechecks": {
+      "passed": 2,
+      "seconds": 3.18
+    },
+    "new_tamper_check": {
+      "passed": 1,
+      "seconds": 1.64
+    },
+    "no_policy_change_check": {
+      "passed": 1,
+      "scope": "All six fresh cases have exact unchanged final-v4 scoring/current-code reports and retrieval queries",
+      "seconds": 6.98
+    }
+  },
+  "browser": {
+    "chrome_local_tab_opened": true,
+    "url": "http://127.0.0.1:8510",
+    "workflow_interaction_verified": false,
+    "limitations": [
+      "CUA browser host unavailable and native window query failed",
+      "Chrome Apple Events JavaScript disabled",
+      "macOS denied osascript assistive access"
+    ],
+    "browser_security_settings_changed": false,
+    "owner_mapping_approval_simulated": false
+  },
+  "new_api_calls": 0,
+  "new_spending_usd": 0,
+  "commits_or_pushes": false
+}

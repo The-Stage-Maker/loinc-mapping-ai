@@ -1,0 +1,510 @@
+{
+  "version": "phase8a-development-interactions-v1",
+  "fresh_cases_predeclared": "docs/phase8a_development_cases.json",
+  "cases": [
+    {
+      "case": "UX8-01",
+      "comparison": "Same supplied synthetic evidence and exact saved fixture response; intercepted provider; no AI request",
+      "paths": {
+        "before_final_v4": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            },
+            {
+              "kind": "decision_confirmation",
+              "action": "AUTOMATED TEST final source/outcome/notice review"
+            },
+            {
+              "kind": "button",
+              "action": "Record AUTOMATED TEST decision"
+            }
+          ],
+          "observed_actions": 5,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": 0,
+          "acceptance_available": true,
+          "automated_test_decision_completed": true,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        },
+        "after_source_resolution_v5": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            },
+            {
+              "kind": "decision_confirmation",
+              "action": "AUTOMATED TEST final source/outcome/notice review"
+            },
+            {
+              "kind": "button",
+              "action": "Record AUTOMATED TEST decision"
+            }
+          ],
+          "observed_actions": 5,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": 0,
+          "acceptance_available": true,
+          "automated_test_decision_completed": true,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        }
+      }
+    },
+    {
+      "case": "UX8-02",
+      "comparison": "Same supplied synthetic evidence and exact saved fixture response; intercepted provider; no AI request",
+      "paths": {
+        "before_final_v4": {
+          "actions": [
+            {
+              "kind": "selection",
+              "action": "Select existing mapping review"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Current code"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 5,
+          "text_entries": 3,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": false,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        },
+        "after_source_resolution_v5": {
+          "actions": [
+            {
+              "kind": "selection",
+              "action": "Select existing mapping review"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Current code"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            },
+            {
+              "kind": "decision_confirmation",
+              "action": "AUTOMATED TEST final source/outcome/notice review"
+            },
+            {
+              "kind": "button",
+              "action": "Record AUTOMATED TEST decision"
+            }
+          ],
+          "observed_actions": 7,
+          "text_entries": 3,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": 0,
+          "acceptance_available": true,
+          "automated_test_decision_completed": true,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        }
+      }
+    },
+    {
+      "case": "UX8-03",
+      "comparison": "Same supplied synthetic evidence and exact saved fixture response; intercepted provider; no AI request",
+      "paths": {
+        "before_final_v4": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 3,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": false,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        },
+        "after_source_resolution_v5": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 3,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        }
+      }
+    },
+    {
+      "case": "UX8-04",
+      "comparison": "Same supplied synthetic evidence and exact saved fixture response; intercepted provider; no AI request",
+      "paths": {
+        "before_final_v4": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 3,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": false,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        },
+        "after_source_resolution_v5": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 3,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        }
+      }
+    },
+    {
+      "case": "UX8-05",
+      "comparison": "Same supplied synthetic evidence and exact saved fixture response; intercepted provider; no AI request",
+      "paths": {
+        "before_final_v4": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 3,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": false,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        },
+        "after_source_resolution_v5": {
+          "actions": [
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            },
+            {
+              "kind": "decision_confirmation",
+              "action": "AUTOMATED TEST final source/outcome/notice review"
+            },
+            {
+              "kind": "button",
+              "action": "Record AUTOMATED TEST decision"
+            }
+          ],
+          "observed_actions": 5,
+          "text_entries": 2,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": 0,
+          "acceptance_available": true,
+          "automated_test_decision_completed": true,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        }
+      }
+    },
+    {
+      "case": "UX8-06",
+      "comparison": "Same supplied synthetic evidence and exact saved fixture response; intercepted provider; no AI request",
+      "paths": {
+        "before_final_v4": {
+          "actions": [
+            {
+              "kind": "selection",
+              "action": "Select existing mapping review"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Current code"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 5,
+          "text_entries": 3,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": false,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        },
+        "after_source_resolution_v5": {
+          "actions": [
+            {
+              "kind": "selection",
+              "action": "Select existing mapping review"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Current code"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Test name"
+            },
+            {
+              "kind": "text_entry",
+              "action": "Laboratory evidence (once)"
+            },
+            {
+              "kind": "button",
+              "action": "Analyze and find codes"
+            }
+          ],
+          "observed_actions": 5,
+          "text_entries": 3,
+          "repeated_evidence_entries": 0,
+          "per_axis_confirmations": 0,
+          "mandatory_separate_notice_forms": null,
+          "acceptance_available": false,
+          "automated_test_decision_completed": false,
+          "clarification_or_investigation_record_available": true,
+          "human_clinical_approval": false,
+          "completion_time_measured": false
+        }
+      }
+    }
+  ],
+  "archived_development_replays": [
+    {
+      "case": "DEV21-normal",
+      "request_key": "fd22b0478daff7247e0b5f9a8152d09d6375bf84d18279bc0660fa02161dd293",
+      "status": "OFFLINE DEVELOPMENT REPLAY; no new Live success",
+      "before_approval_blocked": true,
+      "after_additional_investigation_required": false,
+      "after_eligible_codes": [
+        "5763-8"
+      ],
+      "after_points": [
+        92.0
+      ],
+      "after_missing_information": [],
+      "after_independent_findings": [],
+      "automatic_notice_closures": 0,
+      "final_review_notice_opportunities": 2
+    },
+    {
+      "case": "DEV21-normal",
+      "request_key": "eaf47458889162cd8ff24fe611e66e5088cd07e4ae39f1b4bef9ffe620b70cca",
+      "status": "OFFLINE DEVELOPMENT REPLAY; no new Live success",
+      "before_approval_blocked": true,
+      "after_additional_investigation_required": false,
+      "after_eligible_codes": [
+        "5763-8"
+      ],
+      "after_points": [
+        92.0
+      ],
+      "after_missing_information": [],
+      "after_independent_findings": [],
+      "automatic_notice_closures": 0,
+      "final_review_notice_opportunities": 2
+    },
+    {
+      "case": "DEV21-missing",
+      "request_key": "dfcda33a005f741f29eed6c82c397a92da55f75d1f0db141a8c727f2a60c6c2d",
+      "status": "OFFLINE DEVELOPMENT REPLAY; no new Live success",
+      "before_approval_blocked": true,
+      "after_additional_investigation_required": true,
+      "after_eligible_codes": [],
+      "after_points": [],
+      "after_missing_information": [
+        "system",
+        "method applicability (clinically distinguishing or not)"
+      ],
+      "after_independent_findings": [],
+      "automatic_notice_closures": 0,
+      "final_review_notice_opportunities": 0
+    },
+    {
+      "case": "DEV21-contradictory",
+      "request_key": "f59bca1555c6d8dfd7808c787d6e3755a215db097457b91696c13fca510d9dd1",
+      "status": "OFFLINE DEVELOPMENT REPLAY; no new Live success",
+      "before_approval_blocked": true,
+      "after_additional_investigation_required": true,
+      "after_eligible_codes": [],
+      "after_points": [],
+      "after_missing_information": [
+        "property"
+      ],
+      "after_independent_findings": [
+        {
+          "axis": "property",
+          "rule": "CONSISTENCY.INPUT",
+          "stage": "evidence",
+          "blocking": true
+        },
+        {
+          "axis": "property",
+          "rule": "CONSISTENCY.ASSERTION",
+          "stage": "evidence",
+          "blocking": true
+        }
+      ],
+      "automatic_notice_closures": 0,
+      "final_review_notice_opportunities": 0
+    },
+    {
+      "case": "actual-attempt31",
+      "status": "Verified original source/response/ledger prefix; OFFLINE DEVELOPMENT REPLAY",
+      "recommended_code": "2345-7",
+      "points": 92.0,
+      "coverage": 5,
+      "decision_available_subject_to_actual_final_review": true,
+      "automatic_notice_closures": 0,
+      "human_notice_judgment_required": true,
+      "new_live_extraction": false
+    }
+  ],
+  "real_world_productivity_measured": false
+}

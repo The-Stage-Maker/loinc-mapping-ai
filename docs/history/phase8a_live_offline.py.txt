@@ -1,0 +1,9 @@
+"""No historical authority may execute this new offline-only application condition."""
+class Runtime:
+    def __init__(self,*args,**kwargs):pass
+    def check(self,*args,**kwargs):raise ValueError('New condition has no Live authorization')
+    def provider(self,*args,**kwargs):raise ValueError('New condition is offline only')
+    def review_provider(self,*args,**kwargs):raise ValueError('New condition is offline only')
+
+def plan(*args,**kwargs):raise ValueError('Live execution is not authorized for this condition')
+def review_plan(*args,**kwargs):raise ValueError('Live review is not authorized for this condition')

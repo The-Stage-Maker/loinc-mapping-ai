@@ -1,0 +1,96 @@
+{
+  "version": "phase8a-predeclared-development-v1",
+  "purpose": "Fresh synthetic development regressions; NOT independent evaluation. Declared before test execution. Expected codes require read-only official record verification, not an extraction instruction.",
+  "cases": [
+    {
+      "id": "UX8-01",
+      "input": "Synthetic development test. Component is Potassium. Property is substance concentration. Timing is point in time. Specimen is serum or plasma. Scale is quantitative. Method is unspecified. Method is explicitly not clinically distinguishing.",
+      "workflow": "new",
+      "scope": "result",
+      "current_code": null,
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "detail": null
+        }
+      ],
+      "expected": "Source/selected-comparison proof clears typed caution; deliberate final decision available; no routine axis confirmations."
+    },
+    {
+      "id": "UX8-02",
+      "input": "Synthetic development test. Component is Urea nitrogen. Property is mass concentration. Timing is point in time. Specimen is serum or plasma. Scale is quantitative. Method is unspecified. Method is explicitly not clinically distinguishing.",
+      "workflow": "existing",
+      "scope": "result",
+      "current_code": "3094-0",
+      "notices": [
+        {
+          "code": "method_identity_unspecified",
+          "axis": "method",
+          "detail": "Method identity remains unknown; examine whether a named technique is needed."
+        }
+      ],
+      "expected": "Retaining a suitable current code is allowed only after actual final source/notice review; reuse displayed evidence, no routine written rationale."
+    },
+    {
+      "id": "UX8-03",
+      "input": "Synthetic development test. Component is Potassium. Property is substance concentration. Timing is point in time. Specimen is unspecified. Scale is quantitative. Method is unspecified. Method is explicitly not clinically distinguishing.",
+      "workflow": "new",
+      "scope": "result",
+      "current_code": null,
+      "notices": [
+        {
+          "code": "unresolved_value",
+          "axis": "system",
+          "detail": "The specimen is not established."
+        }
+      ],
+      "expected": "System remains unknown; no acceptance or new-term shortcut; focused request for specimen."
+    },
+    {
+      "id": "UX8-04",
+      "input": "Synthetic development test. Component is Urea nitrogen. Property is mass concentration. Property is substance concentration. Timing is point in time. Specimen is serum or plasma. Scale is quantitative. Method is unspecified. Method is explicitly not clinically distinguishing.",
+      "workflow": "new",
+      "scope": "result",
+      "current_code": null,
+      "notices": [
+        {
+          "code": "material_contradiction",
+          "axis": "property",
+          "detail": "Opposing quantity descriptions require investigation."
+        }
+      ],
+      "expected": "Independent contradiction blocks acceptance; no acknowledgement can clear it; unaffected characteristics retained."
+    },
+    {
+      "id": "UX8-05",
+      "input": "Synthetic development test. Component is Potassium. Property is substance concentration. Timing is point in time. Specimen is serum or plasma. Scale is quantitative. Method is unspecified. Method is explicitly not clinically distinguishing.",
+      "workflow": "new",
+      "scope": "result",
+      "current_code": null,
+      "notices": [
+        {
+          "code": "preserve_specimen_scope",
+          "axis": "system",
+          "detail": "Specimen is serum or plasma."
+        }
+      ],
+      "expected": "Complete detail is identical to validated source assertion; selected official comparison satisfies constraint; automatic proof closure, no extra task."
+    },
+    {
+      "id": "UX8-06",
+      "input": "Synthetic development test. Component is Urea nitrogen. Property is mass concentration. Timing is point in time. Specimen is serum or plasma. Scale is quantitative. Method is unspecified. Method is explicitly not clinically distinguishing.",
+      "workflow": "existing",
+      "scope": "result",
+      "current_code": "3094-0",
+      "notices": [
+        {
+          "code": "unclassified",
+          "axis": "method",
+          "detail": "A specimen-processing dependency requires technical investigation."
+        }
+      ],
+      "expected": "No automatic closure; focused source-backed human investigation required, meaningful rationale for exceptional disposition; unresolved state remains blocked."
+    }
+  ]
+}

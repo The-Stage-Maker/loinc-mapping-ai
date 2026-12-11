@@ -1,0 +1,306 @@
+{
+  "policy": "evidence-notice-lanes-v1",
+  "provider_calls": 0,
+  "historical_results_overwritten": false,
+  "cases": [
+    {
+      "case": "actual-attempt31",
+      "source_sha256": "30ffffcc0afcd0753007192c68df068ea75d05715cb705f4f119271df26a6a47",
+      "compatibility_projection_only": false,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [
+        {
+          "code": "2345-7",
+          "points": 92.0,
+          "coverage": 5
+        }
+      ],
+      "approval_blocked": true,
+      "review_context_prepared": true,
+      "method_applicability": "no",
+      "raw_unchanged": true
+    },
+    {
+      "case": "DEV21-normal/A-v2.1",
+      "source_sha256": "41fda762d18a596bb054f1255fe19afeeedf419755b30741a84841653f2f8eba",
+      "compatibility_projection_only": false,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [
+        {
+          "code": "5763-8",
+          "points": 92.0,
+          "coverage": 5
+        }
+      ],
+      "approval_blocked": true,
+      "review_context_prepared": true,
+      "method_applicability": "no",
+      "raw_unchanged": true
+    },
+    {
+      "case": "DEV21-normal/D-v2.1",
+      "source_sha256": "3a1bbcf38a5903eb8f6bf6a3a2bee1dd3ad86a8f4af8ef7fb039827dc22212a8",
+      "compatibility_projection_only": false,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [
+        {
+          "code": "5763-8",
+          "points": 92.0,
+          "coverage": 5
+        }
+      ],
+      "approval_blocked": true,
+      "review_context_prepared": true,
+      "method_applicability": "no",
+      "raw_unchanged": true
+    },
+    {
+      "case": "DEV21-missing/D-v2.1",
+      "source_sha256": "c6475288ccb0368005eae7ba0f351d33a0da0ecd0c2d1b285251298067f9781e",
+      "compatibility_projection_only": false,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "unknown",
+      "raw_unchanged": true
+    },
+    {
+      "case": "DEV21-contradictory/D-v2.1",
+      "source_sha256": "5dd11c385c988cf14baf88576fc68c2463dadfca36fc40707737abff3e478359",
+      "compatibility_projection_only": false,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [],
+      "Phase6A_independent_withheld_axes": [
+        "property"
+      ],
+      "corrected_positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [
+        "CONSISTENCY.INPUT",
+        "CONSISTENCY.ASSERTION"
+      ],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "no",
+      "raw_unchanged": true
+    },
+    {
+      "case": "FV2-01/A-v2",
+      "source_sha256": "24138945cbfed996759c8a1a6418aec11244b1e5347f381d1b5f85ad6efdf1a2",
+      "compatibility_projection_only": true,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [
+        {
+          "code": "14334-7",
+          "points": 92.0,
+          "coverage": 5
+        }
+      ],
+      "approval_blocked": true,
+      "review_context_prepared": true,
+      "method_applicability": "no",
+      "raw_unchanged": true
+    },
+    {
+      "case": "FV2-01/D-v2",
+      "source_sha256": "43b535c91f5f1e4f2c611dc07cfc0b70d12a058026b861993d82552cf1c3ca18",
+      "compatibility_projection_only": true,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "Phase6A_independent_withheld_axes": [
+        "component",
+        "property"
+      ],
+      "corrected_positive_axes": [
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [
+        "AXIS.COMPONENT_CATEGORY",
+        "AXIS.PROPERTY_UNDERSPECIFIED"
+      ],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "no",
+      "raw_unchanged": true
+    },
+    {
+      "case": "FV2-02/A-v2",
+      "source_sha256": "a4a5329e905347187217419949d7662d8cded27b06616486f80481f77f940063",
+      "compatibility_projection_only": true,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "unknown",
+      "raw_unchanged": true
+    },
+    {
+      "case": "FV2-02/D-v2",
+      "source_sha256": "1c7d13af966dc0bf161a10a8aab4e4bf1f9f1a74b187326138ff483efe1223e2",
+      "compatibility_projection_only": true,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "Phase6A_independent_withheld_axes": [],
+      "corrected_positive_axes": [
+        "component",
+        "property",
+        "time_aspect",
+        "scale"
+      ],
+      "corrected_findings": [],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "unknown",
+      "raw_unchanged": true
+    },
+    {
+      "case": "FV2-03/A-v2",
+      "source_sha256": "38227af511525d10b0975dce6e0e3e3a08ba73e12077996d573171a0d2f0b672",
+      "compatibility_projection_only": true,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "Phase6A_independent_withheld_axes": [
+        "property"
+      ],
+      "corrected_positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [
+        "CONSISTENCY.INPUT",
+        "CONSISTENCY.ASSERTION",
+        "CONFLICT.UNRESOLVED"
+      ],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "unknown",
+      "raw_unchanged": true
+    },
+    {
+      "case": "FV2-03/D-v2",
+      "source_sha256": "425076567306ea388618bd52f143a1209fac1ea1fe8f824f004a515e09a82bfd",
+      "compatibility_projection_only": true,
+      "mode": "OFFLINE_EXPOSED_REPLAY_NOT_LIVE_NOT_INDEPENDENT",
+      "historical6D_positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "Phase6A_independent_withheld_axes": [
+        "property"
+      ],
+      "corrected_positive_axes": [
+        "component",
+        "time_aspect",
+        "system",
+        "scale"
+      ],
+      "corrected_findings": [
+        "CONSISTENCY.INPUT",
+        "CONSISTENCY.ASSERTION"
+      ],
+      "corrected_shortlist": [],
+      "approval_blocked": true,
+      "review_context_prepared": false,
+      "method_applicability": "unknown",
+      "raw_unchanged": true
+    }
+  ]
+}

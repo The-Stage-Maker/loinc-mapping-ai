@@ -1,0 +1,145 @@
+{
+  "version": "phase8b-offline-preflight-v1",
+  "status": "BLOCKED_BY_V5_LIVE_ADAPTER",
+  "purpose": "Predeclared POST-EVALUATION synthetic development verification, not independent performance evaluation. No model output observed.",
+  "condition": "capstone-source-resolution-v5",
+  "application_binding": "badce24c22c2498fa3aacb67931350035898c7348951e1dfcd54eb4ad8f22365",
+  "ui_fields": {
+    "workflow": "Find a LOINC Code",
+    "name": "Synthetic chloride practical workflow check 8B",
+    "scope": "result",
+    "directory": "Purpose-built synthetic development test. The measured component is Chloride. The reported property is substance concentration. Timing is point in time. The specimen is serum or plasma. Results are quantitative and reported in mmol/L. The analytical Method identity is not supplied. For this synthetic test, Method is explicitly not clinically distinguishing.",
+    "insert": "",
+    "extra": "",
+    "link": "",
+    "code": "",
+    "mode": "Live"
+  },
+  "independent_input": {
+    "local_name": "Synthetic chloride practical workflow check 8B",
+    "mapping_type": "result",
+    "description": "Purpose-built synthetic development test. The measured component is Chloride. The reported property is substance concentration. Timing is point in time. The specimen is serum or plasma. Results are quantitative and reported in mmol/L. The analytical Method identity is not supplied. For this synthetic test, Method is explicitly not clinically distinguishing.",
+    "component_hint": null,
+    "specimen": null,
+    "units": null,
+    "result_format": null,
+    "collection_timing": null,
+    "method": null,
+    "instrument": null,
+    "reagent_kit": null,
+    "typical_answers": [],
+    "supporting_notes": null
+  },
+  "expected_characteristics": {
+    "component": "Chloride",
+    "property": "SCnc / substance concentration",
+    "time_aspect": "Pt / point in time",
+    "system": "Ser/Plas / serum or plasma",
+    "scale": "Qn / quantitative",
+    "method": {
+      "state": "unknown",
+      "identity": null
+    },
+    "method_applicability": {
+      "value": "no",
+      "provenance": "explicit",
+      "supporting_quote": "For this synthetic test, Method is explicitly not clinically distinguishing."
+    },
+    "known_axis_provenance": "explicit where source-grounded; no inferred upgrades"
+  },
+  "proposed_acceptable_mapping": {
+    "LOINC_NUM": "2075-0",
+    "LONG_COMMON_NAME": "Chloride [Moles/volume] in Serum or Plasma",
+    "COMPONENT": "Chloride",
+    "PROPERTY": "SCnc",
+    "TIME_ASPCT": "Pt",
+    "SYSTEM": "Ser/Plas",
+    "SCALE_TYP": "Qn",
+    "METHOD_TYP": "",
+    "STATUS": "ACTIVE",
+    "ORDER_OBS": "Both",
+    "EXTERNAL_COPYRIGHT_NOTICE": ""
+  },
+  "configured_release": "2.83",
+  "novelty": "Read-only chloride search in demo_data/evaluation/docs/src/tests found no matches before declaration; only semantic case novelty is claimed, not statistical independence. No output-based case selection.",
+  "acceptance_criteria": [
+    "Source-backed six-axis extraction plus independently supported applicability; Method identity stays unknown.",
+    "All quotations and lineage validate; no invented facts or unknown-to-known upgrades.",
+    "Automatic keywords and unchanged official retrieval/scoring/scope ranking; acceptable code appears as a suitable supported recommendation.",
+    "No manual keywords, per-axis confirmation, repeated evidence entry, separate already-satisfied advisory tasks or routine rationale.",
+    "Any unproved full-text concern remains genuine human judgment/investigation; never silently waive to force success.",
+    "Actual owner deliberate final decision only, not an automated approval.",
+    "One extraction only; no Candidate Review request, retries or replacement."
+  ],
+  "prospective_wire_only": {
+    "executable_v5_plan": false,
+    "prompt_version": "semantic-extraction-prompt-v2.1-D",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning": {
+      "effort": "low"
+    },
+    "max_input_tokens": 16000,
+    "max_output_tokens": 8000,
+    "conservative_input_bound": 11470,
+    "maximum_reservation_usd": 0.048,
+    "proposed_attempt": 83,
+    "new_requests": 1,
+    "candidate_review_requests": 0,
+    "canonical_request_key": "90a8171477b8df1e1528a9cbcd85b8d140a196e1076572fd53f12a1f7ac2f969",
+    "canonical_duplicate_found": false,
+    "wire_binding": "c74cf83b48032cf441938914ecaed4ea3cffb78812a77a56971167e03476d98c",
+    "store": false,
+    "background": false,
+    "tools": [],
+    "tool_choice": "none",
+    "truncation": "disabled",
+    "automatic_retries": 0
+  },
+  "local_source_preparation_only": {
+    "case_binding": "8394d49bb1660f9f4b444a77d7424ef2948316bc636dbfe382b04de5fe03e15d",
+    "owner_ui_receipt_verified": false,
+    "reference_code_excluded": true,
+    "reference_axes_record_excluded_from_wire": true
+  },
+  "blockers": [
+    "Live execution is not authorized for this condition",
+    "No v5 expiring one-use permission/atomic ledger adapter for next attempt83; older scopes are consumed and incompatible."
+  ],
+  "ledger": {
+    "rows": 82,
+    "successful": 74,
+    "failed": 8,
+    "pending": 0,
+    "unknown_holds_usd": 0.072,
+    "baseline_binding": "4ac87dd46feb54e226a6a4e3e9e16aeb8341e1bb9393e824b719c46b16ddb601"
+  },
+  "api_key_present": true,
+  "both_live_gates_disabled": true,
+  "active_grants_created": false,
+  "browser": {
+    "actual_owner_tab": "http://127.0.0.1:8510/",
+    "verification": "Native Chrome accessibility plus actual screenshot; browser host unavailable but native control works in this increment",
+    "workspace": "Test Information",
+    "objective": "Find a LOINC Code",
+    "scope": "Component Code (Result)",
+    "test_name_and_directory_text_match_predeclaration": true,
+    "mode": "Live",
+    "consent_checked": false,
+    "analyze_button_enabled": false,
+    "visible_message": "Live analysis is unavailable: approval is required or the permitted request has already been used. You can use the Demo sample or search by test name.",
+    "optional_package_insert_and_extra_evidence_observed_blank": true,
+    "hidden_structured_fields_not_individually_inspected": true,
+    "actual_valid_v5_execution_plan_or_receipt_exported": false,
+    "api_execution_or_human_decision": false
+  },
+  "preservation": {
+    "protected_files_verified_unchanged": 514,
+    "ledger_values_unchanged": true,
+    "environment_byte_identical": true,
+    "application_pins_unchanged": 234,
+    "new_api_requests": 0,
+    "spending": 0,
+    "new_active_grants": 0,
+    "sdk_version": "2.54.0"
+  }
+}

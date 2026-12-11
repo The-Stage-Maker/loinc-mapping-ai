@@ -1,0 +1,205 @@
+{
+  "version": "phase8b2-live-development-verification-v1",
+  "classification": "POST-EVALUATION DEVELOPMENT VERIFICATION; not independent evaluation or clinical validation",
+  "execution": "ACTUAL OWNER-INITIATED LIVE EXTRACTION; not offline replay or intercepted fixture",
+  "condition": "capstone-source-resolution-v5",
+  "adapter": "v5-chloride-extraction83-v1",
+  "application_binding": "2ece0cfb39a8dd0e4758ed3166558b8b10fd897d1db7fcaf5aa7cc1a6676d2a1",
+  "attempt": 83,
+  "new_attempts": 1,
+  "candidate_review_requests": 0,
+  "retries": 0,
+  "diagnostics": {
+    "http_status": 200,
+    "returned_model": "gpt-5.4-mini-2026-03-17",
+    "api_completion_status": "completed",
+    "incomplete_reason": null,
+    "refusal": false,
+    "usage": {
+      "input_tokens": 1978,
+      "output_tokens": 588,
+      "cached_tokens": 0,
+      "reasoning_tokens": 91
+    },
+    "stage": "complete",
+    "exception_category": null,
+    "validation_errors": [],
+    "evidence_findings": []
+  },
+  "observed_semantic_facts_and_independent_audit": [
+    {
+      "axis": "component",
+      "displayed_value": "Chloride",
+      "supporting_quote": "The measured component is Chloride.",
+      "named_source": "description",
+      "independent_source_check": "PASS",
+      "purpose": "Independent audit of displayed facts; not a replacement response or human confirmation"
+    },
+    {
+      "axis": "property",
+      "displayed_value": "substance concentration",
+      "supporting_quote": "The reported property is substance concentration.",
+      "named_source": "description",
+      "independent_source_check": "PASS",
+      "purpose": "Independent audit of displayed facts; not a replacement response or human confirmation"
+    },
+    {
+      "axis": "time_aspect",
+      "displayed_value": "point in time",
+      "supporting_quote": "Timing is point in time.",
+      "named_source": "description",
+      "independent_source_check": "PASS",
+      "purpose": "Independent audit of displayed facts; not a replacement response or human confirmation"
+    },
+    {
+      "axis": "system",
+      "displayed_value": "serum or plasma",
+      "supporting_quote": "The specimen is serum or plasma.",
+      "named_source": "description",
+      "independent_source_check": "PASS",
+      "purpose": "Independent audit of displayed facts; not a replacement response or human confirmation"
+    },
+    {
+      "axis": "scale",
+      "displayed_value": "quantitative",
+      "supporting_quote": "Results are quantitative and reported in mmol/L.",
+      "named_source": "description",
+      "independent_source_check": "PASS",
+      "purpose": "Independent audit of displayed facts; not a replacement response or human confirmation"
+    },
+    {
+      "axis": "method_applicability",
+      "displayed_value": "no",
+      "supporting_quote": "For this synthetic test, Method is explicitly not clinically distinguishing.",
+      "named_source": "description",
+      "independent_source_check": "PASS",
+      "purpose": "Independent audit of displayed facts; not a replacement response or human confirmation"
+    }
+  ],
+  "method_identity": {
+    "state": "unknown",
+    "value": null,
+    "preserved": true
+  },
+  "expected_reference": {
+    "LOINC_NUM": "2075-0",
+    "LONG_COMMON_NAME": "Chloride [Moles/volume] in Serum or Plasma",
+    "COMPONENT": "Chloride",
+    "PROPERTY": "SCnc",
+    "TIME_ASPCT": "Pt",
+    "SYSTEM": "Ser/Plas",
+    "SCALE_TYP": "Qn",
+    "METHOD_TYP": "",
+    "STATUS": "ACTIVE",
+    "ORDER_OBS": "Both",
+    "EXTERNAL_COPYRIGHT_NOTICE": ""
+  },
+  "comparison": {
+    "first_visible_suitable_code": "2075-0",
+    "points": 92,
+    "maximum_points": 100,
+    "coverage": 5,
+    "coverage_max": 6,
+    "scope": "result",
+    "official_intended_use": "Both",
+    "final_approval_recorded": false,
+    "final_review_checkbox_checked": false,
+    "record_decision_button_enabled": false,
+    "additional_blocking_information_request_displayed": false
+  },
+  "observed_automatic_query": {
+    "query": "Chloride serum plasma moles volume",
+    "normalized": "chloride serum plasma moles volume",
+    "strategy": "FTS5_LEXICAL",
+    "limit": 50,
+    "limited": false,
+    "first_listed_code": "2075-0",
+    "note": "Observed actual first query, not a recomputed search; complete query timings/union counts not exported."
+  },
+  "notices": {
+    "automatic_resolutions": 0,
+    "pending_combined_final_human_judgments": 2,
+    "separate_notice_forms": 0,
+    "full_text": [
+      "System is stated as serum or plasma; preserve the combined scope rather than narrowing to a single specimen type.",
+      "The analytical Method identity is not supplied."
+    ],
+    "independent_validation_findings": 0,
+    "status": "Source-proven controlled cautions with unverified full prose; actual final human review remains required. Not automatically dismissed."
+  },
+  "observed_other_terms": [
+    {
+      "code": "2078-4",
+      "reason": "Confirmed specimen conflict: Urine"
+    },
+    {
+      "code": "2069-3",
+      "reason": "Confirmed specimen conflict: Bld"
+    },
+    {
+      "code": "2070-1",
+      "reason": "Confirmed specimen conflict: CSF"
+    },
+    {
+      "code": "77138-6",
+      "reason": "System relationship to Ser/Plas/Bld unestablished; not a confirmed conflict"
+    },
+    {
+      "code": "12530-2",
+      "reason": "System relationship to Water unestablished; not a confirmed conflict"
+    }
+  ],
+  "workflow_burden": {
+    "evidence_text_entries_during_preparation": 2,
+    "evidence_preparation_by": "operator, in actual owner tab",
+    "source_information_entry_episodes": 1,
+    "mandatory_manual_keyword_entries": 0,
+    "per_axis_confirmations": 0,
+    "repeated_evidence_entries_required": 0,
+    "routine_written_explanations_required": 0,
+    "execution_controls_required": 2,
+    "execution_controls": "Actual personal transfer consent and Analyze; owner reports results displayed, one ledger attempt confirms execution. Continuous click telemetry was not recorded.",
+    "final_controls_remaining": 2,
+    "final_controls": "Review confirmation and Record my decision, only if owner independently agrees; not performed.",
+    "separate_notice_acknowledgments": 0,
+    "notice_judgments_in_final_confirmation": 2,
+    "total_minimum_required_controls_in_prepared_Live_condition": 6,
+    "cold_default_Demo_would_add_mode_selection": true,
+    "owner_completion_time_or_real_world_productivity_measured": false
+  },
+  "ledger_reconciliation": {
+    "attempts": 83,
+    "successful": 75,
+    "failed": 8,
+    "pending": 0,
+    "prior82_rows_unchanged": true,
+    "known_estimated_total_usd": 0.441039,
+    "unknown_holds_usd": 0.072,
+    "remaining_estimated_budget_usd": 4.486961,
+    "usage_reported_by_API": true,
+    "monetary_cost_estimated_not_invoice": true
+  },
+  "closure": {
+    "both_live_gates_disabled": true,
+    "permission_closed": true,
+    "environment_restored_byte_identically": true,
+    "pending_reservation": false
+  },
+  "integrity": {
+    "application_pins_verified": 250,
+    "protected_baseline_files": 518,
+    "only_preexisting_changed_file": "runtime/openai_usage.sqlite3",
+    "frozen_evaluation_and_official_sources_database_unchanged": true
+  },
+  "limitations": [
+    "No final owner mapping approval or usability verdict recorded.",
+    "Both advisory comments still require full-text judgment within the final confirmation; no automatic-clearing claim.",
+    "Candidate Review/RAG was not requested or executed.",
+    "Accepted parsed result remains in existing owner session; raw API envelope was not separately archived.",
+    "Native accessibility did not expose the large full diagnostic object; observed profile/receipt values are a documented UI transcription, not a raw response export.",
+    "HTML-only browser save contains the Streamlit bootstrap shell, not result content; it is not used as result evidence.",
+    "No new tests, replays, policy/development changes or independent evaluation."
+  ],
+  "loinc_release": "2.83",
+  "publication_note": "Public verification summary: request identifiers and individual runtime accounting omitted. The unmodified original is preserved in ignored local storage. Synthetic evidence, comparisons, validation findings and aggregate metrics are unchanged."
+}

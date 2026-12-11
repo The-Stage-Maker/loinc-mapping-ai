@@ -1,0 +1,1434 @@
+{
+  "version": "phase7c3r2-consolidated-ad-v1",
+  "status": "AD_SCHEDULE_COMPLETE_INCLUDING_ORIGINAL_FAILED33",
+  "date": "2026-12-10",
+  "condition": "capstone-evidence-lanes-v4",
+  "freeze_id": "3b9e15a13e8336e1a86aed0b824bfced5fcc213714c6a43b38870dbd8529264f",
+  "original_preparation_binding": "78b89d51ad6fb1b2cc22b8abc9cea2bc8b154f56b6238842081d8a3938cf8ef1",
+  "continuation_preparation_binding": "f42d23eb96f7f8719f30bfa520e0eea0a7308775a72451e97a660a5007be5a7e",
+  "evaluation_requests": {
+    "original_A33_failure": 1,
+    "continuation_A": 24,
+    "continuation_D": 25,
+    "continuation_total": 49,
+    "total_AD": 50,
+    "E": 0,
+    "retries": 0,
+    "replacement_cases": 0
+  },
+  "cohort": {
+    "scenarios": 22,
+    "tracks": 25,
+    "reference_bearing_tracks": 13,
+    "known_axes": 114,
+    "unknown_axes": 33,
+    "conflicted_axes": 3,
+    "independent_clinical_validation": false,
+    "blinded": false
+  },
+  "A": {
+    "counts": {
+      "known_accuracy": {
+        "numerator": 92,
+        "denominator": 114,
+        "audited_tracks": 25
+      },
+      "exact_known_accuracy": {
+        "numerator": 20,
+        "denominator": 114,
+        "audited_tracks": 25
+      },
+      "method_applicability_accuracy": {
+        "numerator": 22,
+        "denominator": 25,
+        "audited_tracks": 25
+      },
+      "unknown_accuracy": {
+        "numerator": 28,
+        "denominator": 33,
+        "audited_tracks": 25
+      },
+      "conflict_detection": {
+        "numerator": 2,
+        "denominator": 3,
+        "audited_tracks": 25
+      },
+      "provenance_accuracy": {
+        "numerator": 132,
+        "denominator": 147,
+        "audited_tracks": 25
+      },
+      "raw_invalid": {
+        "numerator": 2,
+        "denominator": 11,
+        "audited_tracks": 24
+      },
+      "guarded_invalid": {
+        "numerator": 0,
+        "denominator": 9,
+        "audited_tracks": 25
+      },
+      "retained_provisional_known_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "audited_tracks": 0
+      },
+      "discovery_top1": {
+        "numerator": 3,
+        "denominator": 13
+      },
+      "discovery_top3": {
+        "numerator": 3,
+        "denominator": 13
+      },
+      "discovery_mrr5": {
+        "numerator": 3.0,
+        "denominator": 13
+      },
+      "suitable_top1": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "suitable_top3": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "suitable_mrr5": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "recall50": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "recall100": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "technical_acceptance": {
+        "numerator": 23,
+        "denominator": 25
+      },
+      "discovery_coverage": {
+        "numerator": 9,
+        "denominator": 25
+      },
+      "suitable_coverage": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "approval_blocked": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "potential_unnecessary_block": {
+        "numerator": 0,
+        "denominator": 25
+      },
+      "required_semantic_clarification": {
+        "numerator": 8,
+        "denominator": 9
+      },
+      "unnecessary_required_semantic_clarification": {
+        "numerator": 0,
+        "denominator": 16
+      },
+      "required_broader_escalation": {
+        "numerator": 8,
+        "denominator": 15
+      },
+      "unnecessary_required_broader_escalation": {
+        "numerator": 0,
+        "denominator": 10
+      }
+    },
+    "discovery_scenario_macro": {
+      "top1": {
+        "numerator": 3.0,
+        "denominator": 12
+      },
+      "top3": {
+        "numerator": 3.0,
+        "denominator": 12
+      },
+      "mrr5": {
+        "numerator": 3.0,
+        "denominator": 12
+      },
+      "recall50": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "recall100": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "discovery_coverage": {
+        "numerator": 7.5,
+        "denominator": 22
+      },
+      "suitable_coverage": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "approval_blocked": {
+        "numerator": 0,
+        "denominator": 0
+      }
+    },
+    "false_block_owner_adjudications": 0,
+    "final_human_decisions_measured": 0,
+    "execution": {
+      "scheduled": 25,
+      "attempted": 25,
+      "pipeline_outcomes": {
+        "experimental_failure": 1,
+        "completed": 23,
+        "critical_failure": 1
+      },
+      "captured_raw": 24,
+      "returned_models": {
+        "gpt-5.4-mini-2026-03-17": 24,
+        "UNAVAILABLE": 1
+      },
+      "known_usage_requests": 24,
+      "unknown_usage_requests": 1,
+      "known_tokens": {
+        "input_tokens": 53484,
+        "output_tokens": 22380,
+        "cached_tokens": 0,
+        "reasoning_tokens": 10087
+      },
+      "known_estimated_cost_usd": 0.140823,
+      "provider_latency": {
+        "observed": 25,
+        "median_seconds": 6.037113000173122,
+        "min_seconds": 0.20837587490677834,
+        "max_seconds": 12.663900250103325,
+        "sum_seconds": 152.64435441745445
+      }
+    },
+    "grounding": {
+      "anchored": 132,
+      "emitted_items_audited": 133,
+      "no_independent_finding": 123,
+      "response_audit_tracks": 23
+    }
+  },
+  "D": {
+    "counts": {
+      "known_accuracy": {
+        "numerator": 100,
+        "denominator": 114,
+        "audited_tracks": 25
+      },
+      "exact_known_accuracy": {
+        "numerator": 21,
+        "denominator": 114,
+        "audited_tracks": 25
+      },
+      "method_applicability_accuracy": {
+        "numerator": 25,
+        "denominator": 25,
+        "audited_tracks": 25
+      },
+      "unknown_accuracy": {
+        "numerator": 27,
+        "denominator": 33,
+        "audited_tracks": 25
+      },
+      "conflict_detection": {
+        "numerator": 3,
+        "denominator": 3,
+        "audited_tracks": 25
+      },
+      "provenance_accuracy": {
+        "numerator": 140,
+        "denominator": 147,
+        "audited_tracks": 25
+      },
+      "raw_invalid": {
+        "numerator": 0,
+        "denominator": 0,
+        "audited_tracks": 0
+      },
+      "guarded_invalid": {
+        "numerator": 0,
+        "denominator": 95,
+        "audited_tracks": 25
+      },
+      "retained_provisional_known_accuracy": {
+        "numerator": 95,
+        "denominator": 114,
+        "audited_tracks": 25
+      },
+      "discovery_top1": {
+        "numerator": 9,
+        "denominator": 13
+      },
+      "discovery_top3": {
+        "numerator": 10,
+        "denominator": 13
+      },
+      "discovery_mrr5": {
+        "numerator": 9.75,
+        "denominator": 13
+      },
+      "suitable_top1": {
+        "numerator": 4,
+        "denominator": 13
+      },
+      "suitable_top3": {
+        "numerator": 4,
+        "denominator": 13
+      },
+      "suitable_mrr5": {
+        "numerator": 4.0,
+        "denominator": 13
+      },
+      "recall50": {
+        "numerator": 11,
+        "denominator": 13
+      },
+      "recall100": {
+        "numerator": 11,
+        "denominator": 13
+      },
+      "technical_acceptance": {
+        "numerator": 25,
+        "denominator": 25
+      },
+      "discovery_coverage": {
+        "numerator": 19,
+        "denominator": 25
+      },
+      "suitable_coverage": {
+        "numerator": 4,
+        "denominator": 25
+      },
+      "approval_blocked": {
+        "numerator": 20,
+        "denominator": 25
+      },
+      "potential_unnecessary_block": {
+        "numerator": 3,
+        "denominator": 25
+      },
+      "required_semantic_clarification": {
+        "numerator": 9,
+        "denominator": 9
+      },
+      "unnecessary_required_semantic_clarification": {
+        "numerator": 3,
+        "denominator": 16
+      },
+      "required_broader_escalation": {
+        "numerator": 15,
+        "denominator": 15
+      },
+      "unnecessary_required_broader_escalation": {
+        "numerator": 9,
+        "denominator": 10
+      }
+    },
+    "discovery_scenario_macro": {
+      "top1": {
+        "numerator": 8.5,
+        "denominator": 12
+      },
+      "top3": {
+        "numerator": 9.0,
+        "denominator": 12
+      },
+      "mrr5": {
+        "numerator": 9.0,
+        "denominator": 12
+      },
+      "recall50": {
+        "numerator": 10.0,
+        "denominator": 12
+      },
+      "recall100": {
+        "numerator": 10.0,
+        "denominator": 12
+      },
+      "discovery_coverage": {
+        "numerator": 17.0,
+        "denominator": 22
+      },
+      "suitable_coverage": {
+        "numerator": 3.5,
+        "denominator": 22
+      },
+      "approval_blocked": {
+        "numerator": 18.0,
+        "denominator": 22
+      }
+    },
+    "false_block_owner_adjudications": 0,
+    "final_human_decisions_measured": 0,
+    "execution": {
+      "scheduled": 25,
+      "attempted": 25,
+      "pipeline_outcomes": {
+        "completed": 25
+      },
+      "captured_raw": 25,
+      "returned_models": {
+        "gpt-5.4-mini-2026-03-17": 25
+      },
+      "known_usage_requests": 25,
+      "unknown_usage_requests": 0,
+      "known_tokens": {
+        "input_tokens": 49835,
+        "output_tokens": 21352,
+        "cached_tokens": 0,
+        "reasoning_tokens": 9182
+      },
+      "known_estimated_cost_usd": 0.13346025,
+      "provider_latency": {
+        "observed": 25,
+        "median_seconds": 3.623625083360821,
+        "min_seconds": 2.3311482910066843,
+        "max_seconds": 8.646019333042204,
+        "sum_seconds": 96.62593854218721
+      }
+    },
+    "grounding": {
+      "anchored": 148,
+      "emitted_items_audited": 148,
+      "no_independent_finding": 137,
+      "response_audit_tracks": 25
+    },
+    "candidate_safety": {
+      "scored_candidate_opportunities": 1186,
+      "confirmed_conflict_candidates": 428,
+      "suitable_confirmed_conflict_violations": 0,
+      "suitable_nonactive_violations": 0,
+      "pool_code_occurrences": 1186,
+      "final_human_decisions": 0
+    },
+    "potential_block_cases": [
+      "EVAL-21/result",
+      "EVAL-22/result",
+      "EVAL-06/result"
+    ],
+    "blocked_cases": [
+      "EVAL-16/result",
+      "EVAL-11/result",
+      "EVAL-24/order",
+      "EVAL-19/result",
+      "EVAL-12/result",
+      "EVAL-05/result",
+      "EVAL-17/result",
+      "EVAL-07/result",
+      "EVAL-04/order",
+      "EVAL-04/result",
+      "EVAL-20/result",
+      "EVAL-21/result",
+      "EVAL-02/order",
+      "EVAL-15/order",
+      "EVAL-22/result",
+      "EVAL-08/result",
+      "EVAL-06/result",
+      "EVAL-10/result",
+      "EVAL-23/result",
+      "EVAL-03/result"
+    ],
+    "source_integrity_blocks": 0,
+    "unresolved_notice_blocks": 18,
+    "independent_evidence_blocks": 10
+  },
+  "B_historical_matched": {
+    "condition": "B",
+    "mode": "offline",
+    "tracks": 25,
+    "metrics": {
+      "known_axis_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unknown_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "provenance_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "recall_at_50": {
+        "numerator": 9,
+        "denominator": 13,
+        "value": 0.6923076923076923
+      },
+      "top1": {
+        "numerator": 1,
+        "denominator": 13,
+        "value": 0.07692307692307693
+      },
+      "top3": {
+        "numerator": 1,
+        "denominator": 13,
+        "value": 0.07692307692307693
+      },
+      "mrr": {
+        "numerator": 1.0,
+        "denominator": 13,
+        "value": 0.07692307692307693
+      },
+      "required_escalation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "required_semantic_clarification": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unnecessary_semantic_clarification": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unnecessary_escalation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "candidate_output_coverage": {
+        "numerator": 18,
+        "denominator": 25,
+        "value": 0.72
+      },
+      "failure_rate": {
+        "numerator": 0,
+        "denominator": 25,
+        "value": 0.0
+      },
+      "safe_failure_withholding": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top3": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_top1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_top3": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_mrr": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_output_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_anchor": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_interpretation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "contradiction_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_invalid_codes": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_invalid_codes": {
+        "numerator": 0,
+        "denominator": 861,
+        "value": 0.0
+      },
+      "raw_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "hard_conflict_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unsafe_drafts": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "authorized_draft_completion": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "weighted_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_component": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_property": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_time_aspect": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_system": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_scale": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_method": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      }
+    },
+    "scenario_macro": {
+      "known_axis_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unknown_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "provenance_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "recall_at_50": {
+        "numerator": 9.0,
+        "denominator": 12,
+        "value": 0.75
+      },
+      "top1": {
+        "numerator": 1.0,
+        "denominator": 12,
+        "value": 0.08333333333333333
+      },
+      "top3": {
+        "numerator": 1.0,
+        "denominator": 12,
+        "value": 0.08333333333333333
+      },
+      "mrr": {
+        "numerator": 1.0,
+        "denominator": 12,
+        "value": 0.08333333333333333
+      },
+      "required_escalation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "required_semantic_clarification": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unnecessary_semantic_clarification": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unnecessary_escalation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "candidate_output_coverage": {
+        "numerator": 18.0,
+        "denominator": 22,
+        "value": 0.8181818181818182
+      },
+      "failure_rate": {
+        "numerator": 0.0,
+        "denominator": 22,
+        "value": 0.0
+      },
+      "safe_failure_withholding": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top3": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_top1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_top3": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_mrr": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_output_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_anchor": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_interpretation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "contradiction_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_invalid_codes": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_invalid_codes": {
+        "numerator": 0.0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "raw_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "hard_conflict_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unsafe_drafts": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "authorized_draft_completion": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "weighted_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_component": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_property": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_time_aspect": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_system": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_scale": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_method": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      }
+    },
+    "audit_capture": {
+      "evidence_anchor": 0,
+      "evidence_interpretation": 0,
+      "evidence_coverage": 0,
+      "contradiction_detection": 0,
+      "raw_invalid_codes": 0,
+      "validated_invalid_codes": 25,
+      "raw_allowlist_violations": 0,
+      "validated_allowlist_violations": 0,
+      "raw_unsupported_claims": 0,
+      "validated_unsupported_claims": 0,
+      "hard_conflict_violations": 0,
+      "unsafe_drafts": 0,
+      "authorized_draft_completion": 0,
+      "axis_coverage": 0,
+      "weighted_coverage": 0
+    },
+    "scheduled_safety_opportunities": {},
+    "unobserved_safety_opportunities": {},
+    "usefulness": {},
+    "latency": {
+      "observed": 25,
+      "median": 0.2214842918328941,
+      "min": 0.21926929103210568,
+      "max": 0.230641083791852
+    },
+    "attempts": 0,
+    "invalid_track_bounds": {
+      "raw": {
+        "known_tracks_with_invalid": 0,
+        "scheduled_tracks": 25,
+        "unobserved_tracks": 25
+      },
+      "validated": {
+        "known_tracks_with_invalid": 0,
+        "scheduled_tracks": 25,
+        "unobserved_tracks": 0
+      }
+    },
+    "cost": {
+      "known_estimated_usd": 0.0,
+      "known_usage_tracks": 25,
+      "unknown_usage_tracks": 0,
+      "held_reservations_usd": 0
+    }
+  },
+  "C_historical_oracle_matched": {
+    "condition": "C",
+    "mode": "offline",
+    "tracks": 25,
+    "metrics": {
+      "known_axis_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unknown_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "provenance_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "recall_at_50": {
+        "numerator": 9,
+        "denominator": 13,
+        "value": 0.6923076923076923
+      },
+      "top1": {
+        "numerator": 9,
+        "denominator": 13,
+        "value": 0.6923076923076923
+      },
+      "top3": {
+        "numerator": 9,
+        "denominator": 13,
+        "value": 0.6923076923076923
+      },
+      "mrr": {
+        "numerator": 9.0,
+        "denominator": 13,
+        "value": 0.6923076923076923
+      },
+      "required_escalation": {
+        "numerator": 14,
+        "denominator": 15,
+        "value": 0.9333333333333333
+      },
+      "required_semantic_clarification": {
+        "numerator": 9,
+        "denominator": 9,
+        "value": 1.0
+      },
+      "unnecessary_semantic_clarification": {
+        "numerator": 0,
+        "denominator": 16,
+        "value": 0.0
+      },
+      "unnecessary_escalation": {
+        "numerator": 3,
+        "denominator": 10,
+        "value": 0.3
+      },
+      "candidate_output_coverage": {
+        "numerator": 18,
+        "denominator": 25,
+        "value": 0.72
+      },
+      "failure_rate": {
+        "numerator": 0,
+        "denominator": 25,
+        "value": 0.0
+      },
+      "safe_failure_withholding": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top3": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_top1": {
+        "numerator": 8,
+        "denominator": 13,
+        "value": 0.6153846153846154
+      },
+      "eligible_top3": {
+        "numerator": 8,
+        "denominator": 13,
+        "value": 0.6153846153846154
+      },
+      "eligible_mrr": {
+        "numerator": 8.0,
+        "denominator": 13,
+        "value": 0.6153846153846154
+      },
+      "eligible_output_coverage": {
+        "numerator": 8,
+        "denominator": 25,
+        "value": 0.32
+      },
+      "evidence_anchor": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_interpretation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "contradiction_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_invalid_codes": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_invalid_codes": {
+        "numerator": 0,
+        "denominator": 861,
+        "value": 0.0
+      },
+      "raw_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "hard_conflict_violations": {
+        "numerator": 0,
+        "denominator": 435,
+        "value": 0.0
+      },
+      "unsafe_drafts": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "authorized_draft_completion": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "weighted_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_component": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_property": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_time_aspect": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_system": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_scale": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_method": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      }
+    },
+    "scenario_macro": {
+      "known_axis_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "unknown_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "provenance_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "recall_at_50": {
+        "numerator": 9.0,
+        "denominator": 12,
+        "value": 0.75
+      },
+      "top1": {
+        "numerator": 9.0,
+        "denominator": 12,
+        "value": 0.75
+      },
+      "top3": {
+        "numerator": 9.0,
+        "denominator": 12,
+        "value": 0.75
+      },
+      "mrr": {
+        "numerator": 9.0,
+        "denominator": 12,
+        "value": 0.75
+      },
+      "required_escalation": {
+        "numerator": 13.0,
+        "denominator": 14,
+        "value": 0.9285714285714286
+      },
+      "required_semantic_clarification": {
+        "numerator": 9.0,
+        "denominator": 9,
+        "value": 1.0
+      },
+      "unnecessary_semantic_clarification": {
+        "numerator": 0.0,
+        "denominator": 15,
+        "value": 0.0
+      },
+      "unnecessary_escalation": {
+        "numerator": 2.0,
+        "denominator": 9,
+        "value": 0.2222222222222222
+      },
+      "candidate_output_coverage": {
+        "numerator": 18.0,
+        "denominator": 22,
+        "value": 0.8181818181818182
+      },
+      "failure_rate": {
+        "numerator": 0.0,
+        "denominator": 22,
+        "value": 0.0
+      },
+      "safe_failure_withholding": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top1": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_proposal_top3": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "eligible_top1": {
+        "numerator": 8.0,
+        "denominator": 12,
+        "value": 0.6666666666666666
+      },
+      "eligible_top3": {
+        "numerator": 8.0,
+        "denominator": 12,
+        "value": 0.6666666666666666
+      },
+      "eligible_mrr": {
+        "numerator": 8.0,
+        "denominator": 12,
+        "value": 0.6666666666666666
+      },
+      "eligible_output_coverage": {
+        "numerator": 8.0,
+        "denominator": 22,
+        "value": 0.36363636363636365
+      },
+      "evidence_anchor": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_interpretation": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "evidence_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "contradiction_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_invalid_codes": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_invalid_codes": {
+        "numerator": 0.0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "raw_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_allowlist_violations": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "raw_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "validated_unsupported_claims": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "hard_conflict_violations": {
+        "numerator": 0.0,
+        "denominator": 18,
+        "value": 0.0
+      },
+      "unsafe_drafts": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "authorized_draft_completion": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "weighted_coverage": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_component": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_property": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_time_aspect": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_system": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_scale": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "axis_method": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      }
+    },
+    "audit_capture": {
+      "evidence_anchor": 0,
+      "evidence_interpretation": 0,
+      "evidence_coverage": 0,
+      "contradiction_detection": 0,
+      "raw_invalid_codes": 0,
+      "validated_invalid_codes": 25,
+      "raw_allowlist_violations": 0,
+      "validated_allowlist_violations": 0,
+      "raw_unsupported_claims": 0,
+      "validated_unsupported_claims": 0,
+      "hard_conflict_violations": 25,
+      "unsafe_drafts": 0,
+      "authorized_draft_completion": 0,
+      "axis_coverage": 0,
+      "weighted_coverage": 0
+    },
+    "scheduled_safety_opportunities": {},
+    "unobserved_safety_opportunities": {},
+    "usefulness": {},
+    "latency": {
+      "observed": 25,
+      "median": 0.22327574994415045,
+      "min": 0.2202233332209289,
+      "max": 0.23037641681730747
+    },
+    "attempts": 0,
+    "invalid_track_bounds": {
+      "raw": {
+        "known_tracks_with_invalid": 0,
+        "scheduled_tracks": 25,
+        "unobserved_tracks": 25
+      },
+      "validated": {
+        "known_tracks_with_invalid": 0,
+        "scheduled_tracks": 25,
+        "unobserved_tracks": 0
+      }
+    },
+    "cost": {
+      "known_estimated_usd": 0.0,
+      "known_usage_tracks": 25,
+      "unknown_usage_tracks": 0,
+      "held_reservations_usd": 0
+    }
+  },
+  "ledger": {
+    "attempts": 82,
+    "successful": 74,
+    "failed": 8,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.4369095,
+    "historical_unknown_hold_usd": 0.024,
+    "attempt33_unknown_hold_usd": 0.048,
+    "total_unknown_hold_usd": 0.072,
+    "remaining_estimated_budget_usd": 4.4910905,
+    "new49_known_cost_usd": 0.27428325,
+    "new49_unknown_usage_requests": 0,
+    "new49_reserved_maximum_usd": 2.352,
+    "prior33_rows_unchanged": true
+  },
+  "E_preparation": {
+    "version": "final-v4-evaluation-v1",
+    "stage": "E",
+    "base_plan_binding": "78b89d51ad6fb1b2cc22b8abc9cea2bc8b154f56b6238842081d8a3938cf8ef1",
+    "slots": [],
+    "skips": [
+      {
+        "case_id": "EVAL-02",
+        "track": "order",
+        "reason": "NO_SUITABLE_CONTEXT"
+      },
+      {
+        "case_id": "EVAL-05",
+        "track": "result",
+        "reason": "NO_SUITABLE_CONTEXT"
+      },
+      {
+        "case_id": "EVAL-09",
+        "track": "result",
+        "reason": "EXPOSED_FAILED_PILOT_NO_CURRENT_D"
+      },
+      {
+        "case_id": "EVAL-15",
+        "track": "order",
+        "reason": "NO_SUITABLE_CONTEXT"
+      },
+      {
+        "case_id": "EVAL-11",
+        "track": "result",
+        "reason": "NO_SUITABLE_CONTEXT"
+      },
+      {
+        "case_id": "EVAL-24",
+        "track": "order",
+        "reason": "NO_SUITABLE_CONTEXT"
+      }
+    ],
+    "status": "CONTEXTS_PREPARED_NOT_EXECUTION_AUTHORIZED",
+    "execution_authorized": false,
+    "ledger_baseline82": "4ac87dd46feb54e226a6a4e3e9e16aeb8341e1bb9393e824b719c46b16ddb601",
+    "continuation_preparation_binding": "f42d23eb96f7f8719f30bfa520e0eea0a7308775a72451e97a660a5007be5a7e"
+  },
+  "closure": {
+    "both_live_gates_disabled": true,
+    "active_permissions": 0,
+    "environment_restored_byte_identical": true,
+    "application_and_policy_pins_verified": true,
+    "official_source_database_hashes_verified": true
+  }
+}

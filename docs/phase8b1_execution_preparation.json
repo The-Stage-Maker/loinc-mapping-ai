@@ -1,0 +1,39 @@
+{
+  "version": "v5-chloride-extraction83-v1",
+  "status": "PREPARATION_ONLY_NO_EXECUTION_AUTHORITY",
+  "case_id": "phase8b-chloride",
+  "input_fields": {
+    "workflow": "Find a LOINC Code",
+    "name": "Synthetic chloride practical workflow check 8B",
+    "scope": "result",
+    "directory": "Purpose-built synthetic development test. The measured component is Chloride. The reported property is substance concentration. Timing is point in time. The specimen is serum or plasma. Results are quantitative and reported in mmol/L. The analytical Method identity is not supplied. For this synthetic test, Method is explicitly not clinically distinguishing.",
+    "insert": "",
+    "extra": "",
+    "link": "",
+    "code": ""
+  },
+  "independent_input": {
+    "local_name": "Synthetic chloride practical workflow check 8B",
+    "mapping_type": "result",
+    "description": "Purpose-built synthetic development test. The measured component is Chloride. The reported property is substance concentration. Timing is point in time. The specimen is serum or plasma. Results are quantitative and reported in mmol/L. The analytical Method identity is not supplied. For this synthetic test, Method is explicitly not clinically distinguishing.",
+    "component_hint": null,
+    "specimen": null,
+    "units": null,
+    "result_format": null,
+    "collection_timing": null,
+    "method": null,
+    "instrument": null,
+    "reagent_kit": null,
+    "typical_answers": [],
+    "supporting_notes": null
+  },
+  "canonical_request_key": "90a8171477b8df1e1528a9cbcd85b8d140a196e1076572fd53f12a1f7ac2f969",
+  "wire_binding": "c74cf83b48032cf441938914ecaed4ea3cffb78812a77a56971167e03476d98c",
+  "input_bound": 11470,
+  "baseline82": "4ac87dd46feb54e226a6a4e3e9e16aeb8341e1bb9393e824b719c46b16ddb601",
+  "ledger_relative_path": "runtime/openai_usage.sqlite3",
+  "unknown_hold_usd": 0.072,
+  "attempt": 83,
+  "maximum_reservation_usd": 0.048,
+  "review_requests": 0
+}

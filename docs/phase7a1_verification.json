@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "condition": "capstone-rag-workflow-v3",
+  "provisional_context": "provisional-catalog-context-v1",
+  "actual_targeted_tests": {
+    "passed": 71,
+    "seconds": 60.76,
+    "new_integration_tests": 25,
+    "affected_regressions": 46
+  },
+  "full_suite_rerun": false,
+  "new_condition_Live_or_independent_performance_verified": false,
+  "historical_parent_pins_unchanged": 202,
+  "new_runtime_pins": 209,
+  "new_binding_pins_including_tests": 210,
+  "protected_artifacts_byte_identical": 285,
+  "model_prompt_rules_ranking_unchanged": true,
+  "ledger": {
+    "attempts": 30,
+    "success": 24,
+    "failed": 6,
+    "pending": 0,
+    "known_estimated_cost_usd": 0.15110625,
+    "unknown_hold_usd": 0.024,
+    "remaining_estimated_budget_usd": 4.82489375
+  },
+  "both_Live_gates_false": true,
+  "active_AI_or_retrieval_grants": false,
+  "ignore_probes_passed": 12,
+  "existing_runtime_files_ignored_untracked": 182,
+  "private_value_scan": "PASS values withheld",
+  "sample_extraction_bound": 11377,
+  "sample_Demo_review_bound_NOT_actual_live_context": 20793,
+  "sample_extraction_duplicate_attempts": 0,
+  "prospective_max_attempts": 2,
+  "prospective_max_reservation_usd": 0.11775,
+  "actual_Chrome": {
+    "new_local_entry": "127.0.0.1:8504",
+    "visible_sample_inputs": "PASS",
+    "single_analysis_action": "PASS",
+    "2345_7_ACTIVE_92points_5of6_and_unchanged_scope_alignment": "PASS",
+    "clearly_simulated_selected_fact_explanations": "PASS",
+    "primary_internal_claim_IDs_or_JSON": "NONE observed",
+    "human_attestation": "unchecked; Record disabled; no actual owner decision performed",
+    "staged_Live_and_review_failure": "automated intercepted AppTests only; not browser remote execution"
+  },
+  "external_API_requests_website_retrieval_spending_installations_commits_pushes": 0,
+  "owner_review": "PENDING"
+}

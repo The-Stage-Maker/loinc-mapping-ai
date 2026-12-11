@@ -1,0 +1,32 @@
+{
+  "status": "OFFLINE_READY_PENDING_EXECUTION_APPROVAL",
+  "version": "final-v4-ad-continuation-v1",
+  "preparation_binding": "f42d23eb96f7f8719f30bfa520e0eea0a7308775a72451e97a660a5007be5a7e",
+  "pins_verified": 235,
+  "remaining_requests": 49,
+  "A": 24,
+  "D": 25,
+  "attempts": "34-82",
+  "maximum_reservation": 2.352,
+  "baseline_attempts": 33,
+  "baseline33_binding": "b0359700723e384bf618f2ccdd1f9e74e3fa73b5499686ac18f86c7456c54394",
+  "failed33_preserved": true,
+  "unknown_holds_preserved": 0.072,
+  "active_grants": 0,
+  "Live_gates": [
+    false,
+    false
+  ],
+  "API_calls": 0,
+  "connectivity_checks": 0,
+  "tests": {
+    "passed": 21,
+    "runtime_seconds": 1.85,
+    "command": ".venv/bin/python -m pytest -q tests/test_final_v4_continuation.py --disable-warnings --maxfail=1",
+    "mode": "socket/DNS blocked; intercepted clients and temporary synthetic ledgers"
+  },
+  "network_permission_check": "Read-only macOS sandbox_check, no connection; restricted result1 observed in default process. Approved path simulated in tests; no additional escalated/network test performed. Actual require_escalated tool launch remains mandatory.",
+  "historical_application_and_evaluation_pins_unchanged": true,
+  "original_request_fingerprints_and_order_unchanged": true,
+  "E_authorized": false
+}

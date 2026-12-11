@@ -1,0 +1,36 @@
+{
+  "phase": "8C",
+  "classification": "offline presentation verification; not independent evaluation",
+  "protected_files_checked": 542,
+  "protected_files_changed": [],
+  "ledger_rows_equal_to_preparation_snapshot": true,
+  "ledger_rows": 83,
+  "success": 75,
+  "failed": 8,
+  "pending": 0,
+  "historical_unknown_holds_usd": 0.072,
+  "live_enabled": false,
+  "live_approved": false,
+  "preserved_v5_binding": "2ece0cfb39a8dd0e4758ed3166558b8b10fd897d1db7fcaf5aa7cc1a6676d2a1",
+  "new_remote_calls": 0,
+  "tests": {
+    "affected_suite": "55 passed in 63.65s",
+    "additional_analysis_failure_regression": "1 passed in 0.70s"
+  },
+  "chrome": {
+    "application": "app_capstone_information.py",
+    "port": 8511,
+    "verified": [
+      "sample visibly fills name and evidence",
+      "single Analyze action reaches 2345-7 / 92 points / 5 of 6",
+      "comparison immediately follows recommendation",
+      "full original Demo notices and grouped evidence in one expander",
+      "other candidates show differences, details collapsed",
+      "decision attestation unchecked and Record disabled",
+      "original input and corrections collapsed"
+    ],
+    "owner_8510_session": "not restarted or edited",
+    "owner_approval_fabricated": false
+  },
+  "chloride_limitation": "Recorded UI observations reconstructed as a clearly labeled synthetic presentation fixture; not a raw83 response replay. Actual83 evidence unchanged."
+}
