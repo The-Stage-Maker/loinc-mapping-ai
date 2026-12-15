@@ -1,3 +1,5 @@
+> **Historical planning document.** The original content below does not represent the final application or evaluation status. See the [current README](../README.md) and [consolidated evaluation report](phase7c3r2_ad_evaluation_results.md) for the final implementation and frozen evaluation results.
+
 # Technical report outline (planned)
 
 4–6 pages: problem and boundaries; architecture and AI techniques; official-data provenance; evaluation design and measured results; limitations, privacy, licensing, and future work. Independent evaluation results are not yet available; Phase5A provides a proposed protocol only.
